@@ -102,6 +102,26 @@ void Clustering::cloud_callback(const sensor_msgs::msg::PointCloud2::SharedPtr m
                     publisher_->publish(output);
                 }
             }
+
+            // Only publish cluster if no obstacle
+            pcl::PointCloud<pcl::PointXYZRGB>::Ptr obstacle (new pcl::PointCloud<pcl::PointXYZRGB>);
+            pass.setInputCloud(cloud_cluster);
+            pass.setFilterFieldName("y");
+            pass.setFilterLimits(y_filter_min_, -0.02);
+            pass.filter(*obstacle);
+
+            cloud_cluster->width = cloud_cluster->size();
+            cloud_cluster->height = 1;
+            cloud_cluster->is_dense = true;
+            
+            if (obstacle->empty())
+            {
+                sensor_msgs::msg::PointCloud2 output;
+                pcl::toROSMsg(*cloud_cluster, output);
+                output.header.stamp = msg->header.stamp;
+                output.header.frame_id = msg->header.frame_id;
+                publisher_->publish(output);
+            }
         }
     }
 }

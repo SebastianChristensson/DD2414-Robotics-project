@@ -17,9 +17,6 @@ class Map_file(Node):
     def __init__(self):
         super().__init__('map_file')
 
-        # Publisher for the objects
-        self.publisher = self.create_publisher(MarkerArray, '/object_positions', 10)
-
         # Declare parameters with default values
         self.box_threshold = self.get_parameter_or('box_threshold', 20)
         self.object_threshold = self.get_parameter_or('object_threshold', 5)
@@ -97,7 +94,6 @@ class Map_file(Node):
                 msg.markers.append(marker)
         
         self.publisher.publish(msg)
-
 
 def main():
     if os.path.exists("map_file.txt"):
