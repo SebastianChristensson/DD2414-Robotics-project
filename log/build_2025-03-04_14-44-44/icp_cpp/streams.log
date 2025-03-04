@@ -1,0 +1,120 @@
+[0.021s] Invoking command in '/home/group3-robot/robp_group3/build/icp_cpp': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/group3-robot/robp_group3/robp_ws/src/icp_cpp -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/group3-robot/robp_group3/install/icp_cpp
+[0.085s] -- The C compiler identification is GNU 13.3.0
+[0.153s] -- The CXX compiler identification is GNU 13.3.0
+[0.170s] -- Detecting C compiler ABI info
+[0.265s] -- Detecting C compiler ABI info - done
+[0.275s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.275s] -- Detecting C compile features
+[0.276s] -- Detecting C compile features - done
+[0.287s] -- Detecting CXX compiler ABI info
+[0.378s] -- Detecting CXX compiler ABI info - done
+[0.392s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.392s] -- Detecting CXX compile features
+[0.393s] -- Detecting CXX compile features - done
+[0.395s] -- Found rclcpp: 28.1.6 (/opt/ros/jazzy/share/rclcpp/cmake)
+[0.596s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[0.707s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.789s] -- Found rosidl_generator_c: 4.6.5 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.808s] -- Found rosidl_generator_cpp: 4.6.5 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.831s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.856s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.960s] -- Found rmw_implementation_cmake: 7.3.1 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[0.964s] -- Found rmw_fastrtps_cpp: 8.4.1 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[1.065s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[1.091s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+[1.125s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.226s] -- Found sensor_msgs: 5.3.5 (/opt/ros/jazzy/share/sensor_msgs/cmake)
+[1.310s] -- Found pcl_conversions: 2.6.2 (/opt/ros/jazzy/share/pcl_conversions/cmake)
+[1.402s] [33mCMake Warning (dev) at /usr/lib/x86_64-linux-gnu/cmake/pcl/Modules/FindFLANN.cmake:45 (find_package):
+[1.404s]   Policy CMP0144 is not set: find_package uses upper-case <PACKAGENAME>_ROOT
+[1.404s]   variables.  Run "cmake --help-policy CMP0144" for policy details.  Use the
+[1.405s]   cmake_policy command to set the policy and suppress this warning.
+[1.405s] 
+[1.405s]   CMake variable FLANN_ROOT is set to:
+[1.405s] 
+[1.405s]     /usr
+[1.405s] 
+[1.405s]   For compatibility, find_package is ignoring the variable, but code in a
+[1.405s]   .cmake module might still use it.
+[1.405s] Call Stack (most recent call first):
+[1.405s]   /usr/lib/x86_64-linux-gnu/cmake/pcl/PCLConfig.cmake:261 (find_package)
+[1.405s]   /usr/lib/x86_64-linux-gnu/cmake/pcl/PCLConfig.cmake:306 (find_flann)
+[1.405s]   /usr/lib/x86_64-linux-gnu/cmake/pcl/PCLConfig.cmake:570 (find_external_library)
+[1.406s]   /opt/ros/jazzy/share/pcl_conversions/cmake/ament_cmake_export_dependencies-extras.cmake:21 (find_package)
+[1.406s]   /opt/ros/jazzy/share/pcl_conversions/cmake/pcl_conversionsConfig.cmake:41 (include)
+[1.406s]   CMakeLists.txt:9 (find_package)
+[1.406s] This warning is for project developers.  Use -Wno-dev to suppress it.
+[1.406s] [0m
+[1.408s] -- Found flann version 1.9.2
+[1.817s] -- Found OpenMP_CXX: -fopenmp (found version "4.5") 
+[1.817s] -- Found OpenMP: TRUE (found version "4.5") found components: CXX 
+[4.933s] -- Checking for module 'libusb-1.0'
+[4.983s] --   Found libusb-1.0, version 1.0.27
+[5.092s] -- Found libusb: /usr/lib/x86_64-linux-gnu/libusb-1.0.so  
+[5.098s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[5.297s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[5.309s] -- Could NOT find Pcap (missing: PCAP_LIBRARIES PCAP_INCLUDE_DIRS) 
+[5.366s] -- Found ZLIB: /usr/lib/x86_64-linux-gnu/libz.so (found version "1.3")  
+[5.429s] -- Found PNG: /usr/lib/x86_64-linux-gnu/libpng.so (found version "1.6.43") 
+[6.592s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[6.611s] -- OpenNI2 found (version: 2.2.0.33, include: /usr/include/openni2, lib: /usr/lib/x86_64-linux-gnu/libOpenNI2.so;libusb::libusb)
+[7.810s] -- Found Qhull version 8.0.2
+[9.033s] -- OpenNI found (version: 1.5.4.0, include: /usr/include/ni, lib: /usr/lib/libOpenNI.so;libusb::libusb)
+[10.058s] -- Found PCL_COMMON: /usr/lib/x86_64-linux-gnu/libpcl_common.so  
+[10.058s] -- Found PCL_KDTREE: /usr/lib/x86_64-linux-gnu/libpcl_kdtree.so  
+[10.058s] -- Found PCL_OCTREE: /usr/lib/x86_64-linux-gnu/libpcl_octree.so  
+[10.058s] -- Found PCL_SEARCH: /usr/lib/x86_64-linux-gnu/libpcl_search.so  
+[10.059s] -- Found PCL_SAMPLE_CONSENSUS: /usr/lib/x86_64-linux-gnu/libpcl_sample_consensus.so  
+[10.061s] -- Found PCL_FILTERS: /usr/lib/x86_64-linux-gnu/libpcl_filters.so  
+[10.062s] -- Found PCL_2D: /usr/include/pcl-1.14  
+[10.063s] -- Found PCL_GEOMETRY: /usr/include/pcl-1.14  
+[10.065s] -- Found PCL_IO: /usr/lib/x86_64-linux-gnu/libpcl_io.so  
+[10.074s] -- Found PCL_FEATURES: /usr/lib/x86_64-linux-gnu/libpcl_features.so  
+[10.074s] -- Found PCL_ML: /usr/lib/x86_64-linux-gnu/libpcl_ml.so  
+[10.077s] -- Found PCL_SEGMENTATION: /usr/lib/x86_64-linux-gnu/libpcl_segmentation.so  
+[10.079s] -- Found PCL_VISUALIZATION: /usr/lib/x86_64-linux-gnu/libpcl_visualization.so  
+[10.081s] -- Found PCL_SURFACE: /usr/lib/x86_64-linux-gnu/libpcl_surface.so  
+[10.084s] -- Found PCL_REGISTRATION: /usr/lib/x86_64-linux-gnu/libpcl_registration.so  
+[10.086s] -- Found PCL_KEYPOINTS: /usr/lib/x86_64-linux-gnu/libpcl_keypoints.so  
+[10.089s] -- Found PCL_TRACKING: /usr/lib/x86_64-linux-gnu/libpcl_tracking.so  
+[10.093s] -- Found PCL_RECOGNITION: /usr/lib/x86_64-linux-gnu/libpcl_recognition.so  
+[10.093s] -- Found PCL_STEREO: /usr/lib/x86_64-linux-gnu/libpcl_stereo.so  
+[10.104s] -- Found PCL_APPS: /usr/lib/x86_64-linux-gnu/libpcl_apps.so  
+[10.104s] -- Found PCL_IN_HAND_SCANNER: /usr/include/pcl-1.14  
+[10.108s] -- Found PCL_MODELER: /usr/include/pcl-1.14  
+[10.109s] -- Found PCL_POINT_CLOUD_EDITOR: /usr/include/pcl-1.14  
+[10.112s] -- Found PCL_OUTOFCORE: /usr/lib/x86_64-linux-gnu/libpcl_outofcore.so  
+[10.114s] -- Found PCL_PEOPLE: /usr/lib/x86_64-linux-gnu/libpcl_people.so  
+[10.120s] -- Found pcl_ros: 2.6.2 (/opt/ros/jazzy/share/pcl_ros/cmake)
+[10.336s] -- Found eigen3_cmake_module: 0.3.0 (/opt/ros/jazzy/share/eigen3_cmake_module/cmake)
+[10.338s] -- Found Eigen3: TRUE (found version "3.4.0") 
+[10.338s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[10.571s] -- Configuring done (10.5s)
+[10.681s] -- Generating done (0.1s)
+[10.695s] -- Build files have been written to: /home/group3-robot/robp_group3/build/icp_cpp
+[10.733s] Invoked command in '/home/group3-robot/robp_group3/build/icp_cpp' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/group3-robot/robp_group3/robp_ws/src/icp_cpp -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/group3-robot/robp_group3/install/icp_cpp
+[10.736s] Invoking command in '/home/group3-robot/robp_group3/build/icp_cpp': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/group3-robot/robp_group3/build/icp_cpp -- -j8 -l8
+[11.395s] [ 50%] [32mBuilding CXX object CMakeFiles/icp_node.dir/src/icp_node.cpp.o[0m
+[39.973s] [100%] [32m[1mLinking CXX executable icp_node[0m
+[41.730s] [100%] Built target icp_node
+[41.747s] Invoked command in '/home/group3-robot/robp_group3/build/icp_cpp' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/group3-robot/robp_group3/build/icp_cpp -- -j8 -l8
+[41.747s] Invoking command in '/home/group3-robot/robp_group3/build/icp_cpp': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/group3-robot/robp_group3/build/icp_cpp
+[41.758s] -- Install configuration: ""
+[41.758s] -- Execute custom install script
+[41.759s] -- Symlinking: /home/group3-robot/robp_group3/install/icp_cpp/lib/icp_cpp/icp_node
+[41.770s] -- Symlinking: /home/group3-robot/robp_group3/install/icp_cpp/share/ament_index/resource_index/package_run_dependencies/icp_cpp
+[41.781s] -- Symlinking: /home/group3-robot/robp_group3/install/icp_cpp/share/ament_index/resource_index/parent_prefix_path/icp_cpp
+[41.793s] -- Symlinking: /home/group3-robot/robp_group3/install/icp_cpp/share/icp_cpp/environment/ament_prefix_path.sh
+[41.804s] -- Symlinking: /home/group3-robot/robp_group3/install/icp_cpp/share/icp_cpp/environment/ament_prefix_path.dsv
+[41.815s] -- Symlinking: /home/group3-robot/robp_group3/install/icp_cpp/share/icp_cpp/environment/path.sh
+[41.826s] -- Symlinking: /home/group3-robot/robp_group3/install/icp_cpp/share/icp_cpp/environment/path.dsv
+[41.837s] -- Symlinking: /home/group3-robot/robp_group3/install/icp_cpp/share/icp_cpp/local_setup.bash
+[41.850s] -- Symlinking: /home/group3-robot/robp_group3/install/icp_cpp/share/icp_cpp/local_setup.sh
+[41.861s] -- Symlinking: /home/group3-robot/robp_group3/install/icp_cpp/share/icp_cpp/local_setup.zsh
+[41.873s] -- Symlinking: /home/group3-robot/robp_group3/install/icp_cpp/share/icp_cpp/local_setup.dsv
+[41.884s] -- Symlinking: /home/group3-robot/robp_group3/install/icp_cpp/share/icp_cpp/package.dsv
+[41.895s] -- Symlinking: /home/group3-robot/robp_group3/install/icp_cpp/share/ament_index/resource_index/packages/icp_cpp
+[41.907s] -- Symlinking: /home/group3-robot/robp_group3/install/icp_cpp/share/icp_cpp/cmake/icp_cppConfig.cmake
+[41.918s] -- Symlinking: /home/group3-robot/robp_group3/install/icp_cpp/share/icp_cpp/cmake/icp_cppConfig-version.cmake
+[41.929s] -- Symlinking: /home/group3-robot/robp_group3/install/icp_cpp/share/icp_cpp/package.xml
+[41.941s] Invoked command in '/home/group3-robot/robp_group3/build/icp_cpp' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/group3-robot/robp_group3/build/icp_cpp

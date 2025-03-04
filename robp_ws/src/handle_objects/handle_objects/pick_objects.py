@@ -142,12 +142,14 @@ class Move2Pick(py_trees.behaviour.Behaviour, Node): # this class is a py_tree n
                     self.ota_publisher_.publish(msg)
                     #self.move_timer = self.node.create_timer(self.obj_tuck_arm_time/1000 + 3.0, self.wait_for_movement)
                     self.arm_moving = True
+                    self.node.get_logger().warn(f"Message published, arm is moving")
                     return py_trees.common.Status.RUNNING
                 else:
                     return py_trees.common.Status.FAILURE
             
             # if arm is moving but not in grasp position, return keep running
             elif self.arm_moving and not self.arm_tucked:
+                self.node.get_logger().warn(f"Arm is still  moving")
                 return py_trees.common.Status.RUNNING 
             
             # if arm is in grasp position,  start grasping 
@@ -242,6 +244,7 @@ class Move2Pick(py_trees.behaviour.Behaviour, Node): # this class is a py_tree n
 
     def servo_angles_callback(self, msg):
         """ Callback to check if arm is in a good enough position while moving. improve later on"""
+        self.node.get_logger().warn(f"Checking joints")
         self.current_angles = msg.position
         if self.arm_moving and not self.arm_tucked and not self.object_grasped:
             self.arm_tucked = True
@@ -602,8 +605,6 @@ class DetectObject(py_trees.behaviour.Behaviour, Node): # this class is a py_tre
         """
 
 # -----------------------------------------------------------------------------------------------------------------------
-
-
 
 class Place(py_trees.behaviour.Behaviour): # this class is a py_tree node and a ros node
     def __init__(self, name="Place"):

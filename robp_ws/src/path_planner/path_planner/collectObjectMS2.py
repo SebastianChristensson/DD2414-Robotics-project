@@ -13,8 +13,8 @@ from rclpy.qos import QoSProfile, ReliabilityPolicy, HistoryPolicy
 
 
 class CollectObjectMS2(Node):
-    def __init__(self):
-        super().__init__('collect_object_ms2')
+    def __init__(self, name):
+        super().__init__(name)
 
         # Initialize TF2 Buffer and Listener
         self.tf_buffer = tf2_ros.Buffer()

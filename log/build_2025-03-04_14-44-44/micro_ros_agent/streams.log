@@ -1,0 +1,576 @@
+[0.031s] Invoking command in '/home/group3-robot/robp_group3/build/micro_ros_agent': AMENT_PREFIX_PATH=/home/group3-robot/robp_group3/install/micro_ros_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/group3-robot/robp_group3/install/micro_ros_msgs:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/group3-robot/robp_group3/install/micro_ros_msgs/lib:/home/group3-robot/robp_group3/install/usb_cam/lib:/home/group3-robot/robp_group3/install/robp_phidgets_temperature/lib:/home/group3-robot/robp_group3/install/robp_phidgets_spatial/lib:/home/group3-robot/robp_group3/install/robp_phidgets_motors/lib:/home/group3-robot/robp_group3/install/robp_phidgets_encoders/lib:/home/group3-robot/robp_group3/install/robp_interfaces/lib:/home/group3-robot/robp_group3/install/micro_ros_agent/lib:/home/group3-robot/robp_group3/install/drive_base_msgs/lib:/home/group3-robot/robp_group3/robp_ws/install/usb_cam/lib:/home/group3-robot/robp_group3/robp_ws/install/robp_phidgets_temperature/lib:/home/group3-robot/robp_group3/robp_ws/install/robp_phidgets_spatial/lib:/home/group3-robot/robp_group3/robp_ws/install/robp_phidgets_motors/lib:/home/group3-robot/robp_group3/robp_ws/install/robp_phidgets_encoders/lib:/home/group3-robot/robp_group3/robp_ws/install/robp_interfaces/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/libphidget22/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib PYTHONPATH=/home/group3-robot/robp_group3/install/micro_ros_msgs/lib/python3.12/site-packages:/home/group3-robot/robp_group3/build/robp_launch:/home/group3-robot/robp_group3/install/robp_launch/lib/python3.12/site-packages:/home/group3-robot/robp_group3/build/odometry:/home/group3-robot/robp_group3/install/odometry/lib/python3.12/site-packages:/home/group3-robot/robp_group3/install/robp_interfaces/lib/python3.12/site-packages:/home/group3-robot/robp_group3/build/robp_boot_camp_launch:/home/group3-robot/robp_group3/install/robp_boot_camp_launch/lib/python3.12/site-packages:/home/group3-robot/robp_group3/build/localization:/home/group3-robot/robp_group3/install/localization/lib/python3.12/site-packages:/home/group3-robot/robp_group3/build/behavior_tree:/home/group3-robot/robp_group3/install/behavior_tree/lib/python3.12/site-packages:/home/group3-robot/robp_group3/build/path_planner:/home/group3-robot/robp_group3/install/path_planner/lib/python3.12/site-packages:/home/group3-robot/robp_group3/build/mapping:/home/group3-robot/robp_group3/install/mapping/lib/python3.12/site-packages:/home/group3-robot/robp_group3/build/map_file:/home/group3-robot/robp_group3/install/map_file/lib/python3.12/site-packages:/home/group3-robot/robp_group3/build/joystick_teleop:/home/group3-robot/robp_group3/install/joystick_teleop/lib/python3.12/site-packages:/home/group3-robot/robp_group3/build/handle_objects:/home/group3-robot/robp_group3/install/handle_objects/lib/python3.12/site-packages:/home/group3-robot/robp_group3/install/drive_base_msgs/lib/python3.12/site-packages:/home/group3-robot/robp_group3/build/arm_servos_pubs_subs:/home/group3-robot/robp_group3/install/arm_servos_pubs_subs/lib/python3.12/site-packages:/home/group3-robot/robp_group3/build/arm_controller:/home/group3-robot/robp_group3/install/arm_controller/lib/python3.12/site-packages:/home/group3-robot/robp_group3/robp_ws/build/robp_launch:/home/group3-robot/robp_group3/robp_ws/install/robp_launch/lib/python3.12/site-packages:/home/group3-robot/robp_group3/robp_ws/build/odometry:/home/group3-robot/robp_group3/robp_ws/install/odometry/lib/python3.12/site-packages:/home/group3-robot/robp_group3/robp_ws/install/robp_interfaces/lib/python3.12/site-packages:/home/group3-robot/robp_group3/robp_ws/build/robp_boot_camp_launch:/home/group3-robot/robp_group3/robp_ws/install/robp_boot_camp_launch/lib/python3.12/site-packages:/home/group3-robot/robp_group3/robp_ws/build/localization:/home/group3-robot/robp_group3/robp_ws/install/localization/lib/python3.12/site-packages:/home/group3-robot/robp_group3/robp_ws/build/behavior_tree:/home/group3-robot/robp_group3/robp_ws/install/behavior_tree/lib/python3.12/site-packages:/home/group3-robot/robp_group3/robp_ws/build/path_planner:/home/group3-robot/robp_group3/robp_ws/install/path_planner/lib/python3.12/site-packages:/home/group3-robot/robp_group3/robp_ws/build/mapping:/home/group3-robot/robp_group3/robp_ws/install/mapping/lib/python3.12/site-packages:/home/group3-robot/robp_group3/robp_ws/build/map_file:/home/group3-robot/robp_group3/robp_ws/install/map_file/lib/python3.12/site-packages:/home/group3-robot/robp_group3/robp_ws/build/joystick_teleop:/home/group3-robot/robp_group3/robp_ws/install/joystick_teleop/lib/python3.12/site-packages:/home/group3-robot/robp_group3/robp_ws/build/handle_objects:/home/group3-robot/robp_group3/robp_ws/install/handle_objects/lib/python3.12/site-packages:/home/group3-robot/robp_group3/robp_ws/build/arm_servos_pubs_subs:/home/group3-robot/robp_group3/robp_ws/install/arm_servos_pubs_subs/lib/python3.12/site-packages:/home/group3-robot/robp_group3/robp_ws/build/arm_controller:/home/group3-robot/robp_group3/robp_ws/install/arm_controller/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/cmake /home/group3-robot/robp_group3/arm_ws/src/uros/micro-ROS-Agent/micro_ros_agent -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/group3-robot/robp_group3/install/micro_ros_agent
+[1.796s] -- The C compiler identification is GNU 13.3.0
+[1.796s] -- Detecting C compiler ABI info
+[1.796s] -- Detecting C compiler ABI info - done
+[1.796s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.796s] -- Detecting C compile features
+[1.797s] -- Detecting C compile features - done
+[1.797s] -- The CXX compiler identification is GNU 13.3.0
+[1.797s] -- Detecting CXX compiler ABI info
+[1.797s] -- Detecting CXX compiler ABI info - done
+[1.797s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.797s] -- Detecting CXX compile features
+[1.797s] -- Detecting CXX compile features - done
+[1.797s] -- Configuring done (1.4s)
+[1.797s] -- Generating done (0.0s)
+[1.797s] -- Build files have been written to: /home/group3-robot/robp_group3/build/micro_ros_agent
+[1.799s] [33mCMake Warning:
+[1.799s]   Manually-specified variables were not used by the project:
+[1.799s] 
+[1.799s]     AMENT_CMAKE_SYMLINK_INSTALL
+[1.799s] 
+[1.799s] [0m
+[1.800s] Invoked command in '/home/group3-robot/robp_group3/build/micro_ros_agent' returned '0': AMENT_PREFIX_PATH=/home/group3-robot/robp_group3/install/micro_ros_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/group3-robot/robp_group3/install/micro_ros_msgs:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/group3-robot/robp_group3/install/micro_ros_msgs/lib:/home/group3-robot/robp_group3/install/usb_cam/lib:/home/group3-robot/robp_group3/install/robp_phidgets_temperature/lib:/home/group3-robot/robp_group3/install/robp_phidgets_spatial/lib:/home/group3-robot/robp_group3/install/robp_phidgets_motors/lib:/home/group3-robot/robp_group3/install/robp_phidgets_encoders/lib:/home/group3-robot/robp_group3/install/robp_interfaces/lib:/home/group3-robot/robp_group3/install/micro_ros_agent/lib:/home/group3-robot/robp_group3/install/drive_base_msgs/lib:/home/group3-robot/robp_group3/robp_ws/install/usb_cam/lib:/home/group3-robot/robp_group3/robp_ws/install/robp_phidgets_temperature/lib:/home/group3-robot/robp_group3/robp_ws/install/robp_phidgets_spatial/lib:/home/group3-robot/robp_group3/robp_ws/install/robp_phidgets_motors/lib:/home/group3-robot/robp_group3/robp_ws/install/robp_phidgets_encoders/lib:/home/group3-robot/robp_group3/robp_ws/install/robp_interfaces/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/libphidget22/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib PYTHONPATH=/home/group3-robot/robp_group3/install/micro_ros_msgs/lib/python3.12/site-packages:/home/group3-robot/robp_group3/build/robp_launch:/home/group3-robot/robp_group3/install/robp_launch/lib/python3.12/site-packages:/home/group3-robot/robp_group3/build/odometry:/home/group3-robot/robp_group3/install/odometry/lib/python3.12/site-packages:/home/group3-robot/robp_group3/install/robp_interfaces/lib/python3.12/site-packages:/home/group3-robot/robp_group3/build/robp_boot_camp_launch:/home/group3-robot/robp_group3/install/robp_boot_camp_launch/lib/python3.12/site-packages:/home/group3-robot/robp_group3/build/localization:/home/group3-robot/robp_group3/install/localization/lib/python3.12/site-packages:/home/group3-robot/robp_group3/build/behavior_tree:/home/group3-robot/robp_group3/install/behavior_tree/lib/python3.12/site-packages:/home/group3-robot/robp_group3/build/path_planner:/home/group3-robot/robp_group3/install/path_planner/lib/python3.12/site-packages:/home/group3-robot/robp_group3/build/mapping:/home/group3-robot/robp_group3/install/mapping/lib/python3.12/site-packages:/home/group3-robot/robp_group3/build/map_file:/home/group3-robot/robp_group3/install/map_file/lib/python3.12/site-packages:/home/group3-robot/robp_group3/build/joystick_teleop:/home/group3-robot/robp_group3/install/joystick_teleop/lib/python3.12/site-packages:/home/group3-robot/robp_group3/build/handle_objects:/home/group3-robot/robp_group3/install/handle_objects/lib/python3.12/site-packages:/home/group3-robot/robp_group3/install/drive_base_msgs/lib/python3.12/site-packages:/home/group3-robot/robp_group3/build/arm_servos_pubs_subs:/home/group3-robot/robp_group3/install/arm_servos_pubs_subs/lib/python3.12/site-packages:/home/group3-robot/robp_group3/build/arm_controller:/home/group3-robot/robp_group3/install/arm_controller/lib/python3.12/site-packages:/home/group3-robot/robp_group3/robp_ws/build/robp_launch:/home/group3-robot/robp_group3/robp_ws/install/robp_launch/lib/python3.12/site-packages:/home/group3-robot/robp_group3/robp_ws/build/odometry:/home/group3-robot/robp_group3/robp_ws/install/odometry/lib/python3.12/site-packages:/home/group3-robot/robp_group3/robp_ws/install/robp_interfaces/lib/python3.12/site-packages:/home/group3-robot/robp_group3/robp_ws/build/robp_boot_camp_launch:/home/group3-robot/robp_group3/robp_ws/install/robp_boot_camp_launch/lib/python3.12/site-packages:/home/group3-robot/robp_group3/robp_ws/build/localization:/home/group3-robot/robp_group3/robp_ws/install/localization/lib/python3.12/site-packages:/home/group3-robot/robp_group3/robp_ws/build/behavior_tree:/home/group3-robot/robp_group3/robp_ws/install/behavior_tree/lib/python3.12/site-packages:/home/group3-robot/robp_group3/robp_ws/build/path_planner:/home/group3-robot/robp_group3/robp_ws/install/path_planner/lib/python3.12/site-packages:/home/group3-robot/robp_group3/robp_ws/build/mapping:/home/group3-robot/robp_group3/robp_ws/install/mapping/lib/python3.12/site-packages:/home/group3-robot/robp_group3/robp_ws/build/map_file:/home/group3-robot/robp_group3/robp_ws/install/map_file/lib/python3.12/site-packages:/home/group3-robot/robp_group3/robp_ws/build/joystick_teleop:/home/group3-robot/robp_group3/robp_ws/install/joystick_teleop/lib/python3.12/site-packages:/home/group3-robot/robp_group3/robp_ws/build/handle_objects:/home/group3-robot/robp_group3/robp_ws/install/handle_objects/lib/python3.12/site-packages:/home/group3-robot/robp_group3/robp_ws/build/arm_servos_pubs_subs:/home/group3-robot/robp_group3/robp_ws/install/arm_servos_pubs_subs/lib/python3.12/site-packages:/home/group3-robot/robp_group3/robp_ws/build/arm_controller:/home/group3-robot/robp_group3/robp_ws/install/arm_controller/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/cmake /home/group3-robot/robp_group3/arm_ws/src/uros/micro-ROS-Agent/micro_ros_agent -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/group3-robot/robp_group3/install/micro_ros_agent
+[1.820s] Invoking command in '/home/group3-robot/robp_group3/build/micro_ros_agent': AMENT_PREFIX_PATH=/home/group3-robot/robp_group3/install/micro_ros_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/group3-robot/robp_group3/install/micro_ros_msgs:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/group3-robot/robp_group3/install/micro_ros_msgs/lib:/home/group3-robot/robp_group3/install/usb_cam/lib:/home/group3-robot/robp_group3/install/robp_phidgets_temperature/lib:/home/group3-robot/robp_group3/install/robp_phidgets_spatial/lib:/home/group3-robot/robp_group3/install/robp_phidgets_motors/lib:/home/group3-robot/robp_group3/install/robp_phidgets_encoders/lib:/home/group3-robot/robp_group3/install/robp_interfaces/lib:/home/group3-robot/robp_group3/install/micro_ros_agent/lib:/home/group3-robot/robp_group3/install/drive_base_msgs/lib:/home/group3-robot/robp_group3/robp_ws/install/usb_cam/lib:/home/group3-robot/robp_group3/robp_ws/install/robp_phidgets_temperature/lib:/home/group3-robot/robp_group3/robp_ws/install/robp_phidgets_spatial/lib:/home/group3-robot/robp_group3/robp_ws/install/robp_phidgets_motors/lib:/home/group3-robot/robp_group3/robp_ws/install/robp_phidgets_encoders/lib:/home/group3-robot/robp_group3/robp_ws/install/robp_interfaces/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/libphidget22/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib PYTHONPATH=/home/group3-robot/robp_group3/install/micro_ros_msgs/lib/python3.12/site-packages:/home/group3-robot/robp_group3/build/robp_launch:/home/group3-robot/robp_group3/install/robp_launch/lib/python3.12/site-packages:/home/group3-robot/robp_group3/build/odometry:/home/group3-robot/robp_group3/install/odometry/lib/python3.12/site-packages:/home/group3-robot/robp_group3/install/robp_interfaces/lib/python3.12/site-packages:/home/group3-robot/robp_group3/build/robp_boot_camp_launch:/home/group3-robot/robp_group3/install/robp_boot_camp_launch/lib/python3.12/site-packages:/home/group3-robot/robp_group3/build/localization:/home/group3-robot/robp_group3/install/localization/lib/python3.12/site-packages:/home/group3-robot/robp_group3/build/behavior_tree:/home/group3-robot/robp_group3/install/behavior_tree/lib/python3.12/site-packages:/home/group3-robot/robp_group3/build/path_planner:/home/group3-robot/robp_group3/install/path_planner/lib/python3.12/site-packages:/home/group3-robot/robp_group3/build/mapping:/home/group3-robot/robp_group3/install/mapping/lib/python3.12/site-packages:/home/group3-robot/robp_group3/build/map_file:/home/group3-robot/robp_group3/install/map_file/lib/python3.12/site-packages:/home/group3-robot/robp_group3/build/joystick_teleop:/home/group3-robot/robp_group3/install/joystick_teleop/lib/python3.12/site-packages:/home/group3-robot/robp_group3/build/handle_objects:/home/group3-robot/robp_group3/install/handle_objects/lib/python3.12/site-packages:/home/group3-robot/robp_group3/install/drive_base_msgs/lib/python3.12/site-packages:/home/group3-robot/robp_group3/build/arm_servos_pubs_subs:/home/group3-robot/robp_group3/install/arm_servos_pubs_subs/lib/python3.12/site-packages:/home/group3-robot/robp_group3/build/arm_controller:/home/group3-robot/robp_group3/install/arm_controller/lib/python3.12/site-packages:/home/group3-robot/robp_group3/robp_ws/build/robp_launch:/home/group3-robot/robp_group3/robp_ws/install/robp_launch/lib/python3.12/site-packages:/home/group3-robot/robp_group3/robp_ws/build/odometry:/home/group3-robot/robp_group3/robp_ws/install/odometry/lib/python3.12/site-packages:/home/group3-robot/robp_group3/robp_ws/install/robp_interfaces/lib/python3.12/site-packages:/home/group3-robot/robp_group3/robp_ws/build/robp_boot_camp_launch:/home/group3-robot/robp_group3/robp_ws/install/robp_boot_camp_launch/lib/python3.12/site-packages:/home/group3-robot/robp_group3/robp_ws/build/localization:/home/group3-robot/robp_group3/robp_ws/install/localization/lib/python3.12/site-packages:/home/group3-robot/robp_group3/robp_ws/build/behavior_tree:/home/group3-robot/robp_group3/robp_ws/install/behavior_tree/lib/python3.12/site-packages:/home/group3-robot/robp_group3/robp_ws/build/path_planner:/home/group3-robot/robp_group3/robp_ws/install/path_planner/lib/python3.12/site-packages:/home/group3-robot/robp_group3/robp_ws/build/mapping:/home/group3-robot/robp_group3/robp_ws/install/mapping/lib/python3.12/site-packages:/home/group3-robot/robp_group3/robp_ws/build/map_file:/home/group3-robot/robp_group3/robp_ws/install/map_file/lib/python3.12/site-packages:/home/group3-robot/robp_group3/robp_ws/build/joystick_teleop:/home/group3-robot/robp_group3/robp_ws/install/joystick_teleop/lib/python3.12/site-packages:/home/group3-robot/robp_group3/robp_ws/build/handle_objects:/home/group3-robot/robp_group3/robp_ws/install/handle_objects/lib/python3.12/site-packages:/home/group3-robot/robp_group3/robp_ws/build/arm_servos_pubs_subs:/home/group3-robot/robp_group3/robp_ws/install/arm_servos_pubs_subs/lib/python3.12/site-packages:/home/group3-robot/robp_group3/robp_ws/build/arm_controller:/home/group3-robot/robp_group3/robp_ws/install/arm_controller/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/cmake --build /home/group3-robot/robp_group3/build/micro_ros_agent -- -j8 -l8
+[2.611s] [  6%] [34m[1mCreating directories for 'xrceagent'[0m
+[2.620s] [ 12%] [34m[1mPerforming download step (git clone) for 'xrceagent'[0m
+[2.620s] Cloning into 'xrceagent'...
+[3.582s] HEAD is now at 7362281 Release v2.4.3
+[3.767s] [ 18%] [34m[1mPerforming update step for 'xrceagent'[0m
+[3.827s] [ 25%] [34m[1mNo patch step for 'xrceagent'[0m
+[3.886s] [ 31%] [34m[1mPerforming configure step for 'xrceagent'[0m
+[3.907s] loading initial cache file /home/group3-robot/robp_group3/build/micro_ros_agent/agent/tmp/xrceagent-cache-.cmake
+[4.045s] -- The C compiler identification is GNU 13.3.0
+[4.072s] -- Detecting C compiler ABI info
+[4.290s] -- Detecting C compiler ABI info - done
+[4.316s] -- Check for working C compiler: /usr/bin/cc - skipped
+[4.316s] -- Detecting C compile features
+[4.316s] -- Detecting C compile features - done
+[4.451s] -- The CXX compiler identification is GNU 13.3.0
+[4.478s] -- Detecting CXX compiler ABI info
+[4.737s] -- Detecting CXX compiler ABI info - done
+[4.762s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[4.763s] -- Detecting CXX compile features
+[4.767s] -- Detecting CXX compile features - done
+[4.845s] -- Configuring done (0.9s)
+[4.852s] -- Generating done (0.0s)
+[4.853s] -- Build files have been written to: /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build
+[4.900s] [ 37%] [34m[1mPerforming build step for 'xrceagent'[0m
+[4.973s] [  6%] [34m[1mCreating directories for 'spdlog'[0m
+[5.040s] [ 12%] [34m[1mPerforming download step (git clone) for 'spdlog'[0m
+[5.087s] Cloning into 'spdlog'...
+[10.016s] HEAD is now at eb322062 Bump version to 1.9.2
+[10.161s] [ 18%] [34m[1mPerforming update step for 'spdlog'[0m
+[10.226s] [ 25%] [34m[1mNo patch step for 'spdlog'[0m
+[10.294s] [ 31%] [34m[1mPerforming configure step for 'spdlog'[0m
+[10.315s] loading initial cache file /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build/spdlog/tmp/spdlog-cache-.cmake
+[10.424s] -- The CXX compiler identification is GNU 13.3.0
+[10.460s] -- Detecting CXX compiler ABI info
+[10.719s] -- Detecting CXX compiler ABI info - done
+[10.741s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[10.742s] -- Detecting CXX compile features
+[10.742s] -- Detecting CXX compile features - done
+[10.743s] -- Build spdlog: 1.9.2
+[10.750s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[11.004s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[11.005s] -- Found Threads: TRUE  
+[11.006s] -- Build type: Release
+[11.006s] -- Generating example(s)
+[11.012s] -- Generating install
+[11.025s] -- Configuring done (0.7s)
+[11.034s] -- Generating done (0.0s)
+[11.036s] -- Build files have been written to: /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build/spdlog/src/spdlog-build
+[11.076s] [ 37%] [34m[1mPerforming build step for 'spdlog'[0m
+[11.175s] [ 10%] [32mBuilding CXX object CMakeFiles/spdlog.dir/src/spdlog.cpp.o[0m
+[11.186s] [ 20%] [32mBuilding CXX object CMakeFiles/spdlog.dir/src/stdout_sinks.cpp.o[0m
+[11.189s] [ 30%] [32mBuilding CXX object CMakeFiles/spdlog.dir/src/color_sinks.cpp.o[0m
+[11.194s] [ 40%] [32mBuilding CXX object CMakeFiles/spdlog.dir/src/fmt.cpp.o[0m
+[11.206s] [ 50%] [32mBuilding CXX object CMakeFiles/spdlog.dir/src/async.cpp.o[0m
+[11.206s] [ 70%] [32mBuilding CXX object CMakeFiles/spdlog.dir/src/cfg.cpp.o[0m
+[11.206s] [ 60%] [32mBuilding CXX object CMakeFiles/spdlog.dir/src/file_sinks.cpp.o[0m
+[21.884s] [ 80%] [32m[1mLinking CXX static library libspdlog.a[0m
+[21.948s] [ 80%] Built target spdlog
+[21.971s] [ 90%] [32mBuilding CXX object example/CMakeFiles/example.dir/example.cpp.o[0m
+[25.802s] [100%] [32m[1mLinking CXX executable example[0m
+[25.877s] [100%] Built target example
+[25.898s] [ 43%] [34m[1mPerforming install step for 'spdlog'[0m
+[25.937s] [ 80%] Built target spdlog
+[25.955s] [100%] Built target example
+[25.969s] [36mInstall the project...[0m
+[25.976s] -- Install configuration: "Release"
+[25.976s] -- Installing: /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include
+[25.977s] -- Installing: /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog
+[25.977s] -- Installing: /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/async_logger-inl.h
+[25.977s] -- Installing: /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/pattern_formatter-inl.h
+[25.977s] -- Installing: /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/tweakme.h
+[25.977s] -- Installing: /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/spdlog-inl.h
+[25.977s] -- Installing: /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/version.h
+[25.977s] -- Installing: /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/formatter.h
+[25.977s] -- Installing: /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/details
+[25.977s] -- Installing: /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/details/periodic_worker.h
+[25.978s] -- Installing: /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/details/registry-inl.h
+[25.978s] -- Installing: /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/details/fmt_helper.h
+[25.978s] -- Installing: /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/details/file_helper-inl.h
+[25.978s] -- Installing: /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/details/thread_pool-inl.h
+[25.978s] -- Installing: /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/details/circular_q.h
+[25.978s] -- Installing: /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/details/synchronous_factory.h
+[25.978s] -- Installing: /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/details/backtracer-inl.h
+[25.978s] -- Installing: /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/details/os-inl.h
+[25.979s] -- Installing: /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/details/windows_include.h
+[25.979s] -- Installing: /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/details/periodic_worker-inl.h
+[25.979s] -- Installing: /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/details/tcp_client-windows.h
+[25.979s] -- Installing: /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/details/backtracer.h
+[25.979s] -- Installing: /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/details/os.h
+[25.979s] -- Installing: /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/details/log_msg_buffer.h
+[25.979s] -- Installing: /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/details/file_helper.h
+[25.979s] -- Installing: /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/details/tcp_client.h
+[25.979s] -- Installing: /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/details/registry.h
+[25.980s] -- Installing: /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/details/null_mutex.h
+[25.980s] -- Installing: /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/details/log_msg.h
+[25.980s] -- Installing: /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/details/log_msg_buffer-inl.h
+[25.980s] -- Installing: /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/details/log_msg-inl.h
+[25.980s] -- Installing: /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/details/thread_pool.h
+[25.980s] -- Installing: /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/details/console_globals.h
+[25.980s] -- Installing: /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/details/mpmc_blocking_q.h
+[25.980s] -- Installing: /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/logger.h
+[25.980s] -- Installing: /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/common-inl.h
+[25.980s] -- Installing: /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/cfg
+[25.981s] -- Installing: /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/cfg/env.h
+[25.981s] -- Installing: /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/cfg/argv.h
+[25.981s] -- Installing: /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/cfg/helpers.h
+[25.981s] -- Installing: /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/cfg/helpers-inl.h
+[25.981s] -- Installing: /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/fwd.h
+[25.981s] -- Installing: /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/spdlog.h
+[25.981s] -- Installing: /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks
+[25.982s] -- Installing: /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/null_sink.h
+[25.982s] -- Installing: /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/systemd_sink.h
+[25.982s] -- Installing: /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/ansicolor_sink-inl.h
+[25.982s] -- Installing: /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/sink.h
+[25.982s] -- Installing: /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/daily_file_sink.h
+[25.982s] -- Installing: /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/basic_file_sink.h
+[25.982s] -- Installing: /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/stdout_color_sinks.h
+[25.982s] -- Installing: /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/dist_sink.h
+[25.982s] -- Installing: /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/dup_filter_sink.h
+[25.983s] -- Installing: /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/rotating_file_sink.h
+[25.983s] -- Installing: /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/ansicolor_sink.h
+[25.983s] -- Installing: /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/ringbuffer_sink.h
+[25.983s] -- Installing: /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/rotating_file_sink-inl.h
+[25.983s] -- Installing: /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/android_sink.h
+[25.983s] -- Installing: /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/mongo_sink.h
+[25.983s] -- Installing: /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/hourly_file_sink.h
+[25.983s] -- Installing: /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/stdout_color_sinks-inl.h
+[25.984s] -- Installing: /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/ostream_sink.h
+[25.984s] -- Installing: /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/tcp_sink.h
+[25.984s] -- Installing: /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/stdout_sinks.h
+[25.984s] -- Installing: /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/syslog_sink.h
+[25.984s] -- Installing: /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/msvc_sink.h
+[25.984s] -- Installing: /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/base_sink-inl.h
+[25.984s] -- Installing: /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/wincolor_sink.h
+[25.984s] -- Installing: /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/wincolor_sink-inl.h
+[25.984s] -- Installing: /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/basic_file_sink-inl.h
+[25.984s] -- Installing: /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/win_eventlog_sink.h
+[25.985s] -- Installing: /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/stdout_sinks-inl.h
+[25.985s] -- Installing: /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/sink-inl.h
+[25.985s] -- Installing: /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/qt_sinks.h
+[25.985s] -- Installing: /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/sinks/base_sink.h
+[25.985s] -- Installing: /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/logger-inl.h
+[25.985s] -- Installing: /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/fmt
+[25.985s] -- Installing: /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/fmt/bin_to_hex.h
+[25.985s] -- Installing: /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/fmt/compile.h
+[25.985s] -- Installing: /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/fmt/xchar.h
+[25.986s] -- Installing: /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/fmt/chrono.h
+[25.986s] -- Installing: /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/fmt/ostr.h
+[25.986s] -- Installing: /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/fmt/fmt.h
+[25.986s] -- Installing: /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/pattern_formatter.h
+[25.986s] -- Installing: /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/common.h
+[25.986s] -- Installing: /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/async.h
+[25.986s] -- Installing: /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/async_logger.h
+[25.986s] -- Installing: /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/stopwatch.h
+[25.986s] -- Installing: /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/lib/libspdlog.a
+[25.986s] -- Installing: /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/fmt/bundled/
+[25.986s] -- Installing: /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/fmt/bundled//printf.h
+[25.987s] -- Installing: /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/fmt/bundled//format-inl.h
+[25.987s] -- Installing: /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/fmt/bundled//color.h
+[25.987s] -- Installing: /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/fmt/bundled//core.h
+[25.987s] -- Installing: /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/fmt/bundled//compile.h
+[25.987s] -- Installing: /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/fmt/bundled//xchar.h
+[25.987s] -- Installing: /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/fmt/bundled//chrono.h
+[25.987s] -- Installing: /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/fmt/bundled//os.h
+[25.987s] -- Installing: /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/fmt/bundled//format.h
+[25.987s] -- Installing: /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/fmt/bundled//ostream.h
+[25.987s] -- Installing: /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/fmt/bundled//locale.h
+[25.988s] -- Installing: /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/fmt/bundled//ranges.h
+[25.988s] -- Installing: /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/include/spdlog/fmt/bundled//args.h
+[25.988s] -- Installing: /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/lib/pkgconfig/spdlog.pc
+[25.988s] -- Installing: /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/lib/cmake/spdlog/spdlogConfigTargets.cmake
+[25.988s] -- Installing: /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/lib/cmake/spdlog/spdlogConfigTargets-release.cmake
+[25.988s] -- Installing: /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/lib/cmake/spdlog/spdlogConfig.cmake
+[25.988s] -- Installing: /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build/temp_install/spdlog-1.9.2/lib/cmake/spdlog/spdlogConfigVersion.cmake
+[25.999s] [ 50%] [34m[1mCompleted 'spdlog'[0m
+[26.026s] [ 50%] Built target spdlog
+[26.042s] [ 56%] [34m[1mCreating directories for 'uagent'[0m
+[26.062s] [ 62%] [34m[1mNo download step for 'uagent'[0m
+[26.082s] [ 68%] [34m[1mNo update step for 'uagent'[0m
+[26.102s] [ 75%] [34m[1mNo patch step for 'uagent'[0m
+[26.123s] [ 81%] [34m[1mPerforming configure step for 'uagent'[0m
+[26.130s] loading initial cache file /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build/uagent-prefix/tmp/uagent-cache-.cmake
+[26.135s] -- Setting build type to 'Release' as none was specified.
+[26.141s] -- Found TinyXML2: /usr/lib/x86_64-linux-gnu/cmake/tinyxml2
+[26.182s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[26.184s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[26.251s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[26.251s] -- Found Threads: TRUE  
+[26.255s] -- Configuring done (0.1s)
+[26.262s] -- Generating done (0.0s)
+[26.262s] -- Build files have been written to: /home/group3-robot/robp_group3/build/micro_ros_agent/agent/src/xrceagent-build
+[26.277s] [ 87%] [34m[1mPerforming build step for 'uagent'[0m
+[26.318s] [  4%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/Root.cpp.o[0m
+[26.319s] [  4%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/processor/Processor.cpp.o[0m
+[26.319s] [  9%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/participant/Participant.cpp.o[0m
+[26.319s] [ 11%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/Agent.cpp.o[0m
+[26.319s] [ 14%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/topic/Topic.cpp.o[0m
+[26.319s] [  7%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/AgentInstance.cpp.o[0m
+[26.321s] [ 16%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/client/ProxyClient.cpp.o[0m
+[27.352s] [ 19%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/publisher/Publisher.cpp.o[0m
+[27.951s] [ 21%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/subscriber/Subscriber.cpp.o[0m
+[28.246s] [ 23%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/datawriter/DataWriter.cpp.o[0m
+[29.139s] [ 26%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/datareader/DataReader.cpp.o[0m
+[29.788s] [ 28%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/requester/Requester.cpp.o[0m
+[32.967s] [ 30%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/replier/Replier.cpp.o[0m
+[34.561s] [ 33%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/object/XRCEObject.cpp.o[0m
+[35.338s] [ 35%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/types/XRCETypes.cpp.o[0m
+[35.663s] [ 38%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/types/MessageHeader.cpp.o[0m
+[35.741s] [ 40%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/types/SubMessageHeader.cpp.o[0m
+[35.885s] [ 42%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/message/InputMessage.cpp.o[0m
+[36.394s] [ 45%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/message/OutputMessage.cpp.o[0m
+[36.461s] [ 47%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/utils/ArgumentParser.cpp.o[0m
+[36.738s] [ 50%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/Server.cpp.o[0m
+[38.457s] [ 52%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/stream_framing/StreamFramingProtocol.cpp.o[0m
+[38.594s] [ 54%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/custom/CustomAgent.cpp.o[0m
+[38.708s] [ 57%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/udp/UDPv4AgentLinux.cpp.o[0m
+[39.380s] [ 59%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/udp/UDPv6AgentLinux.cpp.o[0m
+[40.116s] [ 61%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/tcp/TCPv4AgentLinux.cpp.o[0m
+[40.712s] [ 64%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/tcp/TCPv6AgentLinux.cpp.o[0m
+[43.057s] [ 66%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/serial/SerialAgentLinux.cpp.o[0m
+[43.818s] [ 69%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/serial/TermiosAgentLinux.cpp.o[0m
+[44.051s] [ 71%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/serial/MultiSerialAgentLinux.cpp.o[0m
+[44.904s] [ 73%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/serial/MultiTermiosAgentLinux.cpp.o[0m
+[45.233s] [ 76%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/serial/PseudoTerminalAgentLinux.cpp.o[0m
+[45.384s] [ 78%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/can/CanAgentLinux.cpp.o[0m
+[47.277s] [ 80%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/discovery/DiscoveryServerLinux.cpp.o[0m
+[47.462s] [ 83%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/transport/discovery/DiscoveryServer.cpp.o[0m
+[47.465s] [ 85%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/types/TopicPubSubType.cpp.o[0m
+[48.199s] [ 88%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/xmlobjects/xmlobjects.cpp.o[0m
+[48.289s] [ 90%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/middleware/fast/FastEntities.cpp.o[0m
+[48.920s] [ 92%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/middleware/fast/FastMiddleware.cpp.o[0m
+[49.259s] [ 95%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/middleware/fastdds/FastDDSEntities.cpp.o[0m
+[49.272s] [ 97%] [32mBuilding CXX object CMakeFiles/microxrcedds_agent.dir/src/cpp/middleware/fastdds/FastDDSMiddleware.cpp.o[0m
+[55.499s] [100%] [32m[1mLinking CXX shared library libmicroxrcedds_agent.so[0m
+[55.697s] [100%] Built target microxrcedds_agent
+[55.717s] [34m[1mNo install step for 'uagent'[0m
+[55.737s] [34m[1mCompleted 'uagent'[0m
+[55.774s] Built target uagent
+[55.802s] [ 43%] [34m[1mPerforming install step for 'xrceagent'[0m
+[55.882s] [100%] Built target microxrcedds_agent
+[55.895s] [36mInstall the project...[0m
+[55.901s] -- Install configuration: "Release"
+[55.901s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/lib/libmicroxrcedds_agent.so.2.4.3
+[55.905s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/lib/libmicroxrcedds_agent.so.2.4
+[55.906s] -- Set non-toolchain portion of runtime path of "/home/group3-robot/robp_group3/install/micro_ros_agent/lib/libmicroxrcedds_agent.so.2.4.3" to ""
+[55.906s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/lib/libmicroxrcedds_agent.so
+[55.906s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent
+[55.906s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/processor
+[55.906s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/processor/Processor.hpp
+[55.906s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/object
+[55.906s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/object/XRCEObject.hpp
+[55.906s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/middleware
+[55.906s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/middleware/Middleware.hpp
+[55.906s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/middleware/utils
+[55.907s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/middleware/utils/Callbacks.hpp
+[55.907s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/middleware/fast
+[55.907s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/middleware/fast/FastMiddleware.hpp
+[55.907s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/middleware/fast/FastEntities.hpp
+[55.907s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/middleware/fastdds
+[55.907s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/middleware/fastdds/FastDDSEntities.hpp
+[55.907s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/middleware/fastdds/FastDDSMiddleware.hpp
+[55.907s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/middleware/ced
+[55.907s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/middleware/ced/CedEntities.hpp
+[55.907s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/middleware/ced/CedMiddleware.hpp
+[55.907s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/publisher
+[55.908s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/publisher/Publisher.hpp
+[55.908s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/client
+[55.908s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/client/ProxyClient.hpp
+[55.908s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/client/session
+[55.908s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/client/session/stream
+[55.908s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/client/session/stream/OutputStream.hpp
+[55.908s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/client/session/stream/InputStream.hpp
+[55.908s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/client/session/Session.hpp
+[55.908s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/client/session/SessionInfo.hpp
+[55.908s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/utils
+[55.908s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/utils/SharedMutexPriority.hpp
+[55.909s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/utils/ArgumentParser.hpp
+[55.909s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/utils/Conversion.hpp
+[55.909s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/utils/Functions.hpp
+[55.909s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/utils/SharedMutex.hpp
+[55.909s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/utils/Color.hpp
+[55.909s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/utils/TokenBucket.hpp
+[55.909s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/utils/Time.hpp
+[55.909s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/utils/SeqNum.hpp
+[55.909s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/scheduler
+[55.909s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/scheduler/Scheduler.hpp
+[55.909s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/scheduler/PacketScheduler.hpp
+[55.909s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/message
+[55.909s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/message/Packet.hpp
+[55.909s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/message/OutputMessage.hpp
+[55.909s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/message/InputMessage.hpp
+[55.910s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/types
+[55.910s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/types/XRCETypes.hpp
+[55.910s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/types/MessageHeader.hpp
+[55.910s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/types/Optional.hpp
+[55.910s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/types/SubMessageHeader.hpp
+[55.910s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/types/TopicPubSubType.hpp
+[55.910s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/Root.hpp
+[55.910s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/visibility.hpp
+[55.910s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/AgentInstance.hpp
+[55.910s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/Agent.hpp
+[55.910s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/logger
+[55.910s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/logger/Logger.hpp
+[55.910s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/requester
+[55.910s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/requester/Requester.hpp
+[55.911s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/transport
+[55.911s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/transport/custom
+[55.911s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/transport/custom/CustomAgent.hpp
+[55.911s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/transport/stream_framing
+[55.911s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/transport/stream_framing/StreamFramingProtocol.hpp
+[55.911s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/transport/endpoint
+[55.911s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/transport/endpoint/CustomEndPoint.hpp
+[55.911s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/transport/endpoint/SerialEndPoint.hpp
+[55.911s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/transport/endpoint/IPv6EndPoint.hpp
+[55.911s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/transport/endpoint/IPv4EndPoint.hpp
+[55.911s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/transport/endpoint/MultiSerialEndPoint.hpp
+[55.911s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/transport/endpoint/CanEndPoint.hpp
+[55.911s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/transport/SessionManager.hpp
+[55.911s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/transport/can
+[55.911s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/transport/can/CanAgentLinux.hpp
+[55.912s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/transport/p2p
+[55.912s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/transport/p2p/AgentDiscovererLinux.hpp
+[55.912s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/transport/p2p/AgentDiscoverer.hpp
+[55.912s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/transport/tcp
+[55.912s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/transport/tcp/TCPv6AgentWindows.hpp
+[55.912s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/transport/tcp/TCPv6AgentLinux.hpp
+[55.912s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/transport/tcp/TCPv4AgentWindows.hpp
+[55.912s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/transport/tcp/TCPv4AgentLinux.hpp
+[55.912s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/transport/tcp/TCPServerBase.hpp
+[55.912s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/transport/tcp/TCPConnection.hpp
+[55.912s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/transport/util
+[55.912s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/transport/util/InterfaceLinux.hpp
+[55.912s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/transport/util/InterfaceWindows.hpp
+[55.912s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/transport/udp
+[55.912s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/transport/udp/UDPv4AgentWindows.hpp
+[55.913s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/transport/udp/UDPv6AgentLinux.hpp
+[55.913s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/transport/udp/UDPv6AgentWindows.hpp
+[55.913s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/transport/udp/UDPv4AgentLinux.hpp
+[55.913s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/transport/discovery
+[55.913s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/transport/discovery/DiscoveryServerLinux.hpp
+[55.913s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/transport/discovery/DiscoveryServerWindows.hpp
+[55.913s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/transport/discovery/DiscoveryServer.hpp
+[55.913s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/transport/TransportRc.hpp
+[55.913s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/transport/Server.hpp
+[55.913s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/transport/serial
+[55.913s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/transport/serial/MultiTermiosAgentLinux.hpp
+[55.913s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/transport/serial/MultiSerialAgentLinux.hpp
+[55.913s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/transport/serial/baud_rate_table_linux.h
+[55.913s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/transport/serial/SerialAgentLinux.hpp
+[55.913s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/transport/serial/TermiosAgentLinux.hpp
+[55.913s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/transport/serial/PseudoTerminalAgentLinux.hpp
+[55.914s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/topic
+[55.914s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/topic/Topic.hpp
+[55.914s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/reader
+[55.914s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/reader/Reader.hpp
+[55.914s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/replier
+[55.914s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/replier/Replier.hpp
+[55.914s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/p2p
+[55.914s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/p2p/InternalClient.hpp
+[55.914s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/p2p/InternalClientManager.hpp
+[55.914s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/subscriber
+[55.914s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/subscriber/Subscriber.hpp
+[55.914s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/datareader
+[55.914s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/datareader/DataReader.hpp
+[55.914s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/datawriter
+[55.914s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/datawriter/DataWriter.hpp
+[55.915s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/participant
+[55.915s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/participant/Participant.hpp
+[55.915s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/share/microxrcedds_agent/cmake/microxrcedds_agentTargets.cmake
+[55.915s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/share/microxrcedds_agent/cmake/microxrcedds_agentTargets-release.cmake
+[55.915s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/uxr/agent/config.hpp
+[55.915s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/share/microxrcedds_agent/LICENSE
+[55.915s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/share/microxrcedds_agent/cmake/microxrcedds_agentConfig.cmake
+[55.915s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/share/microxrcedds_agent/cmake/microxrcedds_agentConfigVersion.cmake
+[55.915s] -- Up-to-date: /home/group3-robot/robp_group3/install/micro_ros_agent
+[55.915s] -- Up-to-date: /home/group3-robot/robp_group3/install/micro_ros_agent/include
+[55.915s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/spdlog
+[55.915s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/spdlog/async_logger-inl.h
+[55.915s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/spdlog/pattern_formatter-inl.h
+[55.915s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/spdlog/tweakme.h
+[55.916s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/spdlog/spdlog-inl.h
+[55.916s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/spdlog/version.h
+[55.916s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/spdlog/formatter.h
+[55.916s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/spdlog/details
+[55.916s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/spdlog/details/periodic_worker.h
+[55.916s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/spdlog/details/registry-inl.h
+[55.916s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/spdlog/details/fmt_helper.h
+[55.916s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/spdlog/details/file_helper-inl.h
+[55.916s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/spdlog/details/thread_pool-inl.h
+[55.916s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/spdlog/details/circular_q.h
+[55.916s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/spdlog/details/synchronous_factory.h
+[55.916s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/spdlog/details/backtracer-inl.h
+[55.916s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/spdlog/details/os-inl.h
+[55.916s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/spdlog/details/windows_include.h
+[55.916s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/spdlog/details/periodic_worker-inl.h
+[55.916s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/spdlog/details/tcp_client-windows.h
+[55.917s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/spdlog/details/backtracer.h
+[55.917s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/spdlog/details/os.h
+[55.917s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/spdlog/details/log_msg_buffer.h
+[55.917s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/spdlog/details/file_helper.h
+[55.917s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/spdlog/details/tcp_client.h
+[55.917s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/spdlog/details/registry.h
+[55.917s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/spdlog/details/null_mutex.h
+[55.917s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/spdlog/details/log_msg.h
+[55.917s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/spdlog/details/log_msg_buffer-inl.h
+[55.917s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/spdlog/details/log_msg-inl.h
+[55.917s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/spdlog/details/thread_pool.h
+[55.917s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/spdlog/details/console_globals.h
+[55.917s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/spdlog/details/mpmc_blocking_q.h
+[55.917s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/spdlog/logger.h
+[55.918s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/spdlog/common-inl.h
+[55.918s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/spdlog/cfg
+[55.918s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/spdlog/cfg/env.h
+[55.918s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/spdlog/cfg/argv.h
+[55.918s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/spdlog/cfg/helpers.h
+[55.918s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/spdlog/cfg/helpers-inl.h
+[55.918s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/spdlog/fwd.h
+[55.918s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/spdlog/spdlog.h
+[55.918s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/spdlog/sinks
+[55.918s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/spdlog/sinks/null_sink.h
+[55.918s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/spdlog/sinks/systemd_sink.h
+[55.918s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/spdlog/sinks/ansicolor_sink-inl.h
+[55.918s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/spdlog/sinks/sink.h
+[55.918s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/spdlog/sinks/daily_file_sink.h
+[55.918s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/spdlog/sinks/basic_file_sink.h
+[55.919s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/spdlog/sinks/stdout_color_sinks.h
+[55.919s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/spdlog/sinks/dist_sink.h
+[55.919s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/spdlog/sinks/dup_filter_sink.h
+[55.919s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/spdlog/sinks/rotating_file_sink.h
+[55.919s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/spdlog/sinks/ansicolor_sink.h
+[55.919s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/spdlog/sinks/ringbuffer_sink.h
+[55.919s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/spdlog/sinks/rotating_file_sink-inl.h
+[55.919s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/spdlog/sinks/android_sink.h
+[55.919s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/spdlog/sinks/mongo_sink.h
+[55.919s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/spdlog/sinks/hourly_file_sink.h
+[55.919s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/spdlog/sinks/stdout_color_sinks-inl.h
+[55.919s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/spdlog/sinks/ostream_sink.h
+[55.919s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/spdlog/sinks/tcp_sink.h
+[55.919s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/spdlog/sinks/stdout_sinks.h
+[55.919s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/spdlog/sinks/syslog_sink.h
+[55.919s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/spdlog/sinks/msvc_sink.h
+[55.919s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/spdlog/sinks/base_sink-inl.h
+[55.919s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/spdlog/sinks/wincolor_sink.h
+[55.920s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/spdlog/sinks/wincolor_sink-inl.h
+[55.920s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/spdlog/sinks/basic_file_sink-inl.h
+[55.920s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/spdlog/sinks/win_eventlog_sink.h
+[55.920s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/spdlog/sinks/stdout_sinks-inl.h
+[55.920s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/spdlog/sinks/sink-inl.h
+[55.920s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/spdlog/sinks/qt_sinks.h
+[55.920s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/spdlog/sinks/base_sink.h
+[55.920s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/spdlog/logger-inl.h
+[55.920s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/spdlog/fmt
+[55.920s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/spdlog/fmt/bundled
+[55.920s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/spdlog/fmt/bundled/printf.h
+[55.920s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/spdlog/fmt/bundled/format-inl.h
+[55.920s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/spdlog/fmt/bundled/color.h
+[55.920s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/spdlog/fmt/bundled/core.h
+[55.920s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/spdlog/fmt/bundled/compile.h
+[55.920s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/spdlog/fmt/bundled/xchar.h
+[55.920s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/spdlog/fmt/bundled/chrono.h
+[55.920s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/spdlog/fmt/bundled/os.h
+[55.920s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/spdlog/fmt/bundled/format.h
+[55.920s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/spdlog/fmt/bundled/ostream.h
+[55.920s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/spdlog/fmt/bundled/locale.h
+[55.921s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/spdlog/fmt/bundled/ranges.h
+[55.921s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/spdlog/fmt/bundled/args.h
+[55.921s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/spdlog/fmt/bin_to_hex.h
+[55.921s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/spdlog/fmt/compile.h
+[55.921s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/spdlog/fmt/xchar.h
+[55.921s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/spdlog/fmt/chrono.h
+[55.921s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/spdlog/fmt/ostr.h
+[55.921s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/spdlog/fmt/fmt.h
+[55.921s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/spdlog/pattern_formatter.h
+[55.921s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/spdlog/common.h
+[55.921s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/spdlog/async.h
+[55.921s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/spdlog/async_logger.h
+[55.921s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/include/spdlog/stopwatch.h
+[55.921s] -- Up-to-date: /home/group3-robot/robp_group3/install/micro_ros_agent/lib
+[55.921s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/lib/pkgconfig
+[55.921s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/lib/pkgconfig/spdlog.pc
+[55.921s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/lib/libspdlog.a
+[55.921s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/lib/cmake
+[55.921s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/lib/cmake/spdlog
+[55.921s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/lib/cmake/spdlog/spdlogConfigVersion.cmake
+[55.921s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/lib/cmake/spdlog/spdlogConfig.cmake
+[55.922s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/lib/cmake/spdlog/spdlogConfigTargets-release.cmake
+[55.922s] -- Installing: /home/group3-robot/robp_group3/install/micro_ros_agent/lib/cmake/spdlog/spdlogConfigTargets.cmake
+[55.933s] [ 50%] [34m[1mCompleted 'xrceagent'[0m
+[55.957s] [ 50%] Built target xrceagent
+[55.972s] [ 56%] [34m[1mCreating directories for 'micro_ros_agent'[0m
+[55.992s] [ 62%] [34m[1mNo download step for 'micro_ros_agent'[0m
+[56.010s] [ 68%] [34m[1mNo update step for 'micro_ros_agent'[0m
+[56.029s] [ 75%] [34m[1mNo patch step for 'micro_ros_agent'[0m
+[56.049s] [ 81%] [34m[1mPerforming configure step for 'micro_ros_agent'[0m
+[56.056s] loading initial cache file /home/group3-robot/robp_group3/build/micro_ros_agent/micro_ros_agent-prefix/tmp/micro_ros_agent-cache-.cmake
+[56.062s] -- Found ament_cmake: 2.5.3 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[56.186s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[56.249s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[56.313s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[56.315s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[56.394s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[56.394s] -- Found Threads: TRUE  
+[56.398s] -- Found rosidl_cmake: 4.6.5 (/opt/ros/jazzy/share/rosidl_cmake/cmake)
+[56.399s] -- Found rosidl_adapter: 4.6.5 (/opt/ros/jazzy/share/rosidl_adapter/cmake)
+[56.408s] -- Found fastrtps_cmake_module: 3.6.1 (/opt/ros/jazzy/share/fastrtps_cmake_module/cmake)
+[56.409s] -- Found rmw_dds_common: 3.1.0 (/opt/ros/jazzy/share/rmw_dds_common/cmake)
+[56.430s] -- Found rosidl_generator_c: 4.6.5 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[56.439s] -- Found rosidl_generator_cpp: 4.6.5 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[56.445s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[56.457s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[56.470s] -- Found rmw_fastrtps_shared_cpp: 8.4.1 (/opt/ros/jazzy/share/rmw_fastrtps_shared_cpp/cmake)
+[56.492s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+[56.493s] -- Found ament_lint_auto: 0.17.1 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+[56.495s] -- Found ament_cmake_gtest: 2.5.3 (/opt/ros/jazzy/share/ament_cmake_gtest/cmake)
+[56.495s] -- Found micro_ros_msgs: 5.0.2 (/home/group3-robot/robp_group3/install/micro_ros_msgs/share/micro_ros_msgs/cmake)
+[56.578s] -- Configuring done (0.5s)
+[56.585s] -- Generating done (0.0s)
+[56.588s] -- Build files have been written to: /home/group3-robot/robp_group3/build/micro_ros_agent
+[56.605s] [ 87%] [34m[1mPerforming build step for 'micro_ros_agent'[0m
+[56.642s] [ 33%] [32mBuilding CXX object CMakeFiles/micro_ros_agent.dir/src/main.cpp.o[0m
+[56.642s] [ 33%] [32mBuilding CXX object CMakeFiles/micro_ros_agent.dir/src/agent/Agent.cpp.o[0m
+[56.642s] [ 50%] [32mBuilding CXX object CMakeFiles/micro_ros_agent.dir/src/agent/graph_manager/graph_typesupport.cpp.o[0m
+[56.644s] [ 66%] [32mBuilding CXX object CMakeFiles/micro_ros_agent.dir/src/agent/graph_manager/graph_manager.cpp.o[0m
+[56.644s] [ 83%] [32mBuilding CXX object CMakeFiles/micro_ros_agent.dir/src/agent/utils/demangle.cpp.o[0m
+[59.587s] [100%] [32m[1mLinking CXX executable micro_ros_agent[0m
+[59.847s] [100%] Built target micro_ros_agent
+[59.867s] [34m[1mNo install step for 'micro_ros_agent'[0m
+[59.887s] [34m[1mCompleted 'micro_ros_agent'[0m
+[59.918s] Built target micro_ros_agent
+[59.930s] Invoked command in '/home/group3-robot/robp_group3/build/micro_ros_agent' returned '0': AMENT_PREFIX_PATH=/home/group3-robot/robp_group3/install/micro_ros_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/group3-robot/robp_group3/install/micro_ros_msgs:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/group3-robot/robp_group3/install/micro_ros_msgs/lib:/home/group3-robot/robp_group3/install/usb_cam/lib:/home/group3-robot/robp_group3/install/robp_phidgets_temperature/lib:/home/group3-robot/robp_group3/install/robp_phidgets_spatial/lib:/home/group3-robot/robp_group3/install/robp_phidgets_motors/lib:/home/group3-robot/robp_group3/install/robp_phidgets_encoders/lib:/home/group3-robot/robp_group3/install/robp_interfaces/lib:/home/group3-robot/robp_group3/install/micro_ros_agent/lib:/home/group3-robot/robp_group3/install/drive_base_msgs/lib:/home/group3-robot/robp_group3/robp_ws/install/usb_cam/lib:/home/group3-robot/robp_group3/robp_ws/install/robp_phidgets_temperature/lib:/home/group3-robot/robp_group3/robp_ws/install/robp_phidgets_spatial/lib:/home/group3-robot/robp_group3/robp_ws/install/robp_phidgets_motors/lib:/home/group3-robot/robp_group3/robp_ws/install/robp_phidgets_encoders/lib:/home/group3-robot/robp_group3/robp_ws/install/robp_interfaces/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/libphidget22/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib PYTHONPATH=/home/group3-robot/robp_group3/install/micro_ros_msgs/lib/python3.12/site-packages:/home/group3-robot/robp_group3/build/robp_launch:/home/group3-robot/robp_group3/install/robp_launch/lib/python3.12/site-packages:/home/group3-robot/robp_group3/build/odometry:/home/group3-robot/robp_group3/install/odometry/lib/python3.12/site-packages:/home/group3-robot/robp_group3/install/robp_interfaces/lib/python3.12/site-packages:/home/group3-robot/robp_group3/build/robp_boot_camp_launch:/home/group3-robot/robp_group3/install/robp_boot_camp_launch/lib/python3.12/site-packages:/home/group3-robot/robp_group3/build/localization:/home/group3-robot/robp_group3/install/localization/lib/python3.12/site-packages:/home/group3-robot/robp_group3/build/behavior_tree:/home/group3-robot/robp_group3/install/behavior_tree/lib/python3.12/site-packages:/home/group3-robot/robp_group3/build/path_planner:/home/group3-robot/robp_group3/install/path_planner/lib/python3.12/site-packages:/home/group3-robot/robp_group3/build/mapping:/home/group3-robot/robp_group3/install/mapping/lib/python3.12/site-packages:/home/group3-robot/robp_group3/build/map_file:/home/group3-robot/robp_group3/install/map_file/lib/python3.12/site-packages:/home/group3-robot/robp_group3/build/joystick_teleop:/home/group3-robot/robp_group3/install/joystick_teleop/lib/python3.12/site-packages:/home/group3-robot/robp_group3/build/handle_objects:/home/group3-robot/robp_group3/install/handle_objects/lib/python3.12/site-packages:/home/group3-robot/robp_group3/install/drive_base_msgs/lib/python3.12/site-packages:/home/group3-robot/robp_group3/build/arm_servos_pubs_subs:/home/group3-robot/robp_group3/install/arm_servos_pubs_subs/lib/python3.12/site-packages:/home/group3-robot/robp_group3/build/arm_controller:/home/group3-robot/robp_group3/install/arm_controller/lib/python3.12/site-packages:/home/group3-robot/robp_group3/robp_ws/build/robp_launch:/home/group3-robot/robp_group3/robp_ws/install/robp_launch/lib/python3.12/site-packages:/home/group3-robot/robp_group3/robp_ws/build/odometry:/home/group3-robot/robp_group3/robp_ws/install/odometry/lib/python3.12/site-packages:/home/group3-robot/robp_group3/robp_ws/install/robp_interfaces/lib/python3.12/site-packages:/home/group3-robot/robp_group3/robp_ws/build/robp_boot_camp_launch:/home/group3-robot/robp_group3/robp_ws/install/robp_boot_camp_launch/lib/python3.12/site-packages:/home/group3-robot/robp_group3/robp_ws/build/localization:/home/group3-robot/robp_group3/robp_ws/install/localization/lib/python3.12/site-packages:/home/group3-robot/robp_group3/robp_ws/build/behavior_tree:/home/group3-robot/robp_group3/robp_ws/install/behavior_tree/lib/python3.12/site-packages:/home/group3-robot/robp_group3/robp_ws/build/path_planner:/home/group3-robot/robp_group3/robp_ws/install/path_planner/lib/python3.12/site-packages:/home/group3-robot/robp_group3/robp_ws/build/mapping:/home/group3-robot/robp_group3/robp_ws/install/mapping/lib/python3.12/site-packages:/home/group3-robot/robp_group3/robp_ws/build/map_file:/home/group3-robot/robp_group3/robp_ws/install/map_file/lib/python3.12/site-packages:/home/group3-robot/robp_group3/robp_ws/build/joystick_teleop:/home/group3-robot/robp_group3/robp_ws/install/joystick_teleop/lib/python3.12/site-packages:/home/group3-robot/robp_group3/robp_ws/build/handle_objects:/home/group3-robot/robp_group3/robp_ws/install/handle_objects/lib/python3.12/site-packages:/home/group3-robot/robp_group3/robp_ws/build/arm_servos_pubs_subs:/home/group3-robot/robp_group3/robp_ws/install/arm_servos_pubs_subs/lib/python3.12/site-packages:/home/group3-robot/robp_group3/robp_ws/build/arm_controller:/home/group3-robot/robp_group3/robp_ws/install/arm_controller/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/cmake --build /home/group3-robot/robp_group3/build/micro_ros_agent -- -j8 -l8
+[59.931s] Invoking command in '/home/group3-robot/robp_group3/build/micro_ros_agent': AMENT_PREFIX_PATH=/home/group3-robot/robp_group3/install/micro_ros_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/group3-robot/robp_group3/install/micro_ros_msgs:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/group3-robot/robp_group3/install/micro_ros_msgs/lib:/home/group3-robot/robp_group3/install/usb_cam/lib:/home/group3-robot/robp_group3/install/robp_phidgets_temperature/lib:/home/group3-robot/robp_group3/install/robp_phidgets_spatial/lib:/home/group3-robot/robp_group3/install/robp_phidgets_motors/lib:/home/group3-robot/robp_group3/install/robp_phidgets_encoders/lib:/home/group3-robot/robp_group3/install/robp_interfaces/lib:/home/group3-robot/robp_group3/install/micro_ros_agent/lib:/home/group3-robot/robp_group3/install/drive_base_msgs/lib:/home/group3-robot/robp_group3/robp_ws/install/usb_cam/lib:/home/group3-robot/robp_group3/robp_ws/install/robp_phidgets_temperature/lib:/home/group3-robot/robp_group3/robp_ws/install/robp_phidgets_spatial/lib:/home/group3-robot/robp_group3/robp_ws/install/robp_phidgets_motors/lib:/home/group3-robot/robp_group3/robp_ws/install/robp_phidgets_encoders/lib:/home/group3-robot/robp_group3/robp_ws/install/robp_interfaces/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/libphidget22/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib PYTHONPATH=/home/group3-robot/robp_group3/install/micro_ros_msgs/lib/python3.12/site-packages:/home/group3-robot/robp_group3/build/robp_launch:/home/group3-robot/robp_group3/install/robp_launch/lib/python3.12/site-packages:/home/group3-robot/robp_group3/build/odometry:/home/group3-robot/robp_group3/install/odometry/lib/python3.12/site-packages:/home/group3-robot/robp_group3/install/robp_interfaces/lib/python3.12/site-packages:/home/group3-robot/robp_group3/build/robp_boot_camp_launch:/home/group3-robot/robp_group3/install/robp_boot_camp_launch/lib/python3.12/site-packages:/home/group3-robot/robp_group3/build/localization:/home/group3-robot/robp_group3/install/localization/lib/python3.12/site-packages:/home/group3-robot/robp_group3/build/behavior_tree:/home/group3-robot/robp_group3/install/behavior_tree/lib/python3.12/site-packages:/home/group3-robot/robp_group3/build/path_planner:/home/group3-robot/robp_group3/install/path_planner/lib/python3.12/site-packages:/home/group3-robot/robp_group3/build/mapping:/home/group3-robot/robp_group3/install/mapping/lib/python3.12/site-packages:/home/group3-robot/robp_group3/build/map_file:/home/group3-robot/robp_group3/install/map_file/lib/python3.12/site-packages:/home/group3-robot/robp_group3/build/joystick_teleop:/home/group3-robot/robp_group3/install/joystick_teleop/lib/python3.12/site-packages:/home/group3-robot/robp_group3/build/handle_objects:/home/group3-robot/robp_group3/install/handle_objects/lib/python3.12/site-packages:/home/group3-robot/robp_group3/install/drive_base_msgs/lib/python3.12/site-packages:/home/group3-robot/robp_group3/build/arm_servos_pubs_subs:/home/group3-robot/robp_group3/install/arm_servos_pubs_subs/lib/python3.12/site-packages:/home/group3-robot/robp_group3/build/arm_controller:/home/group3-robot/robp_group3/install/arm_controller/lib/python3.12/site-packages:/home/group3-robot/robp_group3/robp_ws/build/robp_launch:/home/group3-robot/robp_group3/robp_ws/install/robp_launch/lib/python3.12/site-packages:/home/group3-robot/robp_group3/robp_ws/build/odometry:/home/group3-robot/robp_group3/robp_ws/install/odometry/lib/python3.12/site-packages:/home/group3-robot/robp_group3/robp_ws/install/robp_interfaces/lib/python3.12/site-packages:/home/group3-robot/robp_group3/robp_ws/build/robp_boot_camp_launch:/home/group3-robot/robp_group3/robp_ws/install/robp_boot_camp_launch/lib/python3.12/site-packages:/home/group3-robot/robp_group3/robp_ws/build/localization:/home/group3-robot/robp_group3/robp_ws/install/localization/lib/python3.12/site-packages:/home/group3-robot/robp_group3/robp_ws/build/behavior_tree:/home/group3-robot/robp_group3/robp_ws/install/behavior_tree/lib/python3.12/site-packages:/home/group3-robot/robp_group3/robp_ws/build/path_planner:/home/group3-robot/robp_group3/robp_ws/install/path_planner/lib/python3.12/site-packages:/home/group3-robot/robp_group3/robp_ws/build/mapping:/home/group3-robot/robp_group3/robp_ws/install/mapping/lib/python3.12/site-packages:/home/group3-robot/robp_group3/robp_ws/build/map_file:/home/group3-robot/robp_group3/robp_ws/install/map_file/lib/python3.12/site-packages:/home/group3-robot/robp_group3/robp_ws/build/joystick_teleop:/home/group3-robot/robp_group3/robp_ws/install/joystick_teleop/lib/python3.12/site-packages:/home/group3-robot/robp_group3/robp_ws/build/handle_objects:/home/group3-robot/robp_group3/robp_ws/install/handle_objects/lib/python3.12/site-packages:/home/group3-robot/robp_group3/robp_ws/build/arm_servos_pubs_subs:/home/group3-robot/robp_group3/robp_ws/install/arm_servos_pubs_subs/lib/python3.12/site-packages:/home/group3-robot/robp_group3/robp_ws/build/arm_controller:/home/group3-robot/robp_group3/robp_ws/install/arm_controller/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/cmake --install /home/group3-robot/robp_group3/build/micro_ros_agent
+[59.938s] -- Install configuration: ""
+[59.938s] -- Execute custom install script
+[59.939s] -- Symlinking: /home/group3-robot/robp_group3/install/micro_ros_agent/share/ament_index/resource_index/package_run_dependencies/micro_ros_agent
+[59.948s] -- Symlinking: /home/group3-robot/robp_group3/install/micro_ros_agent/share/ament_index/resource_index/parent_prefix_path/micro_ros_agent
+[59.955s] -- Symlinking: /home/group3-robot/robp_group3/install/micro_ros_agent/share/micro_ros_agent/environment/ament_prefix_path.sh
+[59.963s] -- Symlinking: /home/group3-robot/robp_group3/install/micro_ros_agent/share/micro_ros_agent/environment/ament_prefix_path.dsv
+[59.970s] -- Symlinking: /home/group3-robot/robp_group3/install/micro_ros_agent/share/micro_ros_agent/environment/path.sh
+[59.976s] -- Symlinking: /home/group3-robot/robp_group3/install/micro_ros_agent/share/micro_ros_agent/environment/path.dsv
+[59.982s] -- Symlinking: /home/group3-robot/robp_group3/install/micro_ros_agent/share/micro_ros_agent/local_setup.bash
+[59.988s] -- Symlinking: /home/group3-robot/robp_group3/install/micro_ros_agent/share/micro_ros_agent/local_setup.sh
+[59.994s] -- Symlinking: /home/group3-robot/robp_group3/install/micro_ros_agent/share/micro_ros_agent/local_setup.zsh
+[60.000s] -- Symlinking: /home/group3-robot/robp_group3/install/micro_ros_agent/share/micro_ros_agent/local_setup.dsv
+[60.006s] -- Symlinking: /home/group3-robot/robp_group3/install/micro_ros_agent/share/micro_ros_agent/package.dsv
+[60.012s] -- Symlinking: /home/group3-robot/robp_group3/install/micro_ros_agent/share/ament_index/resource_index/packages/micro_ros_agent
+[60.018s] -- Symlinking: /home/group3-robot/robp_group3/install/micro_ros_agent/share/micro_ros_agent/cmake/ament_cmake_export_dependencies-extras.cmake
+[60.024s] -- Symlinking: /home/group3-robot/robp_group3/install/micro_ros_agent/share/micro_ros_agent/cmake/micro_ros_agentConfig.cmake
+[60.030s] -- Symlinking: /home/group3-robot/robp_group3/install/micro_ros_agent/share/micro_ros_agent/cmake/micro_ros_agentConfig-version.cmake
+[60.036s] -- Symlinking: /home/group3-robot/robp_group3/install/micro_ros_agent/share/micro_ros_agent/package.xml
+[60.042s] -- Symlinking: /home/group3-robot/robp_group3/install/micro_ros_agent/lib/micro_ros_agent/micro_ros_agent
+[60.048s] -- Symlinking: /home/group3-robot/robp_group3/install/micro_ros_agent/share/micro_ros_agent/launch/micro_ros_agent_launch.py
+[60.056s] Invoked command in '/home/group3-robot/robp_group3/build/micro_ros_agent' returned '0': AMENT_PREFIX_PATH=/home/group3-robot/robp_group3/install/micro_ros_msgs:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/group3-robot/robp_group3/install/micro_ros_msgs:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/group3-robot/robp_group3/install/micro_ros_msgs/lib:/home/group3-robot/robp_group3/install/usb_cam/lib:/home/group3-robot/robp_group3/install/robp_phidgets_temperature/lib:/home/group3-robot/robp_group3/install/robp_phidgets_spatial/lib:/home/group3-robot/robp_group3/install/robp_phidgets_motors/lib:/home/group3-robot/robp_group3/install/robp_phidgets_encoders/lib:/home/group3-robot/robp_group3/install/robp_interfaces/lib:/home/group3-robot/robp_group3/install/micro_ros_agent/lib:/home/group3-robot/robp_group3/install/drive_base_msgs/lib:/home/group3-robot/robp_group3/robp_ws/install/usb_cam/lib:/home/group3-robot/robp_group3/robp_ws/install/robp_phidgets_temperature/lib:/home/group3-robot/robp_group3/robp_ws/install/robp_phidgets_spatial/lib:/home/group3-robot/robp_group3/robp_ws/install/robp_phidgets_motors/lib:/home/group3-robot/robp_group3/robp_ws/install/robp_phidgets_encoders/lib:/home/group3-robot/robp_group3/robp_ws/install/robp_interfaces/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/libphidget22/lib:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib PYTHONPATH=/home/group3-robot/robp_group3/install/micro_ros_msgs/lib/python3.12/site-packages:/home/group3-robot/robp_group3/build/robp_launch:/home/group3-robot/robp_group3/install/robp_launch/lib/python3.12/site-packages:/home/group3-robot/robp_group3/build/odometry:/home/group3-robot/robp_group3/install/odometry/lib/python3.12/site-packages:/home/group3-robot/robp_group3/install/robp_interfaces/lib/python3.12/site-packages:/home/group3-robot/robp_group3/build/robp_boot_camp_launch:/home/group3-robot/robp_group3/install/robp_boot_camp_launch/lib/python3.12/site-packages:/home/group3-robot/robp_group3/build/localization:/home/group3-robot/robp_group3/install/localization/lib/python3.12/site-packages:/home/group3-robot/robp_group3/build/behavior_tree:/home/group3-robot/robp_group3/install/behavior_tree/lib/python3.12/site-packages:/home/group3-robot/robp_group3/build/path_planner:/home/group3-robot/robp_group3/install/path_planner/lib/python3.12/site-packages:/home/group3-robot/robp_group3/build/mapping:/home/group3-robot/robp_group3/install/mapping/lib/python3.12/site-packages:/home/group3-robot/robp_group3/build/map_file:/home/group3-robot/robp_group3/install/map_file/lib/python3.12/site-packages:/home/group3-robot/robp_group3/build/joystick_teleop:/home/group3-robot/robp_group3/install/joystick_teleop/lib/python3.12/site-packages:/home/group3-robot/robp_group3/build/handle_objects:/home/group3-robot/robp_group3/install/handle_objects/lib/python3.12/site-packages:/home/group3-robot/robp_group3/install/drive_base_msgs/lib/python3.12/site-packages:/home/group3-robot/robp_group3/build/arm_servos_pubs_subs:/home/group3-robot/robp_group3/install/arm_servos_pubs_subs/lib/python3.12/site-packages:/home/group3-robot/robp_group3/build/arm_controller:/home/group3-robot/robp_group3/install/arm_controller/lib/python3.12/site-packages:/home/group3-robot/robp_group3/robp_ws/build/robp_launch:/home/group3-robot/robp_group3/robp_ws/install/robp_launch/lib/python3.12/site-packages:/home/group3-robot/robp_group3/robp_ws/build/odometry:/home/group3-robot/robp_group3/robp_ws/install/odometry/lib/python3.12/site-packages:/home/group3-robot/robp_group3/robp_ws/install/robp_interfaces/lib/python3.12/site-packages:/home/group3-robot/robp_group3/robp_ws/build/robp_boot_camp_launch:/home/group3-robot/robp_group3/robp_ws/install/robp_boot_camp_launch/lib/python3.12/site-packages:/home/group3-robot/robp_group3/robp_ws/build/localization:/home/group3-robot/robp_group3/robp_ws/install/localization/lib/python3.12/site-packages:/home/group3-robot/robp_group3/robp_ws/build/behavior_tree:/home/group3-robot/robp_group3/robp_ws/install/behavior_tree/lib/python3.12/site-packages:/home/group3-robot/robp_group3/robp_ws/build/path_planner:/home/group3-robot/robp_group3/robp_ws/install/path_planner/lib/python3.12/site-packages:/home/group3-robot/robp_group3/robp_ws/build/mapping:/home/group3-robot/robp_group3/robp_ws/install/mapping/lib/python3.12/site-packages:/home/group3-robot/robp_group3/robp_ws/build/map_file:/home/group3-robot/robp_group3/robp_ws/install/map_file/lib/python3.12/site-packages:/home/group3-robot/robp_group3/robp_ws/build/joystick_teleop:/home/group3-robot/robp_group3/robp_ws/install/joystick_teleop/lib/python3.12/site-packages:/home/group3-robot/robp_group3/robp_ws/build/handle_objects:/home/group3-robot/robp_group3/robp_ws/install/handle_objects/lib/python3.12/site-packages:/home/group3-robot/robp_group3/robp_ws/build/arm_servos_pubs_subs:/home/group3-robot/robp_group3/robp_ws/install/arm_servos_pubs_subs/lib/python3.12/site-packages:/home/group3-robot/robp_group3/robp_ws/build/arm_controller:/home/group3-robot/robp_group3/robp_ws/install/arm_controller/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/cmake --install /home/group3-robot/robp_group3/build/micro_ros_agent

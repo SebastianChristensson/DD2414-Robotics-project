@@ -6,7 +6,7 @@ from rclpy.node import Node
 from py_trees_ros.trees import BehaviourTree
 from handle_objects.pick_objects import Place, Lift, Move2Pick, DetectObject
 from path_planner.path_planner import CarrotPlanner
-from behavior_tree.goCollect_bhv import goCollect, goPlace
+from behavior_tree.goCollect_bhv import goTo
 from rclpy.executors import MultiThreadedExecutor
 
 class PickBT(Node):
@@ -29,10 +29,10 @@ class PickBT(Node):
         x_box = 0.8
         y_box = 0.3
         # Initialize behaviors and pass ROS node to them
-        go_collect = goCollect(x_object, y_object)
+        go_collect = goTo(x_object, y_object, name = 'go_collect')
         move_to_pick = Move2Pick()
         obj_tuck_bhv = Lift()
-        go_place = goPlace(x_box, y_box)
+        go_place = goTo(x_box, y_box, name = 'go_place')
         place = Place()
         
         root.add_children([go_collect, move_to_pick, obj_tuck_bhv, go_place, place]) #, move_to_pick, obj_tuck_bhv
