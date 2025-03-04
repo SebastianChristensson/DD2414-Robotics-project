@@ -4,7 +4,7 @@ import py_trees
 import py_trees_ros
 from rclpy.node import Node
 from py_trees_ros.trees import BehaviourTree
-from handle_objects.pick_objects import InitTuckArm, ObjTuckArm, Move2Pick, DetectObject
+from handle_objects.pick_objects import Place, Lift, Move2Pick, DetectObject
 from path_planner.path_planner import CarrotPlanner
 from behavior_tree.goCollect_bhv import goCollect
 from rclpy.executors import MultiThreadedExecutor
@@ -23,12 +23,19 @@ class PickBT(Node):
         # Create the root as a Sequence node (default memory=False is fine here)
         root = py_trees.composites.Sequence(name="Root", memory= False)
 
+        # define pick and place locations
+        x_object = 0.5
+        y_object = 0.0
+        x_box = 0.8
+        y_box = 0.3
         # Initialize behaviors and pass ROS node to them
-        collect = goCollect()
+        go_collect = goCollect(x_object, y_object)
         move_to_pick = Move2Pick()
-        obj_tuck_bhv = ObjTuckArm()
+        obj_tuck_bhv = Lift()
+        go_place = goCollect(x_box, y_box)
+        place = Place()
         
-        root.add_children([collect, move_to_pick, obj_tuck_bhv]) #, move_to_pick, obj_tuck_bhv
+        root.add_children([go_collect, move_to_pick, obj_tuck_bhv, go_place, place]) #, move_to_pick, obj_tuck_bhv
         #root.add_children([obj_tuck_bhv])
         
         return root
