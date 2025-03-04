@@ -14,15 +14,21 @@ CMakeFiles/robp_interfaces__rosidl_generator_c.dir/rosidl_generator_c/robp_inter
  /usr/include/x86_64-linux-gnu/bits/types/__locale_t.h \
  /usr/include/strings.h \
 <<<<<<< HEAD
+<<<<<<< HEAD
  /opt/ros/jazzy/include/rosidl_typesupport_interface/rosidl_typesupport_interface/macros.h \
  /home/group3-robot/robp_group3/build/robp_interfaces/rosidl_generator_c/robp_interfaces/srv/detail/box_position_srv__struct.h \
 =======
+=======
+>>>>>>> 02c1642 (build stuff)
  /home/group3-robot/robp_group3/build/robp_interfaces/rosidl_generator_c/robp_interfaces/srv/detail/box_position_srv__type_support.h \
  /opt/ros/jazzy/include/rosidl_typesupport_interface/rosidl_typesupport_interface/macros.h \
  /home/group3-robot/robp_group3/build/robp_interfaces/rosidl_generator_c/robp_interfaces/msg/rosidl_generator_c__visibility_control.h \
  /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/message_type_support_struct.h \
  /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/type_description/type_description__struct.h \
+<<<<<<< HEAD
 >>>>>>> 50fe51d (build stuff)
+=======
+>>>>>>> 02c1642 (build stuff)
  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdbool.h \
  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdint.h /usr/include/stdint.h \
  /usr/include/x86_64-linux-gnu/bits/types.h \
@@ -78,6 +84,7 @@ CMakeFiles/robp_interfaces__rosidl_generator_c.dir/rosidl_generator_c/robp_inter
  /usr/include/x86_64-linux-gnu/bits/struct_rwlock.h /usr/include/alloca.h \
  /usr/include/x86_64-linux-gnu/bits/stdlib-float.h \
 <<<<<<< HEAD
+<<<<<<< HEAD
  /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/action_type_support_struct.h \
  /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/message_type_support_struct.h \
  /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/type_description/type_description__struct.h \
@@ -101,3 +108,6 @@ CMakeFiles/robp_interfaces__rosidl_generator_c.dir/rosidl_generator_c/robp_inter
 =======
  /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/action_type_support_struct.h
 >>>>>>> 50fe51d (build stuff)
+=======
+ /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/action_type_support_struct.h
+>>>>>>> 02c1642 (build stuff)

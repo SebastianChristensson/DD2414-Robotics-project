@@ -5,6 +5,7 @@
 #include <string.h>
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 #include "robp_interfaces/msg/detail/box_position__type_support.h"
 #include "robp_interfaces/msg/detail/box_position__struct.h"
@@ -12,6 +13,11 @@
 #include "rosidl_typesupport_interface/macros.h"
 #include "robp_interfaces/msg/detail/box_position__type_support.h"
 #include "robp_interfaces/msg/detail/box_position__struct.h"
+=======
+#include "robp_interfaces/msg/detail/box_position__type_support.h"
+#include "robp_interfaces/msg/detail/box_position__struct.h"
+#include "rosidl_typesupport_interface/macros.h"
+>>>>>>> 02c1642 (build stuff)
 #include "robp_interfaces/msg/detail/box_position__functions.h"
 
 #ifdef __cplusplus

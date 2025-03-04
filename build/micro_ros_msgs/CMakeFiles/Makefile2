@@ -177,8 +177,11 @@ CMakeFiles/micro_ros_msgs_uninstall.dir/clean:
 
 # All Build rule for target.
 <<<<<<< HEAD
+<<<<<<< HEAD
 CMakeFiles/micro_ros_msgs.dir/all: CMakeFiles/micro_ros_msgs__rosidl_typesupport_cpp.dir/all
 =======
+=======
+>>>>>>> 02c1642 (build stuff)
 CMakeFiles/micro_ros_msgs.dir/all: CMakeFiles/micro_ros_msgs__rosidl_typesupport_fastrtps_cpp.dir/all
 CMakeFiles/micro_ros_msgs.dir/all: CMakeFiles/micro_ros_msgs__rosidl_typesupport_introspection_cpp.dir/all
 CMakeFiles/micro_ros_msgs.dir/all: CMakeFiles/micro_ros_msgs__rosidl_typesupport_cpp.dir/all
@@ -186,6 +189,7 @@ CMakeFiles/micro_ros_msgs.dir/all: CMakeFiles/micro_ros_msgs__rosidl_typesupport
 CMakeFiles/micro_ros_msgs.dir/all: CMakeFiles/micro_ros_msgs__rosidl_typesupport_c.dir/all
 CMakeFiles/micro_ros_msgs.dir/all: CMakeFiles/micro_ros_msgs__cpp.dir/all
 CMakeFiles/micro_ros_msgs.dir/all: CMakeFiles/micro_ros_msgs__rosidl_generator_type_description.dir/all
+<<<<<<< HEAD
 >>>>>>> 50fe51d (build stuff)
 CMakeFiles/micro_ros_msgs.dir/all: CMakeFiles/micro_ros_msgs__rosidl_generator_c.dir/all
 CMakeFiles/micro_ros_msgs.dir/all: CMakeFiles/micro_ros_msgs__rosidl_typesupport_fastrtps_c.dir/all
@@ -195,6 +199,10 @@ CMakeFiles/micro_ros_msgs.dir/all: CMakeFiles/micro_ros_msgs__rosidl_typesupport
 CMakeFiles/micro_ros_msgs.dir/all: CMakeFiles/micro_ros_msgs__rosidl_typesupport_introspection_c.dir/all
 CMakeFiles/micro_ros_msgs.dir/all: CMakeFiles/micro_ros_msgs__rosidl_typesupport_c.dir/all
 CMakeFiles/micro_ros_msgs.dir/all: CMakeFiles/micro_ros_msgs__cpp.dir/all
+=======
+CMakeFiles/micro_ros_msgs.dir/all: CMakeFiles/micro_ros_msgs__rosidl_generator_c.dir/all
+CMakeFiles/micro_ros_msgs.dir/all: CMakeFiles/micro_ros_msgs__rosidl_typesupport_fastrtps_c.dir/all
+>>>>>>> 02c1642 (build stuff)
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/micro_ros_msgs.dir/build.make CMakeFiles/micro_ros_msgs.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/micro_ros_msgs.dir/build.make CMakeFiles/micro_ros_msgs.dir/build
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/group3-robot/robp_group3/build/micro_ros_msgs/CMakeFiles --progress-num= "Built target micro_ros_msgs"
@@ -376,8 +384,13 @@ CMakeFiles/micro_ros_msgs__cpp.dir/clean:
 # Target rules for target CMakeFiles/micro_ros_msgs__rosidl_typesupport_fastrtps_cpp.dir
 
 # All Build rule for target.
+<<<<<<< HEAD
 CMakeFiles/micro_ros_msgs__rosidl_typesupport_fastrtps_cpp.dir/all: CMakeFiles/micro_ros_msgs__rosidl_generator_c.dir/all
 CMakeFiles/micro_ros_msgs__rosidl_typesupport_fastrtps_cpp.dir/all: CMakeFiles/micro_ros_msgs__cpp.dir/all
+=======
+CMakeFiles/micro_ros_msgs__rosidl_typesupport_fastrtps_cpp.dir/all: CMakeFiles/micro_ros_msgs__cpp.dir/all
+CMakeFiles/micro_ros_msgs__rosidl_typesupport_fastrtps_cpp.dir/all: CMakeFiles/micro_ros_msgs__rosidl_generator_c.dir/all
+>>>>>>> 02c1642 (build stuff)
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/micro_ros_msgs__rosidl_typesupport_fastrtps_cpp.dir/build.make CMakeFiles/micro_ros_msgs__rosidl_typesupport_fastrtps_cpp.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/micro_ros_msgs__rosidl_typesupport_fastrtps_cpp.dir/build.make CMakeFiles/micro_ros_msgs__rosidl_typesupport_fastrtps_cpp.dir/build
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/group3-robot/robp_group3/build/micro_ros_msgs/CMakeFiles --progress-num=34,35,36,37,38 "Built target micro_ros_msgs__rosidl_typesupport_fastrtps_cpp"
@@ -403,8 +416,13 @@ CMakeFiles/micro_ros_msgs__rosidl_typesupport_fastrtps_cpp.dir/clean:
 # Target rules for target CMakeFiles/micro_ros_msgs__rosidl_typesupport_introspection_cpp.dir
 
 # All Build rule for target.
+<<<<<<< HEAD
 CMakeFiles/micro_ros_msgs__rosidl_typesupport_introspection_cpp.dir/all: CMakeFiles/micro_ros_msgs__rosidl_generator_c.dir/all
 CMakeFiles/micro_ros_msgs__rosidl_typesupport_introspection_cpp.dir/all: CMakeFiles/micro_ros_msgs__cpp.dir/all
+=======
+CMakeFiles/micro_ros_msgs__rosidl_typesupport_introspection_cpp.dir/all: CMakeFiles/micro_ros_msgs__cpp.dir/all
+CMakeFiles/micro_ros_msgs__rosidl_typesupport_introspection_cpp.dir/all: CMakeFiles/micro_ros_msgs__rosidl_generator_c.dir/all
+>>>>>>> 02c1642 (build stuff)
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/micro_ros_msgs__rosidl_typesupport_introspection_cpp.dir/build.make CMakeFiles/micro_ros_msgs__rosidl_typesupport_introspection_cpp.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/micro_ros_msgs__rosidl_typesupport_introspection_cpp.dir/build.make CMakeFiles/micro_ros_msgs__rosidl_typesupport_introspection_cpp.dir/build
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/group3-robot/robp_group3/build/micro_ros_msgs/CMakeFiles --progress-num=44,45,46,47,48 "Built target micro_ros_msgs__rosidl_typesupport_introspection_cpp"
@@ -430,8 +448,13 @@ CMakeFiles/micro_ros_msgs__rosidl_typesupport_introspection_cpp.dir/clean:
 # Target rules for target CMakeFiles/micro_ros_msgs__rosidl_typesupport_cpp.dir
 
 # All Build rule for target.
+<<<<<<< HEAD
 CMakeFiles/micro_ros_msgs__rosidl_typesupport_cpp.dir/all: CMakeFiles/micro_ros_msgs__rosidl_generator_c.dir/all
 CMakeFiles/micro_ros_msgs__rosidl_typesupport_cpp.dir/all: CMakeFiles/micro_ros_msgs__cpp.dir/all
+=======
+CMakeFiles/micro_ros_msgs__rosidl_typesupport_cpp.dir/all: CMakeFiles/micro_ros_msgs__cpp.dir/all
+CMakeFiles/micro_ros_msgs__rosidl_typesupport_cpp.dir/all: CMakeFiles/micro_ros_msgs__rosidl_generator_c.dir/all
+>>>>>>> 02c1642 (build stuff)
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/micro_ros_msgs__rosidl_typesupport_cpp.dir/build.make CMakeFiles/micro_ros_msgs__rosidl_typesupport_cpp.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/micro_ros_msgs__rosidl_typesupport_cpp.dir/build.make CMakeFiles/micro_ros_msgs__rosidl_typesupport_cpp.dir/build
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/group3-robot/robp_group3/build/micro_ros_msgs/CMakeFiles --progress-num=24,25,26,27,28 "Built target micro_ros_msgs__rosidl_typesupport_cpp"
@@ -510,6 +533,7 @@ CMakeFiles/ament_cmake_python_build_micro_ros_msgs_egg.dir/clean:
 
 # All Build rule for target.
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 CMakeFiles/micro_ros_msgs__rosidl_generator_py.dir/all: micro_ros_msgs__py/CMakeFiles/micro_ros_msgs__py.dir/all
 CMakeFiles/micro_ros_msgs__rosidl_generator_py.dir/all: CMakeFiles/micro_ros_msgs__rosidl_typesupport_c.dir/all
@@ -517,6 +541,11 @@ CMakeFiles/micro_ros_msgs__rosidl_generator_py.dir/all: CMakeFiles/micro_ros_msg
 CMakeFiles/micro_ros_msgs__rosidl_generator_py.dir/all: CMakeFiles/micro_ros_msgs__rosidl_generator_c.dir/all
 CMakeFiles/micro_ros_msgs__rosidl_generator_py.dir/all: micro_ros_msgs__py/CMakeFiles/micro_ros_msgs__py.dir/all
 CMakeFiles/micro_ros_msgs__rosidl_generator_py.dir/all: CMakeFiles/micro_ros_msgs__rosidl_typesupport_c.dir/all
+=======
+CMakeFiles/micro_ros_msgs__rosidl_generator_py.dir/all: micro_ros_msgs__py/CMakeFiles/micro_ros_msgs__py.dir/all
+CMakeFiles/micro_ros_msgs__rosidl_generator_py.dir/all: CMakeFiles/micro_ros_msgs__rosidl_typesupport_c.dir/all
+CMakeFiles/micro_ros_msgs__rosidl_generator_py.dir/all: CMakeFiles/micro_ros_msgs__rosidl_generator_c.dir/all
+>>>>>>> 02c1642 (build stuff)
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/micro_ros_msgs__rosidl_generator_py.dir/build.make CMakeFiles/micro_ros_msgs__rosidl_generator_py.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/micro_ros_msgs__rosidl_generator_py.dir/build.make CMakeFiles/micro_ros_msgs__rosidl_generator_py.dir/build
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/group3-robot/robp_group3/build/micro_ros_msgs/CMakeFiles --progress-num=14,15,16,17 "Built target micro_ros_msgs__rosidl_generator_py"
@@ -547,8 +576,11 @@ CMakeFiles/micro_ros_msgs_s__rosidl_typesupport_fastrtps_c.dir/all: micro_ros_ms
 CMakeFiles/micro_ros_msgs_s__rosidl_typesupport_fastrtps_c.dir/all: CMakeFiles/micro_ros_msgs__rosidl_typesupport_c.dir/all
 CMakeFiles/micro_ros_msgs_s__rosidl_typesupport_fastrtps_c.dir/all: CMakeFiles/micro_ros_msgs__rosidl_generator_c.dir/all
 CMakeFiles/micro_ros_msgs_s__rosidl_typesupport_fastrtps_c.dir/all: CMakeFiles/micro_ros_msgs__rosidl_typesupport_fastrtps_c.dir/all
+<<<<<<< HEAD
 CMakeFiles/micro_ros_msgs_s__rosidl_typesupport_fastrtps_c.dir/all: micro_ros_msgs__py/CMakeFiles/micro_ros_msgs__py.dir/all
 CMakeFiles/micro_ros_msgs_s__rosidl_typesupport_fastrtps_c.dir/all: CMakeFiles/micro_ros_msgs__rosidl_typesupport_c.dir/all
+=======
+>>>>>>> 02c1642 (build stuff)
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/micro_ros_msgs_s__rosidl_typesupport_fastrtps_c.dir/build.make CMakeFiles/micro_ros_msgs_s__rosidl_typesupport_fastrtps_c.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/micro_ros_msgs_s__rosidl_typesupport_fastrtps_c.dir/build.make CMakeFiles/micro_ros_msgs_s__rosidl_typesupport_fastrtps_c.dir/build
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/group3-robot/robp_group3/build/micro_ros_msgs/CMakeFiles --progress-num=51,52 "Built target micro_ros_msgs_s__rosidl_typesupport_fastrtps_c"
@@ -576,6 +608,7 @@ CMakeFiles/micro_ros_msgs_s__rosidl_typesupport_fastrtps_c.dir/clean:
 # All Build rule for target.
 CMakeFiles/micro_ros_msgs_s__rosidl_typesupport_introspection_c.dir/all: CMakeFiles/micro_ros_msgs__rosidl_generator_py.dir/all
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 CMakeFiles/micro_ros_msgs_s__rosidl_typesupport_introspection_c.dir/all: micro_ros_msgs__py/CMakeFiles/micro_ros_msgs__py.dir/all
 CMakeFiles/micro_ros_msgs_s__rosidl_typesupport_introspection_c.dir/all: CMakeFiles/micro_ros_msgs__rosidl_typesupport_introspection_c.dir/all
@@ -585,6 +618,12 @@ CMakeFiles/micro_ros_msgs_s__rosidl_typesupport_introspection_c.dir/all: CMakeFi
 CMakeFiles/micro_ros_msgs_s__rosidl_typesupport_introspection_c.dir/all: micro_ros_msgs__py/CMakeFiles/micro_ros_msgs__py.dir/all
 CMakeFiles/micro_ros_msgs_s__rosidl_typesupport_introspection_c.dir/all: CMakeFiles/micro_ros_msgs__rosidl_typesupport_introspection_c.dir/all
 CMakeFiles/micro_ros_msgs_s__rosidl_typesupport_introspection_c.dir/all: CMakeFiles/micro_ros_msgs__rosidl_typesupport_c.dir/all
+=======
+CMakeFiles/micro_ros_msgs_s__rosidl_typesupport_introspection_c.dir/all: micro_ros_msgs__py/CMakeFiles/micro_ros_msgs__py.dir/all
+CMakeFiles/micro_ros_msgs_s__rosidl_typesupport_introspection_c.dir/all: CMakeFiles/micro_ros_msgs__rosidl_typesupport_introspection_c.dir/all
+CMakeFiles/micro_ros_msgs_s__rosidl_typesupport_introspection_c.dir/all: CMakeFiles/micro_ros_msgs__rosidl_typesupport_c.dir/all
+CMakeFiles/micro_ros_msgs_s__rosidl_typesupport_introspection_c.dir/all: CMakeFiles/micro_ros_msgs__rosidl_generator_c.dir/all
+>>>>>>> 02c1642 (build stuff)
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/micro_ros_msgs_s__rosidl_typesupport_introspection_c.dir/build.make CMakeFiles/micro_ros_msgs_s__rosidl_typesupport_introspection_c.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/micro_ros_msgs_s__rosidl_typesupport_introspection_c.dir/build.make CMakeFiles/micro_ros_msgs_s__rosidl_typesupport_introspection_c.dir/build
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/group3-robot/robp_group3/build/micro_ros_msgs/CMakeFiles --progress-num=53,54 "Built target micro_ros_msgs_s__rosidl_typesupport_introspection_c"
@@ -614,8 +653,11 @@ CMakeFiles/micro_ros_msgs_s__rosidl_typesupport_c.dir/all: CMakeFiles/micro_ros_
 CMakeFiles/micro_ros_msgs_s__rosidl_typesupport_c.dir/all: micro_ros_msgs__py/CMakeFiles/micro_ros_msgs__py.dir/all
 CMakeFiles/micro_ros_msgs_s__rosidl_typesupport_c.dir/all: CMakeFiles/micro_ros_msgs__rosidl_typesupport_c.dir/all
 CMakeFiles/micro_ros_msgs_s__rosidl_typesupport_c.dir/all: CMakeFiles/micro_ros_msgs__rosidl_generator_c.dir/all
+<<<<<<< HEAD
 CMakeFiles/micro_ros_msgs_s__rosidl_typesupport_c.dir/all: micro_ros_msgs__py/CMakeFiles/micro_ros_msgs__py.dir/all
 CMakeFiles/micro_ros_msgs_s__rosidl_typesupport_c.dir/all: CMakeFiles/micro_ros_msgs__rosidl_typesupport_c.dir/all
+=======
+>>>>>>> 02c1642 (build stuff)
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/micro_ros_msgs_s__rosidl_typesupport_c.dir/build.make CMakeFiles/micro_ros_msgs_s__rosidl_typesupport_c.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/micro_ros_msgs_s__rosidl_typesupport_c.dir/build.make CMakeFiles/micro_ros_msgs_s__rosidl_typesupport_c.dir/build
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/group3-robot/robp_group3/build/micro_ros_msgs/CMakeFiles --progress-num=49,50 "Built target micro_ros_msgs_s__rosidl_typesupport_c"

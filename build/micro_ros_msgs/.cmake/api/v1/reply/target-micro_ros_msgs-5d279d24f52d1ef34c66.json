@@ -14,6 +14,7 @@
 		[
 			"/opt/ros/jazzy/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake",
 			"CMakeLists.txt",
+<<<<<<< HEAD
 <<<<<<<< HEAD:build/micro_ros_msgs/.cmake/api/v1/reply/target-micro_ros_msgs-48c3684dd497c6fbb02b.json
 			"/opt/ros/jazzy/share/rosidl_typesupport_cpp/cmake/rosidl_typesupport_cpp_generate_interfaces.cmake",
 			"/opt/ros/jazzy/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake",
@@ -26,6 +27,8 @@
 			"/opt/ros/jazzy/share/rosidl_typesupport_c/cmake/rosidl_typesupport_c_generate_interfaces.cmake",
 			"/opt/ros/jazzy/share/rosidl_generator_cpp/cmake/rosidl_generator_cpp_generate_interfaces.cmake"
 ========
+=======
+>>>>>>> 02c1642 (build stuff)
 			"/opt/ros/jazzy/share/rosidl_typesupport_fastrtps_cpp/cmake/rosidl_typesupport_fastrtps_cpp_generate_interfaces.cmake",
 			"/opt/ros/jazzy/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake",
 			"/opt/ros/jazzy/share/rosidl_typesupport_introspection_cpp/cmake/rosidl_typesupport_introspection_cpp_generate_interfaces.cmake",
@@ -36,7 +39,10 @@
 			"/opt/ros/jazzy/share/rosidl_generator_type_description/cmake/rosidl_generator_type_description_generate_interfaces.cmake",
 			"/opt/ros/jazzy/share/rosidl_generator_c/cmake/rosidl_generator_c_generate_interfaces.cmake",
 			"/opt/ros/jazzy/share/rosidl_typesupport_fastrtps_c/cmake/rosidl_typesupport_fastrtps_c_generate_interfaces.cmake"
+<<<<<<< HEAD
 >>>>>>>> 50fe51d (build stuff):build/micro_ros_msgs/.cmake/api/v1/reply/target-micro_ros_msgs-5d279d24f52d1ef34c66.json
+=======
+>>>>>>> 02c1642 (build stuff)
 		],
 		"nodes" : 
 		[
@@ -74,11 +80,15 @@
 			{
 				"command" : 2,
 				"file" : 2,
+<<<<<<< HEAD
 <<<<<<<< HEAD:build/micro_ros_msgs/.cmake/api/v1/reply/target-micro_ros_msgs-48c3684dd497c6fbb02b.json
 				"line" : 151,
 ========
 				"line" : 180,
 >>>>>>>> 50fe51d (build stuff):build/micro_ros_msgs/.cmake/api/v1/reply/target-micro_ros_msgs-5d279d24f52d1ef34c66.json
+=======
+				"line" : 180,
+>>>>>>> 02c1642 (build stuff)
 				"parent" : 5
 			},
 			{
@@ -94,7 +104,11 @@
 			{
 				"command" : 2,
 				"file" : 4,
+<<<<<<< HEAD
 				"line" : 179,
+=======
+				"line" : 151,
+>>>>>>> 02c1642 (build stuff)
 				"parent" : 8
 			},
 			{
@@ -110,11 +124,15 @@
 			{
 				"command" : 2,
 				"file" : 5,
+<<<<<<< HEAD
 <<<<<<<< HEAD:build/micro_ros_msgs/.cmake/api/v1/reply/target-micro_ros_msgs-48c3684dd497c6fbb02b.json
 				"line" : 161,
 ========
 				"line" : 151,
 >>>>>>>> 50fe51d (build stuff):build/micro_ros_msgs/.cmake/api/v1/reply/target-micro_ros_msgs-5d279d24f52d1ef34c66.json
+=======
+				"line" : 151,
+>>>>>>> 02c1642 (build stuff)
 				"parent" : 11
 			},
 			{
@@ -178,11 +196,15 @@
 			{
 				"command" : 2,
 				"file" : 9,
+<<<<<<< HEAD
 <<<<<<<< HEAD:build/micro_ros_msgs/.cmake/api/v1/reply/target-micro_ros_msgs-48c3684dd497c6fbb02b.json
 				"line" : 157,
 ========
 				"line" : 97,
 >>>>>>>> 50fe51d (build stuff):build/micro_ros_msgs/.cmake/api/v1/reply/target-micro_ros_msgs-5d279d24f52d1ef34c66.json
+=======
+				"line" : 97,
+>>>>>>> 02c1642 (build stuff)
 				"parent" : 23
 			},
 			{
@@ -198,7 +220,11 @@
 			{
 				"command" : 2,
 				"file" : 10,
+<<<<<<< HEAD
 				"line" : 151,
+=======
+				"line" : 179,
+>>>>>>> 02c1642 (build stuff)
 				"parent" : 26
 			},
 			{
@@ -214,7 +240,11 @@
 			{
 				"command" : 2,
 				"file" : 11,
+<<<<<<< HEAD
 				"line" : 164,
+=======
+				"line" : 161,
+>>>>>>> 02c1642 (build stuff)
 				"parent" : 29
 			}
 		]
@@ -223,6 +253,7 @@
 	[
 		{
 			"backtrace" : 6,
+<<<<<<< HEAD
 <<<<<<<< HEAD:build/micro_ros_msgs/.cmake/api/v1/reply/target-micro_ros_msgs-48c3684dd497c6fbb02b.json
 			"id" : "micro_ros_msgs__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df"
 		},
@@ -242,6 +273,8 @@
 			"backtrace" : 18,
 ========
 >>>>>>>> 50fe51d (build stuff):build/micro_ros_msgs/.cmake/api/v1/reply/target-micro_ros_msgs-5d279d24f52d1ef34c66.json
+=======
+>>>>>>> 02c1642 (build stuff)
 			"id" : "micro_ros_msgs__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df"
 		},
 		{
@@ -249,6 +282,7 @@
 			"id" : "micro_ros_msgs__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df"
 		},
 		{
+<<<<<<< HEAD
 <<<<<<<< HEAD:build/micro_ros_msgs/.cmake/api/v1/reply/target-micro_ros_msgs-48c3684dd497c6fbb02b.json
 			"backtrace" : 24,
 			"id" : "micro_ros_msgs__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df"
@@ -256,6 +290,10 @@
 			"backtrace" : 12,
 			"id" : "micro_ros_msgs__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df"
 >>>>>>>> 50fe51d (build stuff):build/micro_ros_msgs/.cmake/api/v1/reply/target-micro_ros_msgs-5d279d24f52d1ef34c66.json
+=======
+			"backtrace" : 12,
+			"id" : "micro_ros_msgs__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df"
+>>>>>>> 02c1642 (build stuff)
 		},
 		{
 			"backtrace" : 15,
@@ -275,11 +313,19 @@
 		},
 		{
 			"backtrace" : 27,
+<<<<<<< HEAD
 			"id" : "micro_ros_msgs__rosidl_typesupport_c::@6890427a1f51a3e7e1df"
 		},
 		{
 			"backtrace" : 30,
 			"id" : "micro_ros_msgs__cpp::@6890427a1f51a3e7e1df"
+=======
+			"id" : "micro_ros_msgs__rosidl_generator_c::@6890427a1f51a3e7e1df"
+		},
+		{
+			"backtrace" : 30,
+			"id" : "micro_ros_msgs__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df"
+>>>>>>> 02c1642 (build stuff)
 		}
 	],
 	"id" : "micro_ros_msgs::@6890427a1f51a3e7e1df",

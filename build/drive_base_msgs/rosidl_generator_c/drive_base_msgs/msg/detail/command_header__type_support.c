@@ -5,8 +5,11 @@
 #include <string.h>
 
 #include "drive_base_msgs/msg/detail/command_header__type_support.h"
+<<<<<<< HEAD
 #include "rosidl_typesupport_interface/macros.h"
 #include "drive_base_msgs/msg/detail/command_header__functions.h"
+=======
+>>>>>>> 02c1642 (build stuff)
 #include "drive_base_msgs/msg/detail/command_header__struct.h"
 #include "rosidl_typesupport_interface/macros.h"
 #include "drive_base_msgs/msg/detail/command_header__functions.h"

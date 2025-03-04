@@ -1,6 +1,10 @@
 [console_scripts]
 <<<<<<< HEAD
+<<<<<<< HEAD
 moveRosbag = localization.moveRosbag:main
 =======
 ekf = localization.ekf:main
 >>>>>>> 50fe51d (build stuff)
+=======
+ekf = localization.ekf:main
+>>>>>>> 02c1642 (build stuff)

@@ -62,12 +62,17 @@ events:
       - "Detecting C compiler ABI info"
     directories:
 <<<<<<< HEAD
+<<<<<<< HEAD
       source: "/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-cSKnmM"
       binary: "/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-cSKnmM"
 =======
       source: "/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-GRBvGj"
       binary: "/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-GRBvGj"
 >>>>>>> 50fe51d (build stuff)
+=======
+      source: "/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-GRBvGj"
+      binary: "/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-GRBvGj"
+>>>>>>> 02c1642 (build stuff)
     cmakeVariables:
       CMAKE_C_FLAGS: ""
       CMAKE_C_FLAGS_DEBUG: "-g"
@@ -77,6 +82,7 @@ events:
       cached: true
       stdout: |
 <<<<<<< HEAD
+<<<<<<< HEAD
         Change Dir: '/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-cSKnmM'
         
         Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_a2428/fast
@@ -85,6 +91,8 @@ events:
         Building C object CMakeFiles/cmTC_a2428.dir/CMakeCCompilerABI.c.o
         /usr/bin/cc   -v -o CMakeFiles/cmTC_a2428.dir/CMakeCCompilerABI.c.o -c /usr/share/cmake-3.28/Modules/CMakeCCompilerABI.c
 =======
+=======
+>>>>>>> 02c1642 (build stuff)
         Change Dir: '/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-GRBvGj'
         
         Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_1e4f8/fast
@@ -92,7 +100,10 @@ events:
         gmake[1]: Entering directory '/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-GRBvGj'
         Building C object CMakeFiles/cmTC_1e4f8.dir/CMakeCCompilerABI.c.o
         /usr/bin/cc   -v -o CMakeFiles/cmTC_1e4f8.dir/CMakeCCompilerABI.c.o -c /usr/share/cmake-3.28/Modules/CMakeCCompilerABI.c
+<<<<<<< HEAD
 >>>>>>> 50fe51d (build stuff)
+=======
+>>>>>>> 02c1642 (build stuff)
         Using built-in specs.
         COLLECT_GCC=/usr/bin/cc
         OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa
@@ -103,12 +114,17 @@ events:
         Supported LTO compression algorithms: zlib zstd
         gcc version 13.3.0 (Ubuntu 13.3.0-6ubuntu2~24.04) 
 <<<<<<< HEAD
+<<<<<<< HEAD
         COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_a2428.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_a2428.dir/'
          /usr/libexec/gcc/x86_64-linux-gnu/13/cc1 -quiet -v -imultiarch x86_64-linux-gnu /usr/share/cmake-3.28/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_a2428.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mtune=generic -march=x86-64 -version -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -fcf-protection -o /tmp/ccgqnX5P.s
 =======
         COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_1e4f8.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_1e4f8.dir/'
          /usr/libexec/gcc/x86_64-linux-gnu/13/cc1 -quiet -v -imultiarch x86_64-linux-gnu /usr/share/cmake-3.28/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_1e4f8.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mtune=generic -march=x86-64 -version -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -fcf-protection -o /tmp/ccZok9Rd.s
 >>>>>>> 50fe51d (build stuff)
+=======
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_1e4f8.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_1e4f8.dir/'
+         /usr/libexec/gcc/x86_64-linux-gnu/13/cc1 -quiet -v -imultiarch x86_64-linux-gnu /usr/share/cmake-3.28/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_1e4f8.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mtune=generic -march=x86-64 -version -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -fcf-protection -o /tmp/ccZok9Rd.s
+>>>>>>> 02c1642 (build stuff)
         GNU C17 (Ubuntu 13.3.0-6ubuntu2~24.04) version 13.3.0 (x86_64-linux-gnu)
         	compiled by GNU C version 13.3.0, GMP version 6.3.0, MPFR version 4.2.1, MPC version 1.3.1, isl version isl-0.26-GMP
         
@@ -126,6 +142,7 @@ events:
         End of search list.
         Compiler executable checksum: 38987c28e967c64056a6454abdef726e
 <<<<<<< HEAD
+<<<<<<< HEAD
         COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_a2428.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_a2428.dir/'
          as -v --64 -o CMakeFiles/cmTC_a2428.dir/CMakeCCompilerABI.c.o /tmp/ccgqnX5P.s
         GNU assembler version 2.42 (x86_64-linux-gnu) using BFD version (GNU Binutils for Ubuntu) 2.42
@@ -136,6 +153,8 @@ events:
         /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_a2428.dir/link.txt --verbose=1
         /usr/bin/cc  -v CMakeFiles/cmTC_a2428.dir/CMakeCCompilerABI.c.o -o cmTC_a2428 
 =======
+=======
+>>>>>>> 02c1642 (build stuff)
         COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_1e4f8.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_1e4f8.dir/'
          as -v --64 -o CMakeFiles/cmTC_1e4f8.dir/CMakeCCompilerABI.c.o /tmp/ccZok9Rd.s
         GNU assembler version 2.42 (x86_64-linux-gnu) using BFD version (GNU Binutils for Ubuntu) 2.42
@@ -145,7 +164,10 @@ events:
         Linking C executable cmTC_1e4f8
         /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_1e4f8.dir/link.txt --verbose=1
         /usr/bin/cc  -v CMakeFiles/cmTC_1e4f8.dir/CMakeCCompilerABI.c.o -o cmTC_1e4f8 
+<<<<<<< HEAD
 >>>>>>> 50fe51d (build stuff)
+=======
+>>>>>>> 02c1642 (build stuff)
         Using built-in specs.
         COLLECT_GCC=/usr/bin/cc
         COLLECT_LTO_WRAPPER=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper
@@ -159,16 +181,22 @@ events:
         COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/
         LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../:/lib/:/usr/lib/
 <<<<<<< HEAD
+<<<<<<< HEAD
         COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_a2428' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_a2428.'
          /usr/libexec/gcc/x86_64-linux-gnu/13/collect2 -plugin /usr/libexec/gcc/x86_64-linux-gnu/13/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper -plugin-opt=-fresolution=/tmp/cc197xBI.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_a2428 /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/13 -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/13/../../.. CMakeFiles/cmTC_a2428.dir/CMakeCCompilerABI.c.o -lgcc --push-state --as-needed -lgcc_s --pop-state -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /usr/lib/gcc/x86_64-linux-gnu/13/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crtn.o
         COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_a2428' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_a2428.'
         gmake[1]: Leaving directory '/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-cSKnmM'
 =======
+=======
+>>>>>>> 02c1642 (build stuff)
         COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_1e4f8' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_1e4f8.'
          /usr/libexec/gcc/x86_64-linux-gnu/13/collect2 -plugin /usr/libexec/gcc/x86_64-linux-gnu/13/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper -plugin-opt=-fresolution=/tmp/cc9N4C5w.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_1e4f8 /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/13 -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/13/../../.. CMakeFiles/cmTC_1e4f8.dir/CMakeCCompilerABI.c.o -lgcc --push-state --as-needed -lgcc_s --pop-state -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /usr/lib/gcc/x86_64-linux-gnu/13/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crtn.o
         COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_1e4f8' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_1e4f8.'
         gmake[1]: Leaving directory '/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-GRBvGj'
+<<<<<<< HEAD
 >>>>>>> 50fe51d (build stuff)
+=======
+>>>>>>> 02c1642 (build stuff)
         
       exitCode: 0
   -
@@ -203,6 +231,7 @@ events:
       Parsed C implicit link information:
         link line regex: [^( *|.*[/\\])(ld|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
 <<<<<<< HEAD
+<<<<<<< HEAD
         ignore line: [Change Dir: '/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-cSKnmM']
         ignore line: []
         ignore line: [Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_a2428/fast]
@@ -211,6 +240,8 @@ events:
         ignore line: [Building C object CMakeFiles/cmTC_a2428.dir/CMakeCCompilerABI.c.o]
         ignore line: [/usr/bin/cc   -v -o CMakeFiles/cmTC_a2428.dir/CMakeCCompilerABI.c.o -c /usr/share/cmake-3.28/Modules/CMakeCCompilerABI.c]
 =======
+=======
+>>>>>>> 02c1642 (build stuff)
         ignore line: [Change Dir: '/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-GRBvGj']
         ignore line: []
         ignore line: [Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_1e4f8/fast]
@@ -218,7 +249,10 @@ events:
         ignore line: [gmake[1]: Entering directory '/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-GRBvGj']
         ignore line: [Building C object CMakeFiles/cmTC_1e4f8.dir/CMakeCCompilerABI.c.o]
         ignore line: [/usr/bin/cc   -v -o CMakeFiles/cmTC_1e4f8.dir/CMakeCCompilerABI.c.o -c /usr/share/cmake-3.28/Modules/CMakeCCompilerABI.c]
+<<<<<<< HEAD
 >>>>>>> 50fe51d (build stuff)
+=======
+>>>>>>> 02c1642 (build stuff)
         ignore line: [Using built-in specs.]
         ignore line: [COLLECT_GCC=/usr/bin/cc]
         ignore line: [OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa]
@@ -229,12 +263,17 @@ events:
         ignore line: [Supported LTO compression algorithms: zlib zstd]
         ignore line: [gcc version 13.3.0 (Ubuntu 13.3.0-6ubuntu2~24.04) ]
 <<<<<<< HEAD
+<<<<<<< HEAD
         ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_a2428.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_a2428.dir/']
         ignore line: [ /usr/libexec/gcc/x86_64-linux-gnu/13/cc1 -quiet -v -imultiarch x86_64-linux-gnu /usr/share/cmake-3.28/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_a2428.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mtune=generic -march=x86-64 -version -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -fcf-protection -o /tmp/ccgqnX5P.s]
 =======
         ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_1e4f8.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_1e4f8.dir/']
         ignore line: [ /usr/libexec/gcc/x86_64-linux-gnu/13/cc1 -quiet -v -imultiarch x86_64-linux-gnu /usr/share/cmake-3.28/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_1e4f8.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mtune=generic -march=x86-64 -version -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -fcf-protection -o /tmp/ccZok9Rd.s]
 >>>>>>> 50fe51d (build stuff)
+=======
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_1e4f8.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_1e4f8.dir/']
+        ignore line: [ /usr/libexec/gcc/x86_64-linux-gnu/13/cc1 -quiet -v -imultiarch x86_64-linux-gnu /usr/share/cmake-3.28/Modules/CMakeCCompilerABI.c -quiet -dumpdir CMakeFiles/cmTC_1e4f8.dir/ -dumpbase CMakeCCompilerABI.c.c -dumpbase-ext .c -mtune=generic -march=x86-64 -version -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -fcf-protection -o /tmp/ccZok9Rd.s]
+>>>>>>> 02c1642 (build stuff)
         ignore line: [GNU C17 (Ubuntu 13.3.0-6ubuntu2~24.04) version 13.3.0 (x86_64-linux-gnu)]
         ignore line: [	compiled by GNU C version 13.3.0  GMP version 6.3.0  MPFR version 4.2.1  MPC version 1.3.1  isl version isl-0.26-GMP]
         ignore line: []
@@ -252,6 +291,7 @@ events:
         ignore line: [End of search list.]
         ignore line: [Compiler executable checksum: 38987c28e967c64056a6454abdef726e]
 <<<<<<< HEAD
+<<<<<<< HEAD
         ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_a2428.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_a2428.dir/']
         ignore line: [ as -v --64 -o CMakeFiles/cmTC_a2428.dir/CMakeCCompilerABI.c.o /tmp/ccgqnX5P.s]
         ignore line: [GNU assembler version 2.42 (x86_64-linux-gnu) using BFD version (GNU Binutils for Ubuntu) 2.42]
@@ -262,6 +302,8 @@ events:
         ignore line: [/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_a2428.dir/link.txt --verbose=1]
         ignore line: [/usr/bin/cc  -v CMakeFiles/cmTC_a2428.dir/CMakeCCompilerABI.c.o -o cmTC_a2428 ]
 =======
+=======
+>>>>>>> 02c1642 (build stuff)
         ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_1e4f8.dir/CMakeCCompilerABI.c.o' '-c' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_1e4f8.dir/']
         ignore line: [ as -v --64 -o CMakeFiles/cmTC_1e4f8.dir/CMakeCCompilerABI.c.o /tmp/ccZok9Rd.s]
         ignore line: [GNU assembler version 2.42 (x86_64-linux-gnu) using BFD version (GNU Binutils for Ubuntu) 2.42]
@@ -271,7 +313,10 @@ events:
         ignore line: [Linking C executable cmTC_1e4f8]
         ignore line: [/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_1e4f8.dir/link.txt --verbose=1]
         ignore line: [/usr/bin/cc  -v CMakeFiles/cmTC_1e4f8.dir/CMakeCCompilerABI.c.o -o cmTC_1e4f8 ]
+<<<<<<< HEAD
 >>>>>>> 50fe51d (build stuff)
+=======
+>>>>>>> 02c1642 (build stuff)
         ignore line: [Using built-in specs.]
         ignore line: [COLLECT_GCC=/usr/bin/cc]
         ignore line: [COLLECT_LTO_WRAPPER=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper]
@@ -285,21 +330,30 @@ events:
         ignore line: [COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/]
         ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../:/lib/:/usr/lib/]
 <<<<<<< HEAD
+<<<<<<< HEAD
         ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_a2428' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_a2428.']
         link line: [ /usr/libexec/gcc/x86_64-linux-gnu/13/collect2 -plugin /usr/libexec/gcc/x86_64-linux-gnu/13/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper -plugin-opt=-fresolution=/tmp/cc197xBI.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_a2428 /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/13 -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/13/../../.. CMakeFiles/cmTC_a2428.dir/CMakeCCompilerABI.c.o -lgcc --push-state --as-needed -lgcc_s --pop-state -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /usr/lib/gcc/x86_64-linux-gnu/13/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crtn.o]
 =======
         ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_1e4f8' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_1e4f8.']
         link line: [ /usr/libexec/gcc/x86_64-linux-gnu/13/collect2 -plugin /usr/libexec/gcc/x86_64-linux-gnu/13/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper -plugin-opt=-fresolution=/tmp/cc9N4C5w.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_1e4f8 /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/13 -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/13/../../.. CMakeFiles/cmTC_1e4f8.dir/CMakeCCompilerABI.c.o -lgcc --push-state --as-needed -lgcc_s --pop-state -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /usr/lib/gcc/x86_64-linux-gnu/13/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crtn.o]
 >>>>>>> 50fe51d (build stuff)
+=======
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_1e4f8' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_1e4f8.']
+        link line: [ /usr/libexec/gcc/x86_64-linux-gnu/13/collect2 -plugin /usr/libexec/gcc/x86_64-linux-gnu/13/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper -plugin-opt=-fresolution=/tmp/cc9N4C5w.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_1e4f8 /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/13 -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/13/../../.. CMakeFiles/cmTC_1e4f8.dir/CMakeCCompilerABI.c.o -lgcc --push-state --as-needed -lgcc_s --pop-state -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /usr/lib/gcc/x86_64-linux-gnu/13/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crtn.o]
+>>>>>>> 02c1642 (build stuff)
           arg [/usr/libexec/gcc/x86_64-linux-gnu/13/collect2] ==> ignore
           arg [-plugin] ==> ignore
           arg [/usr/libexec/gcc/x86_64-linux-gnu/13/liblto_plugin.so] ==> ignore
           arg [-plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper] ==> ignore
 <<<<<<< HEAD
+<<<<<<< HEAD
           arg [-plugin-opt=-fresolution=/tmp/cc197xBI.res] ==> ignore
 =======
           arg [-plugin-opt=-fresolution=/tmp/cc9N4C5w.res] ==> ignore
 >>>>>>> 50fe51d (build stuff)
+=======
+          arg [-plugin-opt=-fresolution=/tmp/cc9N4C5w.res] ==> ignore
+>>>>>>> 02c1642 (build stuff)
           arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
           arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
           arg [-plugin-opt=-pass-through=-lc] ==> ignore
@@ -318,10 +372,14 @@ events:
           arg [-zrelro] ==> ignore
           arg [-o] ==> ignore
 <<<<<<< HEAD
+<<<<<<< HEAD
           arg [cmTC_a2428] ==> ignore
 =======
           arg [cmTC_1e4f8] ==> ignore
 >>>>>>> 50fe51d (build stuff)
+=======
+          arg [cmTC_1e4f8] ==> ignore
+>>>>>>> 02c1642 (build stuff)
           arg [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o]
           arg [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o]
           arg [/usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o]
@@ -334,10 +392,14 @@ events:
           arg [-L/usr/lib/../lib] ==> dir [/usr/lib/../lib]
           arg [-L/usr/lib/gcc/x86_64-linux-gnu/13/../../..] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/13/../../..]
 <<<<<<< HEAD
+<<<<<<< HEAD
           arg [CMakeFiles/cmTC_a2428.dir/CMakeCCompilerABI.c.o] ==> ignore
 =======
           arg [CMakeFiles/cmTC_1e4f8.dir/CMakeCCompilerABI.c.o] ==> ignore
 >>>>>>> 50fe51d (build stuff)
+=======
+          arg [CMakeFiles/cmTC_1e4f8.dir/CMakeCCompilerABI.c.o] ==> ignore
+>>>>>>> 02c1642 (build stuff)
           arg [-lgcc] ==> lib [gcc]
           arg [--push-state] ==> ignore
           arg [--as-needed] ==> ignore
@@ -378,12 +440,17 @@ events:
       - "Detecting CXX compiler ABI info"
     directories:
 <<<<<<< HEAD
+<<<<<<< HEAD
       source: "/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-4j4qbQ"
       binary: "/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-4j4qbQ"
 =======
       source: "/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-21KvvJ"
       binary: "/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-21KvvJ"
 >>>>>>> 50fe51d (build stuff)
+=======
+      source: "/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-21KvvJ"
+      binary: "/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-21KvvJ"
+>>>>>>> 02c1642 (build stuff)
     cmakeVariables:
       CMAKE_CXX_FLAGS: ""
       CMAKE_CXX_FLAGS_DEBUG: "-g"
@@ -393,6 +460,7 @@ events:
       cached: true
       stdout: |
 <<<<<<< HEAD
+<<<<<<< HEAD
         Change Dir: '/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-4j4qbQ'
         
         Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_ef83e/fast
@@ -401,6 +469,8 @@ events:
         Building CXX object CMakeFiles/cmTC_ef83e.dir/CMakeCXXCompilerABI.cpp.o
         /usr/bin/c++   -v -o CMakeFiles/cmTC_ef83e.dir/CMakeCXXCompilerABI.cpp.o -c /usr/share/cmake-3.28/Modules/CMakeCXXCompilerABI.cpp
 =======
+=======
+>>>>>>> 02c1642 (build stuff)
         Change Dir: '/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-21KvvJ'
         
         Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_c3da4/fast
@@ -408,7 +478,10 @@ events:
         gmake[1]: Entering directory '/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-21KvvJ'
         Building CXX object CMakeFiles/cmTC_c3da4.dir/CMakeCXXCompilerABI.cpp.o
         /usr/bin/c++   -v -o CMakeFiles/cmTC_c3da4.dir/CMakeCXXCompilerABI.cpp.o -c /usr/share/cmake-3.28/Modules/CMakeCXXCompilerABI.cpp
+<<<<<<< HEAD
 >>>>>>> 50fe51d (build stuff)
+=======
+>>>>>>> 02c1642 (build stuff)
         Using built-in specs.
         COLLECT_GCC=/usr/bin/c++
         OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa
@@ -419,12 +492,17 @@ events:
         Supported LTO compression algorithms: zlib zstd
         gcc version 13.3.0 (Ubuntu 13.3.0-6ubuntu2~24.04) 
 <<<<<<< HEAD
+<<<<<<< HEAD
         COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_ef83e.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_ef83e.dir/'
          /usr/libexec/gcc/x86_64-linux-gnu/13/cc1plus -quiet -v -imultiarch x86_64-linux-gnu -D_GNU_SOURCE /usr/share/cmake-3.28/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_ef83e.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -version -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -fcf-protection -o /tmp/ccFJKHEH.s
 =======
         COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_c3da4.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_c3da4.dir/'
          /usr/libexec/gcc/x86_64-linux-gnu/13/cc1plus -quiet -v -imultiarch x86_64-linux-gnu -D_GNU_SOURCE /usr/share/cmake-3.28/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_c3da4.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -version -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -fcf-protection -o /tmp/ccE3z3j9.s
 >>>>>>> 50fe51d (build stuff)
+=======
+        COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_c3da4.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_c3da4.dir/'
+         /usr/libexec/gcc/x86_64-linux-gnu/13/cc1plus -quiet -v -imultiarch x86_64-linux-gnu -D_GNU_SOURCE /usr/share/cmake-3.28/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_c3da4.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -version -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -fcf-protection -o /tmp/ccE3z3j9.s
+>>>>>>> 02c1642 (build stuff)
         GNU C++17 (Ubuntu 13.3.0-6ubuntu2~24.04) version 13.3.0 (x86_64-linux-gnu)
         	compiled by GNU C version 13.3.0, GMP version 6.3.0, MPFR version 4.2.1, MPC version 1.3.1, isl version isl-0.26-GMP
         
@@ -446,6 +524,7 @@ events:
         End of search list.
         Compiler executable checksum: c81c05345ce537099dafd5580045814a
 <<<<<<< HEAD
+<<<<<<< HEAD
         COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_ef83e.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_ef83e.dir/'
          as -v --64 -o CMakeFiles/cmTC_ef83e.dir/CMakeCXXCompilerABI.cpp.o /tmp/ccFJKHEH.s
         GNU assembler version 2.42 (x86_64-linux-gnu) using BFD version (GNU Binutils for Ubuntu) 2.42
@@ -456,6 +535,8 @@ events:
         /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_ef83e.dir/link.txt --verbose=1
         /usr/bin/c++  -v CMakeFiles/cmTC_ef83e.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_ef83e 
 =======
+=======
+>>>>>>> 02c1642 (build stuff)
         COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_c3da4.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_c3da4.dir/'
          as -v --64 -o CMakeFiles/cmTC_c3da4.dir/CMakeCXXCompilerABI.cpp.o /tmp/ccE3z3j9.s
         GNU assembler version 2.42 (x86_64-linux-gnu) using BFD version (GNU Binutils for Ubuntu) 2.42
@@ -465,7 +546,10 @@ events:
         Linking CXX executable cmTC_c3da4
         /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_c3da4.dir/link.txt --verbose=1
         /usr/bin/c++  -v CMakeFiles/cmTC_c3da4.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_c3da4 
+<<<<<<< HEAD
 >>>>>>> 50fe51d (build stuff)
+=======
+>>>>>>> 02c1642 (build stuff)
         Using built-in specs.
         COLLECT_GCC=/usr/bin/c++
         COLLECT_LTO_WRAPPER=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper
@@ -479,16 +563,22 @@ events:
         COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/
         LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../:/lib/:/usr/lib/
 <<<<<<< HEAD
+<<<<<<< HEAD
         COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_ef83e' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_ef83e.'
          /usr/libexec/gcc/x86_64-linux-gnu/13/collect2 -plugin /usr/libexec/gcc/x86_64-linux-gnu/13/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper -plugin-opt=-fresolution=/tmp/ccOtw7j5.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_ef83e /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/13 -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/13/../../.. CMakeFiles/cmTC_ef83e.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-linux-gnu/13/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crtn.o
         COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_ef83e' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_ef83e.'
         gmake[1]: Leaving directory '/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-4j4qbQ'
 =======
+=======
+>>>>>>> 02c1642 (build stuff)
         COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_c3da4' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_c3da4.'
          /usr/libexec/gcc/x86_64-linux-gnu/13/collect2 -plugin /usr/libexec/gcc/x86_64-linux-gnu/13/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper -plugin-opt=-fresolution=/tmp/ccobVIa1.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_c3da4 /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/13 -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/13/../../.. CMakeFiles/cmTC_c3da4.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-linux-gnu/13/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crtn.o
         COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_c3da4' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_c3da4.'
         gmake[1]: Leaving directory '/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-21KvvJ'
+<<<<<<< HEAD
 >>>>>>> 50fe51d (build stuff)
+=======
+>>>>>>> 02c1642 (build stuff)
         
       exitCode: 0
   -
@@ -529,6 +619,7 @@ events:
       Parsed CXX implicit link information:
         link line regex: [^( *|.*[/\\])(ld|CMAKE_LINK_STARTFILE-NOTFOUND|([^/\\]+-)?ld|collect2)[^/\\]*( |$)]
 <<<<<<< HEAD
+<<<<<<< HEAD
         ignore line: [Change Dir: '/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-4j4qbQ']
         ignore line: []
         ignore line: [Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_ef83e/fast]
@@ -537,6 +628,8 @@ events:
         ignore line: [Building CXX object CMakeFiles/cmTC_ef83e.dir/CMakeCXXCompilerABI.cpp.o]
         ignore line: [/usr/bin/c++   -v -o CMakeFiles/cmTC_ef83e.dir/CMakeCXXCompilerABI.cpp.o -c /usr/share/cmake-3.28/Modules/CMakeCXXCompilerABI.cpp]
 =======
+=======
+>>>>>>> 02c1642 (build stuff)
         ignore line: [Change Dir: '/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-21KvvJ']
         ignore line: []
         ignore line: [Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_c3da4/fast]
@@ -544,7 +637,10 @@ events:
         ignore line: [gmake[1]: Entering directory '/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-21KvvJ']
         ignore line: [Building CXX object CMakeFiles/cmTC_c3da4.dir/CMakeCXXCompilerABI.cpp.o]
         ignore line: [/usr/bin/c++   -v -o CMakeFiles/cmTC_c3da4.dir/CMakeCXXCompilerABI.cpp.o -c /usr/share/cmake-3.28/Modules/CMakeCXXCompilerABI.cpp]
+<<<<<<< HEAD
 >>>>>>> 50fe51d (build stuff)
+=======
+>>>>>>> 02c1642 (build stuff)
         ignore line: [Using built-in specs.]
         ignore line: [COLLECT_GCC=/usr/bin/c++]
         ignore line: [OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa]
@@ -555,12 +651,17 @@ events:
         ignore line: [Supported LTO compression algorithms: zlib zstd]
         ignore line: [gcc version 13.3.0 (Ubuntu 13.3.0-6ubuntu2~24.04) ]
 <<<<<<< HEAD
+<<<<<<< HEAD
         ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_ef83e.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_ef83e.dir/']
         ignore line: [ /usr/libexec/gcc/x86_64-linux-gnu/13/cc1plus -quiet -v -imultiarch x86_64-linux-gnu -D_GNU_SOURCE /usr/share/cmake-3.28/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_ef83e.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -version -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -fcf-protection -o /tmp/ccFJKHEH.s]
 =======
         ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_c3da4.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_c3da4.dir/']
         ignore line: [ /usr/libexec/gcc/x86_64-linux-gnu/13/cc1plus -quiet -v -imultiarch x86_64-linux-gnu -D_GNU_SOURCE /usr/share/cmake-3.28/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_c3da4.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -version -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -fcf-protection -o /tmp/ccE3z3j9.s]
 >>>>>>> 50fe51d (build stuff)
+=======
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_c3da4.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_c3da4.dir/']
+        ignore line: [ /usr/libexec/gcc/x86_64-linux-gnu/13/cc1plus -quiet -v -imultiarch x86_64-linux-gnu -D_GNU_SOURCE /usr/share/cmake-3.28/Modules/CMakeCXXCompilerABI.cpp -quiet -dumpdir CMakeFiles/cmTC_c3da4.dir/ -dumpbase CMakeCXXCompilerABI.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -version -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -fcf-protection -o /tmp/ccE3z3j9.s]
+>>>>>>> 02c1642 (build stuff)
         ignore line: [GNU C++17 (Ubuntu 13.3.0-6ubuntu2~24.04) version 13.3.0 (x86_64-linux-gnu)]
         ignore line: [	compiled by GNU C version 13.3.0  GMP version 6.3.0  MPFR version 4.2.1  MPC version 1.3.1  isl version isl-0.26-GMP]
         ignore line: []
@@ -582,6 +683,7 @@ events:
         ignore line: [End of search list.]
         ignore line: [Compiler executable checksum: c81c05345ce537099dafd5580045814a]
 <<<<<<< HEAD
+<<<<<<< HEAD
         ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_ef83e.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_ef83e.dir/']
         ignore line: [ as -v --64 -o CMakeFiles/cmTC_ef83e.dir/CMakeCXXCompilerABI.cpp.o /tmp/ccFJKHEH.s]
         ignore line: [GNU assembler version 2.42 (x86_64-linux-gnu) using BFD version (GNU Binutils for Ubuntu) 2.42]
@@ -592,6 +694,8 @@ events:
         ignore line: [/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_ef83e.dir/link.txt --verbose=1]
         ignore line: [/usr/bin/c++  -v CMakeFiles/cmTC_ef83e.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_ef83e ]
 =======
+=======
+>>>>>>> 02c1642 (build stuff)
         ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'CMakeFiles/cmTC_c3da4.dir/CMakeCXXCompilerABI.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'CMakeFiles/cmTC_c3da4.dir/']
         ignore line: [ as -v --64 -o CMakeFiles/cmTC_c3da4.dir/CMakeCXXCompilerABI.cpp.o /tmp/ccE3z3j9.s]
         ignore line: [GNU assembler version 2.42 (x86_64-linux-gnu) using BFD version (GNU Binutils for Ubuntu) 2.42]
@@ -601,7 +705,10 @@ events:
         ignore line: [Linking CXX executable cmTC_c3da4]
         ignore line: [/usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_c3da4.dir/link.txt --verbose=1]
         ignore line: [/usr/bin/c++  -v CMakeFiles/cmTC_c3da4.dir/CMakeCXXCompilerABI.cpp.o -o cmTC_c3da4 ]
+<<<<<<< HEAD
 >>>>>>> 50fe51d (build stuff)
+=======
+>>>>>>> 02c1642 (build stuff)
         ignore line: [Using built-in specs.]
         ignore line: [COLLECT_GCC=/usr/bin/c++]
         ignore line: [COLLECT_LTO_WRAPPER=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper]
@@ -615,21 +722,30 @@ events:
         ignore line: [COMPILER_PATH=/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/13/:/usr/libexec/gcc/x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/]
         ignore line: [LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../:/lib/:/usr/lib/]
 <<<<<<< HEAD
+<<<<<<< HEAD
         ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_ef83e' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_ef83e.']
         link line: [ /usr/libexec/gcc/x86_64-linux-gnu/13/collect2 -plugin /usr/libexec/gcc/x86_64-linux-gnu/13/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper -plugin-opt=-fresolution=/tmp/ccOtw7j5.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_ef83e /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/13 -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/13/../../.. CMakeFiles/cmTC_ef83e.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-linux-gnu/13/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crtn.o]
 =======
         ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_c3da4' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_c3da4.']
         link line: [ /usr/libexec/gcc/x86_64-linux-gnu/13/collect2 -plugin /usr/libexec/gcc/x86_64-linux-gnu/13/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper -plugin-opt=-fresolution=/tmp/ccobVIa1.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_c3da4 /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/13 -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/13/../../.. CMakeFiles/cmTC_c3da4.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-linux-gnu/13/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crtn.o]
 >>>>>>> 50fe51d (build stuff)
+=======
+        ignore line: [COLLECT_GCC_OPTIONS='-v' '-o' 'cmTC_c3da4' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-dumpdir' 'cmTC_c3da4.']
+        link line: [ /usr/libexec/gcc/x86_64-linux-gnu/13/collect2 -plugin /usr/libexec/gcc/x86_64-linux-gnu/13/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper -plugin-opt=-fresolution=/tmp/ccobVIa1.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_c3da4 /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o -L/usr/lib/gcc/x86_64-linux-gnu/13 -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/13/../../.. CMakeFiles/cmTC_c3da4.dir/CMakeCXXCompilerABI.cpp.o -lstdc++ -lm -lgcc_s -lgcc -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-linux-gnu/13/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crtn.o]
+>>>>>>> 02c1642 (build stuff)
           arg [/usr/libexec/gcc/x86_64-linux-gnu/13/collect2] ==> ignore
           arg [-plugin] ==> ignore
           arg [/usr/libexec/gcc/x86_64-linux-gnu/13/liblto_plugin.so] ==> ignore
           arg [-plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper] ==> ignore
 <<<<<<< HEAD
+<<<<<<< HEAD
           arg [-plugin-opt=-fresolution=/tmp/ccOtw7j5.res] ==> ignore
 =======
           arg [-plugin-opt=-fresolution=/tmp/ccobVIa1.res] ==> ignore
 >>>>>>> 50fe51d (build stuff)
+=======
+          arg [-plugin-opt=-fresolution=/tmp/ccobVIa1.res] ==> ignore
+>>>>>>> 02c1642 (build stuff)
           arg [-plugin-opt=-pass-through=-lgcc_s] ==> ignore
           arg [-plugin-opt=-pass-through=-lgcc] ==> ignore
           arg [-plugin-opt=-pass-through=-lc] ==> ignore
@@ -648,10 +764,14 @@ events:
           arg [-zrelro] ==> ignore
           arg [-o] ==> ignore
 <<<<<<< HEAD
+<<<<<<< HEAD
           arg [cmTC_ef83e] ==> ignore
 =======
           arg [cmTC_c3da4] ==> ignore
 >>>>>>> 50fe51d (build stuff)
+=======
+          arg [cmTC_c3da4] ==> ignore
+>>>>>>> 02c1642 (build stuff)
           arg [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o]
           arg [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o]
           arg [/usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o] ==> obj [/usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o]
@@ -664,10 +784,14 @@ events:
           arg [-L/usr/lib/../lib] ==> dir [/usr/lib/../lib]
           arg [-L/usr/lib/gcc/x86_64-linux-gnu/13/../../..] ==> dir [/usr/lib/gcc/x86_64-linux-gnu/13/../../..]
 <<<<<<< HEAD
+<<<<<<< HEAD
           arg [CMakeFiles/cmTC_ef83e.dir/CMakeCXXCompilerABI.cpp.o] ==> ignore
 =======
           arg [CMakeFiles/cmTC_c3da4.dir/CMakeCXXCompilerABI.cpp.o] ==> ignore
 >>>>>>> 50fe51d (build stuff)
+=======
+          arg [CMakeFiles/cmTC_c3da4.dir/CMakeCXXCompilerABI.cpp.o] ==> ignore
+>>>>>>> 02c1642 (build stuff)
           arg [-lstdc++] ==> lib [stdc++]
           arg [-lm] ==> lib [m]
           arg [-lgcc_s] ==> lib [gcc_s]
@@ -719,18 +843,24 @@ events:
         Change Dir: '/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeTmp'
         
 <<<<<<< HEAD
+<<<<<<< HEAD
         Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_78b25/fast
         /usr/bin/gmake  -f CMakeFiles/cmTC_78b25.dir/build.make CMakeFiles/cmTC_78b25.dir/build
         gmake[1]: Entering directory '/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeTmp'
         Building C object CMakeFiles/cmTC_78b25.dir/OpenMPTryFlag.c.o
         /usr/bin/cc   -fopenmp -v -o CMakeFiles/cmTC_78b25.dir/OpenMPTryFlag.c.o -c /home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/FindOpenMP/OpenMPTryFlag.c
 =======
+=======
+>>>>>>> 02c1642 (build stuff)
         Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_643e8/fast
         /usr/bin/gmake  -f CMakeFiles/cmTC_643e8.dir/build.make CMakeFiles/cmTC_643e8.dir/build
         gmake[1]: Entering directory '/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeTmp'
         Building C object CMakeFiles/cmTC_643e8.dir/OpenMPTryFlag.c.o
         /usr/bin/cc   -fopenmp -v -o CMakeFiles/cmTC_643e8.dir/OpenMPTryFlag.c.o -c /home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/FindOpenMP/OpenMPTryFlag.c
+<<<<<<< HEAD
 >>>>>>> 50fe51d (build stuff)
+=======
+>>>>>>> 02c1642 (build stuff)
         Using built-in specs.
         COLLECT_GCC=/usr/bin/cc
         OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa
@@ -741,12 +871,17 @@ events:
         Supported LTO compression algorithms: zlib zstd
         gcc version 13.3.0 (Ubuntu 13.3.0-6ubuntu2~24.04) 
 <<<<<<< HEAD
+<<<<<<< HEAD
         COLLECT_GCC_OPTIONS='-fopenmp' '-v' '-o' 'CMakeFiles/cmTC_78b25.dir/OpenMPTryFlag.c.o' '-c' '-mtune=generic' '-march=x86-64' '-pthread' '-dumpdir' 'CMakeFiles/cmTC_78b25.dir/'
          /usr/libexec/gcc/x86_64-linux-gnu/13/cc1 -quiet -v -imultiarch x86_64-linux-gnu -D_REENTRANT /home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/FindOpenMP/OpenMPTryFlag.c -quiet -dumpdir CMakeFiles/cmTC_78b25.dir/ -dumpbase OpenMPTryFlag.c.c -dumpbase-ext .c -mtune=generic -march=x86-64 -version -fopenmp -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -fcf-protection -o /tmp/ccKfR0aA.s
 =======
         COLLECT_GCC_OPTIONS='-fopenmp' '-v' '-o' 'CMakeFiles/cmTC_643e8.dir/OpenMPTryFlag.c.o' '-c' '-mtune=generic' '-march=x86-64' '-pthread' '-dumpdir' 'CMakeFiles/cmTC_643e8.dir/'
          /usr/libexec/gcc/x86_64-linux-gnu/13/cc1 -quiet -v -imultiarch x86_64-linux-gnu -D_REENTRANT /home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/FindOpenMP/OpenMPTryFlag.c -quiet -dumpdir CMakeFiles/cmTC_643e8.dir/ -dumpbase OpenMPTryFlag.c.c -dumpbase-ext .c -mtune=generic -march=x86-64 -version -fopenmp -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -fcf-protection -o /tmp/ccEAPut3.s
 >>>>>>> 50fe51d (build stuff)
+=======
+        COLLECT_GCC_OPTIONS='-fopenmp' '-v' '-o' 'CMakeFiles/cmTC_643e8.dir/OpenMPTryFlag.c.o' '-c' '-mtune=generic' '-march=x86-64' '-pthread' '-dumpdir' 'CMakeFiles/cmTC_643e8.dir/'
+         /usr/libexec/gcc/x86_64-linux-gnu/13/cc1 -quiet -v -imultiarch x86_64-linux-gnu -D_REENTRANT /home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/FindOpenMP/OpenMPTryFlag.c -quiet -dumpdir CMakeFiles/cmTC_643e8.dir/ -dumpbase OpenMPTryFlag.c.c -dumpbase-ext .c -mtune=generic -march=x86-64 -version -fopenmp -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -fcf-protection -o /tmp/ccEAPut3.s
+>>>>>>> 02c1642 (build stuff)
         GNU C17 (Ubuntu 13.3.0-6ubuntu2~24.04) version 13.3.0 (x86_64-linux-gnu)
         	compiled by GNU C version 13.3.0, GMP version 6.3.0, MPFR version 4.2.1, MPC version 1.3.1, isl version isl-0.26-GMP
         
@@ -764,6 +899,7 @@ events:
         End of search list.
         Compiler executable checksum: 38987c28e967c64056a6454abdef726e
 <<<<<<< HEAD
+<<<<<<< HEAD
         COLLECT_GCC_OPTIONS='-fopenmp' '-v' '-o' 'CMakeFiles/cmTC_78b25.dir/OpenMPTryFlag.c.o' '-c' '-mtune=generic' '-march=x86-64' '-pthread' '-dumpdir' 'CMakeFiles/cmTC_78b25.dir/'
          as -v --64 -o CMakeFiles/cmTC_78b25.dir/OpenMPTryFlag.c.o /tmp/ccKfR0aA.s
         GNU assembler version 2.42 (x86_64-linux-gnu) using BFD version (GNU Binutils for Ubuntu) 2.42
@@ -774,6 +910,8 @@ events:
         /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_78b25.dir/link.txt --verbose=1
         /usr/bin/cc  -fopenmp -v CMakeFiles/cmTC_78b25.dir/OpenMPTryFlag.c.o -o cmTC_78b25  -v 
 =======
+=======
+>>>>>>> 02c1642 (build stuff)
         COLLECT_GCC_OPTIONS='-fopenmp' '-v' '-o' 'CMakeFiles/cmTC_643e8.dir/OpenMPTryFlag.c.o' '-c' '-mtune=generic' '-march=x86-64' '-pthread' '-dumpdir' 'CMakeFiles/cmTC_643e8.dir/'
          as -v --64 -o CMakeFiles/cmTC_643e8.dir/OpenMPTryFlag.c.o /tmp/ccEAPut3.s
         GNU assembler version 2.42 (x86_64-linux-gnu) using BFD version (GNU Binutils for Ubuntu) 2.42
@@ -783,7 +921,10 @@ events:
         Linking C executable cmTC_643e8
         /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_643e8.dir/link.txt --verbose=1
         /usr/bin/cc  -fopenmp -v CMakeFiles/cmTC_643e8.dir/OpenMPTryFlag.c.o -o cmTC_643e8  -v 
+<<<<<<< HEAD
 >>>>>>> 50fe51d (build stuff)
+=======
+>>>>>>> 02c1642 (build stuff)
         Using built-in specs.
         COLLECT_GCC=/usr/bin/cc
         COLLECT_LTO_WRAPPER=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper
@@ -798,6 +939,7 @@ events:
         LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../:/lib/:/usr/lib/
         Reading specs from /usr/lib/gcc/x86_64-linux-gnu/13/libgomp.spec
 <<<<<<< HEAD
+<<<<<<< HEAD
         COLLECT_GCC_OPTIONS='-fopenmp' '-v' '-o' 'cmTC_78b25' '-v' '-mtune=generic' '-march=x86-64' '-pthread' '-dumpdir' 'cmTC_78b25.'
          /usr/libexec/gcc/x86_64-linux-gnu/13/collect2 -plugin /usr/libexec/gcc/x86_64-linux-gnu/13/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper -plugin-opt=-fresolution=/tmp/ccAAxg6o.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_78b25 /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o /usr/lib/gcc/x86_64-linux-gnu/13/crtoffloadbegin.o -L/usr/lib/gcc/x86_64-linux-gnu/13 -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/13/../../.. CMakeFiles/cmTC_78b25.dir/OpenMPTryFlag.c.o -lgomp -lgcc --push-state --as-needed -lgcc_s --pop-state -lpthread -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /usr/lib/gcc/x86_64-linux-gnu/13/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crtn.o /usr/lib/gcc/x86_64-linux-gnu/13/crtoffloadend.o
         COLLECT_GCC_OPTIONS='-fopenmp' '-v' '-o' 'cmTC_78b25' '-v' '-mtune=generic' '-march=x86-64' '-pthread' '-dumpdir' 'cmTC_78b25.'
@@ -806,6 +948,11 @@ events:
          /usr/libexec/gcc/x86_64-linux-gnu/13/collect2 -plugin /usr/libexec/gcc/x86_64-linux-gnu/13/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper -plugin-opt=-fresolution=/tmp/ccVTTcMh.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_643e8 /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o /usr/lib/gcc/x86_64-linux-gnu/13/crtoffloadbegin.o -L/usr/lib/gcc/x86_64-linux-gnu/13 -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/13/../../.. CMakeFiles/cmTC_643e8.dir/OpenMPTryFlag.c.o -lgomp -lgcc --push-state --as-needed -lgcc_s --pop-state -lpthread -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /usr/lib/gcc/x86_64-linux-gnu/13/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crtn.o /usr/lib/gcc/x86_64-linux-gnu/13/crtoffloadend.o
         COLLECT_GCC_OPTIONS='-fopenmp' '-v' '-o' 'cmTC_643e8' '-v' '-mtune=generic' '-march=x86-64' '-pthread' '-dumpdir' 'cmTC_643e8.'
 >>>>>>> 50fe51d (build stuff)
+=======
+        COLLECT_GCC_OPTIONS='-fopenmp' '-v' '-o' 'cmTC_643e8' '-v' '-mtune=generic' '-march=x86-64' '-pthread' '-dumpdir' 'cmTC_643e8.'
+         /usr/libexec/gcc/x86_64-linux-gnu/13/collect2 -plugin /usr/libexec/gcc/x86_64-linux-gnu/13/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper -plugin-opt=-fresolution=/tmp/ccVTTcMh.res -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lgcc_s --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_643e8 /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o /usr/lib/gcc/x86_64-linux-gnu/13/crtoffloadbegin.o -L/usr/lib/gcc/x86_64-linux-gnu/13 -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/13/../../.. CMakeFiles/cmTC_643e8.dir/OpenMPTryFlag.c.o -lgomp -lgcc --push-state --as-needed -lgcc_s --pop-state -lpthread -lc -lgcc --push-state --as-needed -lgcc_s --pop-state /usr/lib/gcc/x86_64-linux-gnu/13/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crtn.o /usr/lib/gcc/x86_64-linux-gnu/13/crtoffloadend.o
+        COLLECT_GCC_OPTIONS='-fopenmp' '-v' '-o' 'cmTC_643e8' '-v' '-mtune=generic' '-march=x86-64' '-pthread' '-dumpdir' 'cmTC_643e8.'
+>>>>>>> 02c1642 (build stuff)
         gmake[1]: Leaving directory '/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeTmp'
         
       exitCode: 0
@@ -834,18 +981,24 @@ events:
         Change Dir: '/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeTmp'
         
 <<<<<<< HEAD
+<<<<<<< HEAD
         Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_a8762/fast
         /usr/bin/gmake  -f CMakeFiles/cmTC_a8762.dir/build.make CMakeFiles/cmTC_a8762.dir/build
         gmake[1]: Entering directory '/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeTmp'
         Building CXX object CMakeFiles/cmTC_a8762.dir/OpenMPTryFlag.cpp.o
         /usr/bin/c++   -fopenmp -v -o CMakeFiles/cmTC_a8762.dir/OpenMPTryFlag.cpp.o -c /home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/FindOpenMP/OpenMPTryFlag.cpp
 =======
+=======
+>>>>>>> 02c1642 (build stuff)
         Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_1928a/fast
         /usr/bin/gmake  -f CMakeFiles/cmTC_1928a.dir/build.make CMakeFiles/cmTC_1928a.dir/build
         gmake[1]: Entering directory '/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeTmp'
         Building CXX object CMakeFiles/cmTC_1928a.dir/OpenMPTryFlag.cpp.o
         /usr/bin/c++   -fopenmp -v -o CMakeFiles/cmTC_1928a.dir/OpenMPTryFlag.cpp.o -c /home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/FindOpenMP/OpenMPTryFlag.cpp
+<<<<<<< HEAD
 >>>>>>> 50fe51d (build stuff)
+=======
+>>>>>>> 02c1642 (build stuff)
         Using built-in specs.
         COLLECT_GCC=/usr/bin/c++
         OFFLOAD_TARGET_NAMES=nvptx-none:amdgcn-amdhsa
@@ -856,12 +1009,17 @@ events:
         Supported LTO compression algorithms: zlib zstd
         gcc version 13.3.0 (Ubuntu 13.3.0-6ubuntu2~24.04) 
 <<<<<<< HEAD
+<<<<<<< HEAD
         COLLECT_GCC_OPTIONS='-fopenmp' '-v' '-o' 'CMakeFiles/cmTC_a8762.dir/OpenMPTryFlag.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-pthread' '-dumpdir' 'CMakeFiles/cmTC_a8762.dir/'
          /usr/libexec/gcc/x86_64-linux-gnu/13/cc1plus -quiet -v -imultiarch x86_64-linux-gnu -D_GNU_SOURCE -D_REENTRANT /home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/FindOpenMP/OpenMPTryFlag.cpp -quiet -dumpdir CMakeFiles/cmTC_a8762.dir/ -dumpbase OpenMPTryFlag.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -version -fopenmp -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -fcf-protection -o /tmp/ccGXDSum.s
 =======
         COLLECT_GCC_OPTIONS='-fopenmp' '-v' '-o' 'CMakeFiles/cmTC_1928a.dir/OpenMPTryFlag.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-pthread' '-dumpdir' 'CMakeFiles/cmTC_1928a.dir/'
          /usr/libexec/gcc/x86_64-linux-gnu/13/cc1plus -quiet -v -imultiarch x86_64-linux-gnu -D_GNU_SOURCE -D_REENTRANT /home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/FindOpenMP/OpenMPTryFlag.cpp -quiet -dumpdir CMakeFiles/cmTC_1928a.dir/ -dumpbase OpenMPTryFlag.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -version -fopenmp -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -fcf-protection -o /tmp/cccBAmxs.s
 >>>>>>> 50fe51d (build stuff)
+=======
+        COLLECT_GCC_OPTIONS='-fopenmp' '-v' '-o' 'CMakeFiles/cmTC_1928a.dir/OpenMPTryFlag.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-pthread' '-dumpdir' 'CMakeFiles/cmTC_1928a.dir/'
+         /usr/libexec/gcc/x86_64-linux-gnu/13/cc1plus -quiet -v -imultiarch x86_64-linux-gnu -D_GNU_SOURCE -D_REENTRANT /home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/FindOpenMP/OpenMPTryFlag.cpp -quiet -dumpdir CMakeFiles/cmTC_1928a.dir/ -dumpbase OpenMPTryFlag.cpp.cpp -dumpbase-ext .cpp -mtune=generic -march=x86-64 -version -fopenmp -fasynchronous-unwind-tables -fstack-protector-strong -Wformat -Wformat-security -fstack-clash-protection -fcf-protection -o /tmp/cccBAmxs.s
+>>>>>>> 02c1642 (build stuff)
         GNU C++17 (Ubuntu 13.3.0-6ubuntu2~24.04) version 13.3.0 (x86_64-linux-gnu)
         	compiled by GNU C version 13.3.0, GMP version 6.3.0, MPFR version 4.2.1, MPC version 1.3.1, isl version isl-0.26-GMP
         
@@ -883,6 +1041,7 @@ events:
         End of search list.
         Compiler executable checksum: c81c05345ce537099dafd5580045814a
 <<<<<<< HEAD
+<<<<<<< HEAD
         COLLECT_GCC_OPTIONS='-fopenmp' '-v' '-o' 'CMakeFiles/cmTC_a8762.dir/OpenMPTryFlag.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-pthread' '-dumpdir' 'CMakeFiles/cmTC_a8762.dir/'
          as -v --64 -o CMakeFiles/cmTC_a8762.dir/OpenMPTryFlag.cpp.o /tmp/ccGXDSum.s
         GNU assembler version 2.42 (x86_64-linux-gnu) using BFD version (GNU Binutils for Ubuntu) 2.42
@@ -893,6 +1052,8 @@ events:
         /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_a8762.dir/link.txt --verbose=1
         /usr/bin/c++  -fopenmp -v CMakeFiles/cmTC_a8762.dir/OpenMPTryFlag.cpp.o -o cmTC_a8762  -v 
 =======
+=======
+>>>>>>> 02c1642 (build stuff)
         COLLECT_GCC_OPTIONS='-fopenmp' '-v' '-o' 'CMakeFiles/cmTC_1928a.dir/OpenMPTryFlag.cpp.o' '-c' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-pthread' '-dumpdir' 'CMakeFiles/cmTC_1928a.dir/'
          as -v --64 -o CMakeFiles/cmTC_1928a.dir/OpenMPTryFlag.cpp.o /tmp/cccBAmxs.s
         GNU assembler version 2.42 (x86_64-linux-gnu) using BFD version (GNU Binutils for Ubuntu) 2.42
@@ -902,7 +1063,10 @@ events:
         Linking CXX executable cmTC_1928a
         /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_1928a.dir/link.txt --verbose=1
         /usr/bin/c++  -fopenmp -v CMakeFiles/cmTC_1928a.dir/OpenMPTryFlag.cpp.o -o cmTC_1928a  -v 
+<<<<<<< HEAD
 >>>>>>> 50fe51d (build stuff)
+=======
+>>>>>>> 02c1642 (build stuff)
         Using built-in specs.
         COLLECT_GCC=/usr/bin/c++
         COLLECT_LTO_WRAPPER=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper
@@ -917,6 +1081,7 @@ events:
         LIBRARY_PATH=/usr/lib/gcc/x86_64-linux-gnu/13/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib/:/lib/x86_64-linux-gnu/:/lib/../lib/:/usr/lib/x86_64-linux-gnu/:/usr/lib/../lib/:/usr/lib/gcc/x86_64-linux-gnu/13/../../../:/lib/:/usr/lib/
         Reading specs from /usr/lib/gcc/x86_64-linux-gnu/13/libgomp.spec
 <<<<<<< HEAD
+<<<<<<< HEAD
         COLLECT_GCC_OPTIONS='-fopenmp' '-v' '-o' 'cmTC_a8762' '-v' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-pthread' '-dumpdir' 'cmTC_a8762.'
          /usr/libexec/gcc/x86_64-linux-gnu/13/collect2 -plugin /usr/libexec/gcc/x86_64-linux-gnu/13/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper -plugin-opt=-fresolution=/tmp/ccGFMWMa.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_a8762 /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o /usr/lib/gcc/x86_64-linux-gnu/13/crtoffloadbegin.o -L/usr/lib/gcc/x86_64-linux-gnu/13 -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/13/../../.. CMakeFiles/cmTC_a8762.dir/OpenMPTryFlag.cpp.o -lstdc++ -lm -lgomp -lgcc_s -lgcc -lpthread -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-linux-gnu/13/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crtn.o /usr/lib/gcc/x86_64-linux-gnu/13/crtoffloadend.o
         COLLECT_GCC_OPTIONS='-fopenmp' '-v' '-o' 'cmTC_a8762' '-v' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-pthread' '-dumpdir' 'cmTC_a8762.'
@@ -925,6 +1090,11 @@ events:
          /usr/libexec/gcc/x86_64-linux-gnu/13/collect2 -plugin /usr/libexec/gcc/x86_64-linux-gnu/13/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper -plugin-opt=-fresolution=/tmp/cc7YflJx.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_1928a /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o /usr/lib/gcc/x86_64-linux-gnu/13/crtoffloadbegin.o -L/usr/lib/gcc/x86_64-linux-gnu/13 -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/13/../../.. CMakeFiles/cmTC_1928a.dir/OpenMPTryFlag.cpp.o -lstdc++ -lm -lgomp -lgcc_s -lgcc -lpthread -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-linux-gnu/13/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crtn.o /usr/lib/gcc/x86_64-linux-gnu/13/crtoffloadend.o
         COLLECT_GCC_OPTIONS='-fopenmp' '-v' '-o' 'cmTC_1928a' '-v' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-pthread' '-dumpdir' 'cmTC_1928a.'
 >>>>>>> 50fe51d (build stuff)
+=======
+        COLLECT_GCC_OPTIONS='-fopenmp' '-v' '-o' 'cmTC_1928a' '-v' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-pthread' '-dumpdir' 'cmTC_1928a.'
+         /usr/libexec/gcc/x86_64-linux-gnu/13/collect2 -plugin /usr/libexec/gcc/x86_64-linux-gnu/13/liblto_plugin.so -plugin-opt=/usr/libexec/gcc/x86_64-linux-gnu/13/lto-wrapper -plugin-opt=-fresolution=/tmp/cc7YflJx.res -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc -plugin-opt=-pass-through=-lpthread -plugin-opt=-pass-through=-lc -plugin-opt=-pass-through=-lgcc_s -plugin-opt=-pass-through=-lgcc --build-id --eh-frame-hdr -m elf_x86_64 --hash-style=gnu --as-needed -dynamic-linker /lib64/ld-linux-x86-64.so.2 -pie -z now -z relro -o cmTC_1928a /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/Scrt1.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crti.o /usr/lib/gcc/x86_64-linux-gnu/13/crtbeginS.o /usr/lib/gcc/x86_64-linux-gnu/13/crtoffloadbegin.o -L/usr/lib/gcc/x86_64-linux-gnu/13 -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu -L/usr/lib/gcc/x86_64-linux-gnu/13/../../../../lib -L/lib/x86_64-linux-gnu -L/lib/../lib -L/usr/lib/x86_64-linux-gnu -L/usr/lib/../lib -L/usr/lib/gcc/x86_64-linux-gnu/13/../../.. CMakeFiles/cmTC_1928a.dir/OpenMPTryFlag.cpp.o -lstdc++ -lm -lgomp -lgcc_s -lgcc -lpthread -lc -lgcc_s -lgcc /usr/lib/gcc/x86_64-linux-gnu/13/crtendS.o /usr/lib/gcc/x86_64-linux-gnu/13/../../../x86_64-linux-gnu/crtn.o /usr/lib/gcc/x86_64-linux-gnu/13/crtoffloadend.o
+        COLLECT_GCC_OPTIONS='-fopenmp' '-v' '-o' 'cmTC_1928a' '-v' '-shared-libgcc' '-mtune=generic' '-march=x86-64' '-pthread' '-dumpdir' 'cmTC_1928a.'
+>>>>>>> 02c1642 (build stuff)
         gmake[1]: Leaving directory '/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeTmp'
         
       exitCode: 0
@@ -953,6 +1123,7 @@ events:
         Change Dir: '/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeTmp'
         
 <<<<<<< HEAD
+<<<<<<< HEAD
         Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_5ef1f/fast
         /usr/bin/gmake  -f CMakeFiles/cmTC_5ef1f.dir/build.make CMakeFiles/cmTC_5ef1f.dir/build
         gmake[1]: Entering directory '/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeTmp'
@@ -962,6 +1133,8 @@ events:
         /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_5ef1f.dir/link.txt --verbose=1
         /usr/bin/c++  -fopenmp CMakeFiles/cmTC_5ef1f.dir/OpenMPCheckVersion.cpp.o -o cmTC_5ef1f 
 =======
+=======
+>>>>>>> 02c1642 (build stuff)
         Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_78b9f/fast
         /usr/bin/gmake  -f CMakeFiles/cmTC_78b9f.dir/build.make CMakeFiles/cmTC_78b9f.dir/build
         gmake[1]: Entering directory '/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeTmp'
@@ -970,7 +1143,10 @@ events:
         Linking CXX executable cmTC_78b9f
         /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_78b9f.dir/link.txt --verbose=1
         /usr/bin/c++  -fopenmp CMakeFiles/cmTC_78b9f.dir/OpenMPCheckVersion.cpp.o -o cmTC_78b9f 
+<<<<<<< HEAD
 >>>>>>> 50fe51d (build stuff)
+=======
+>>>>>>> 02c1642 (build stuff)
         gmake[1]: Leaving directory '/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeTmp'
         
       exitCode: 0
@@ -991,12 +1167,17 @@ events:
       - "CMakeLists.txt:9 (find_package)"
     directories:
 <<<<<<< HEAD
+<<<<<<< HEAD
       source: "/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-gKJaRO"
       binary: "/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-gKJaRO"
 =======
       source: "/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-t4LBqw"
       binary: "/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-t4LBqw"
 >>>>>>> 50fe51d (build stuff)
+=======
+      source: "/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-t4LBqw"
+      binary: "/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-t4LBqw"
+>>>>>>> 02c1642 (build stuff)
     cmakeVariables:
       CMAKE_C_FLAGS: ""
       CMAKE_C_FLAGS_DEBUG: "-g"
@@ -1006,6 +1187,7 @@ events:
       variable: "CMAKE_HAVE_LIBC_PTHREAD"
       cached: true
       stdout: |
+<<<<<<< HEAD
 <<<<<<< HEAD
         Change Dir: '/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-gKJaRO'
         
@@ -1019,6 +1201,8 @@ events:
         /usr/bin/cc CMakeFiles/cmTC_bb442.dir/src.c.o -o cmTC_bb442 
         gmake[1]: Leaving directory '/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-gKJaRO'
 =======
+=======
+>>>>>>> 02c1642 (build stuff)
         Change Dir: '/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-t4LBqw'
         
         Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_1654c/fast
@@ -1030,7 +1214,10 @@ events:
         /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_1654c.dir/link.txt --verbose=1
         /usr/bin/cc CMakeFiles/cmTC_1654c.dir/src.c.o -o cmTC_1654c 
         gmake[1]: Leaving directory '/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-t4LBqw'
+<<<<<<< HEAD
 >>>>>>> 50fe51d (build stuff)
+=======
+>>>>>>> 02c1642 (build stuff)
         
       exitCode: 0
   -
@@ -1050,12 +1237,17 @@ events:
     description: "The MPI test test_mpi for C in mode normal"
     directories:
 <<<<<<< HEAD
+<<<<<<< HEAD
       source: "/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-3GqNFu"
       binary: "/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-3GqNFu"
 =======
       source: "/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-LYy00g"
       binary: "/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-LYy00g"
 >>>>>>> 50fe51d (build stuff)
+=======
+      source: "/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-LYy00g"
+      binary: "/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-LYy00g"
+>>>>>>> 02c1642 (build stuff)
     cmakeVariables:
       CMAKE_C_FLAGS: ""
       CMAKE_C_FLAGS_DEBUG: "-g"
@@ -1065,6 +1257,7 @@ events:
       variable: "MPI_RESULT_C_test_mpi_normal"
       cached: true
       stdout: |
+<<<<<<< HEAD
 <<<<<<< HEAD
         Change Dir: '/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-3GqNFu'
         
@@ -1078,6 +1271,8 @@ events:
         /usr/bin/cc -L/usr/lib/x86_64-linux-gnu/openmpi/lib CMakeFiles/cmTC_84c30.dir/test_mpi.c.o -o cmTC_84c30  /usr/lib/x86_64-linux-gnu/libmpi.so 
         gmake[1]: Leaving directory '/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-3GqNFu'
 =======
+=======
+>>>>>>> 02c1642 (build stuff)
         Change Dir: '/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-LYy00g'
         
         Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_55363/fast
@@ -1089,7 +1284,10 @@ events:
         /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_55363.dir/link.txt --verbose=1
         /usr/bin/cc -L/usr/lib/x86_64-linux-gnu/openmpi/lib CMakeFiles/cmTC_55363.dir/test_mpi.c.o -o cmTC_55363  /usr/lib/x86_64-linux-gnu/libmpi.so 
         gmake[1]: Leaving directory '/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-LYy00g'
+<<<<<<< HEAD
 >>>>>>> 50fe51d (build stuff)
+=======
+>>>>>>> 02c1642 (build stuff)
         
       exitCode: 0
   -
@@ -1107,12 +1305,17 @@ events:
       - "CMakeLists.txt:9 (find_package)"
     directories:
 <<<<<<< HEAD
+<<<<<<< HEAD
       source: "/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-wOgzIg"
       binary: "/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-wOgzIg"
 =======
       source: "/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-pkN5Q0"
       binary: "/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-pkN5Q0"
 >>>>>>> 50fe51d (build stuff)
+=======
+      source: "/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-pkN5Q0"
+      binary: "/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-pkN5Q0"
+>>>>>>> 02c1642 (build stuff)
     cmakeVariables:
       CMAKE_C_FLAGS: ""
       CMAKE_C_FLAGS_DEBUG: "-g"
@@ -1122,6 +1325,7 @@ events:
       variable: "X11_LIB_X11_SOLO"
       cached: true
       stdout: |
+<<<<<<< HEAD
 <<<<<<< HEAD
         Change Dir: '/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-wOgzIg'
         
@@ -1135,6 +1339,8 @@ events:
         /usr/bin/cc  -DCHECK_FUNCTION_EXISTS=XOpenDisplay CMakeFiles/cmTC_ac87b.dir/CheckFunctionExists.c.o -o cmTC_ac87b  /usr/lib/x86_64-linux-gnu/libX11.so /usr/lib/x86_64-linux-gnu/libXext.so 
         gmake[1]: Leaving directory '/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-wOgzIg'
 =======
+=======
+>>>>>>> 02c1642 (build stuff)
         Change Dir: '/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-pkN5Q0'
         
         Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_b49dd/fast
@@ -1146,7 +1352,10 @@ events:
         /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_b49dd.dir/link.txt --verbose=1
         /usr/bin/cc  -DCHECK_FUNCTION_EXISTS=XOpenDisplay CMakeFiles/cmTC_b49dd.dir/CheckFunctionExists.c.o -o cmTC_b49dd  /usr/lib/x86_64-linux-gnu/libX11.so /usr/lib/x86_64-linux-gnu/libXext.so 
         gmake[1]: Leaving directory '/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-pkN5Q0'
+<<<<<<< HEAD
 >>>>>>> 50fe51d (build stuff)
+=======
+>>>>>>> 02c1642 (build stuff)
         
       exitCode: 0
   -
@@ -1164,12 +1373,17 @@ events:
       - "CMakeLists.txt:9 (find_package)"
     directories:
 <<<<<<< HEAD
+<<<<<<< HEAD
       source: "/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-4oZE4E"
       binary: "/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-4oZE4E"
 =======
       source: "/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-PTD8Dt"
       binary: "/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-PTD8Dt"
 >>>>>>> 50fe51d (build stuff)
+=======
+      source: "/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-PTD8Dt"
+      binary: "/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-PTD8Dt"
+>>>>>>> 02c1642 (build stuff)
     cmakeVariables:
       CMAKE_C_FLAGS: ""
       CMAKE_C_FLAGS_DEBUG: "-g"
@@ -1179,6 +1393,7 @@ events:
       variable: "CMAKE_HAVE_GETHOSTBYNAME"
       cached: true
       stdout: |
+<<<<<<< HEAD
 <<<<<<< HEAD
         Change Dir: '/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-4oZE4E'
         
@@ -1192,6 +1407,8 @@ events:
         /usr/bin/cc  -DCHECK_FUNCTION_EXISTS=gethostbyname CMakeFiles/cmTC_dc886.dir/CheckFunctionExists.c.o -o cmTC_dc886 
         gmake[1]: Leaving directory '/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-4oZE4E'
 =======
+=======
+>>>>>>> 02c1642 (build stuff)
         Change Dir: '/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-PTD8Dt'
         
         Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_f5fcb/fast
@@ -1203,7 +1420,10 @@ events:
         /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_f5fcb.dir/link.txt --verbose=1
         /usr/bin/cc  -DCHECK_FUNCTION_EXISTS=gethostbyname CMakeFiles/cmTC_f5fcb.dir/CheckFunctionExists.c.o -o cmTC_f5fcb 
         gmake[1]: Leaving directory '/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-PTD8Dt'
+<<<<<<< HEAD
 >>>>>>> 50fe51d (build stuff)
+=======
+>>>>>>> 02c1642 (build stuff)
         
       exitCode: 0
   -
@@ -1221,12 +1441,17 @@ events:
       - "CMakeLists.txt:9 (find_package)"
     directories:
 <<<<<<< HEAD
+<<<<<<< HEAD
       source: "/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-RYqX3p"
       binary: "/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-RYqX3p"
 =======
       source: "/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-4N48gR"
       binary: "/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-4N48gR"
 >>>>>>> 50fe51d (build stuff)
+=======
+      source: "/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-4N48gR"
+      binary: "/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-4N48gR"
+>>>>>>> 02c1642 (build stuff)
     cmakeVariables:
       CMAKE_C_FLAGS: ""
       CMAKE_C_FLAGS_DEBUG: "-g"
@@ -1236,6 +1461,7 @@ events:
       variable: "CMAKE_HAVE_CONNECT"
       cached: true
       stdout: |
+<<<<<<< HEAD
 <<<<<<< HEAD
         Change Dir: '/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-RYqX3p'
         
@@ -1249,6 +1475,8 @@ events:
         /usr/bin/cc  -DCHECK_FUNCTION_EXISTS=connect CMakeFiles/cmTC_ff6ae.dir/CheckFunctionExists.c.o -o cmTC_ff6ae 
         gmake[1]: Leaving directory '/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-RYqX3p'
 =======
+=======
+>>>>>>> 02c1642 (build stuff)
         Change Dir: '/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-4N48gR'
         
         Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_fa4f4/fast
@@ -1260,7 +1488,10 @@ events:
         /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_fa4f4.dir/link.txt --verbose=1
         /usr/bin/cc  -DCHECK_FUNCTION_EXISTS=connect CMakeFiles/cmTC_fa4f4.dir/CheckFunctionExists.c.o -o cmTC_fa4f4 
         gmake[1]: Leaving directory '/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-4N48gR'
+<<<<<<< HEAD
 >>>>>>> 50fe51d (build stuff)
+=======
+>>>>>>> 02c1642 (build stuff)
         
       exitCode: 0
   -
@@ -1278,12 +1509,17 @@ events:
       - "CMakeLists.txt:9 (find_package)"
     directories:
 <<<<<<< HEAD
+<<<<<<< HEAD
       source: "/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-V70IiF"
       binary: "/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-V70IiF"
 =======
       source: "/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-ZDg0Sn"
       binary: "/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-ZDg0Sn"
 >>>>>>> 50fe51d (build stuff)
+=======
+      source: "/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-ZDg0Sn"
+      binary: "/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-ZDg0Sn"
+>>>>>>> 02c1642 (build stuff)
     cmakeVariables:
       CMAKE_C_FLAGS: ""
       CMAKE_C_FLAGS_DEBUG: "-g"
@@ -1293,6 +1529,7 @@ events:
       variable: "CMAKE_HAVE_REMOVE"
       cached: true
       stdout: |
+<<<<<<< HEAD
 <<<<<<< HEAD
         Change Dir: '/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-V70IiF'
         
@@ -1306,6 +1543,8 @@ events:
         /usr/bin/cc  -DCHECK_FUNCTION_EXISTS=remove CMakeFiles/cmTC_51e6d.dir/CheckFunctionExists.c.o -o cmTC_51e6d 
         gmake[1]: Leaving directory '/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-V70IiF'
 =======
+=======
+>>>>>>> 02c1642 (build stuff)
         Change Dir: '/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-ZDg0Sn'
         
         Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_d512e/fast
@@ -1317,7 +1556,10 @@ events:
         /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_d512e.dir/link.txt --verbose=1
         /usr/bin/cc  -DCHECK_FUNCTION_EXISTS=remove CMakeFiles/cmTC_d512e.dir/CheckFunctionExists.c.o -o cmTC_d512e 
         gmake[1]: Leaving directory '/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-ZDg0Sn'
+<<<<<<< HEAD
 >>>>>>> 50fe51d (build stuff)
+=======
+>>>>>>> 02c1642 (build stuff)
         
       exitCode: 0
   -
@@ -1335,12 +1577,17 @@ events:
       - "CMakeLists.txt:9 (find_package)"
     directories:
 <<<<<<< HEAD
+<<<<<<< HEAD
       source: "/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-1OFxYJ"
       binary: "/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-1OFxYJ"
 =======
       source: "/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-8mNtAr"
       binary: "/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-8mNtAr"
 >>>>>>> 50fe51d (build stuff)
+=======
+      source: "/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-8mNtAr"
+      binary: "/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-8mNtAr"
+>>>>>>> 02c1642 (build stuff)
     cmakeVariables:
       CMAKE_C_FLAGS: ""
       CMAKE_C_FLAGS_DEBUG: "-g"
@@ -1350,6 +1597,7 @@ events:
       variable: "CMAKE_HAVE_SHMAT"
       cached: true
       stdout: |
+<<<<<<< HEAD
 <<<<<<< HEAD
         Change Dir: '/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-1OFxYJ'
         
@@ -1363,6 +1611,8 @@ events:
         /usr/bin/cc  -DCHECK_FUNCTION_EXISTS=shmat CMakeFiles/cmTC_4aed1.dir/CheckFunctionExists.c.o -o cmTC_4aed1 
         gmake[1]: Leaving directory '/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-1OFxYJ'
 =======
+=======
+>>>>>>> 02c1642 (build stuff)
         Change Dir: '/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-8mNtAr'
         
         Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_894c8/fast
@@ -1374,7 +1624,10 @@ events:
         /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_894c8.dir/link.txt --verbose=1
         /usr/bin/cc  -DCHECK_FUNCTION_EXISTS=shmat CMakeFiles/cmTC_894c8.dir/CheckFunctionExists.c.o -o cmTC_894c8 
         gmake[1]: Leaving directory '/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-8mNtAr'
+<<<<<<< HEAD
 >>>>>>> 50fe51d (build stuff)
+=======
+>>>>>>> 02c1642 (build stuff)
         
       exitCode: 0
   -
@@ -1392,12 +1645,17 @@ events:
       - "CMakeLists.txt:9 (find_package)"
     directories:
 <<<<<<< HEAD
+<<<<<<< HEAD
       source: "/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-SrAG0F"
       binary: "/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-SrAG0F"
 =======
       source: "/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-TbItxS"
       binary: "/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-TbItxS"
 >>>>>>> 50fe51d (build stuff)
+=======
+      source: "/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-TbItxS"
+      binary: "/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-TbItxS"
+>>>>>>> 02c1642 (build stuff)
     cmakeVariables:
       CMAKE_C_FLAGS: ""
       CMAKE_C_FLAGS_DEBUG: "-g"
@@ -1407,6 +1665,7 @@ events:
       variable: "CMAKE_LIB_ICE_HAS_ICECONNECTIONNUMBER"
       cached: true
       stdout: |
+<<<<<<< HEAD
 <<<<<<< HEAD
         Change Dir: '/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-SrAG0F'
         
@@ -1420,6 +1679,8 @@ events:
         /usr/bin/cc  -DCHECK_FUNCTION_EXISTS=IceConnectionNumber CMakeFiles/cmTC_df285.dir/CheckFunctionExists.c.o -o cmTC_df285  -lICE 
         gmake[1]: Leaving directory '/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-SrAG0F'
 =======
+=======
+>>>>>>> 02c1642 (build stuff)
         Change Dir: '/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-TbItxS'
         
         Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_e93b0/fast
@@ -1431,7 +1692,10 @@ events:
         /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_e93b0.dir/link.txt --verbose=1
         /usr/bin/cc  -DCHECK_FUNCTION_EXISTS=IceConnectionNumber CMakeFiles/cmTC_e93b0.dir/CheckFunctionExists.c.o -o cmTC_e93b0  -lICE 
         gmake[1]: Leaving directory '/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-TbItxS'
+<<<<<<< HEAD
 >>>>>>> 50fe51d (build stuff)
+=======
+>>>>>>> 02c1642 (build stuff)
         
       exitCode: 0
   -
@@ -1451,12 +1715,17 @@ events:
     description: "The MPI test test_mpi for C in mode normal"
     directories:
 <<<<<<< HEAD
+<<<<<<< HEAD
       source: "/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-9fbldl"
       binary: "/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-9fbldl"
 =======
       source: "/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-FRnuHU"
       binary: "/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-FRnuHU"
 >>>>>>> 50fe51d (build stuff)
+=======
+      source: "/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-FRnuHU"
+      binary: "/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-FRnuHU"
+>>>>>>> 02c1642 (build stuff)
     cmakeVariables:
       CMAKE_C_FLAGS: ""
       CMAKE_C_FLAGS_DEBUG: "-g"
@@ -1466,6 +1735,7 @@ events:
       variable: "MPI_RESULT_C_test_mpi_normal"
       cached: true
       stdout: |
+<<<<<<< HEAD
 <<<<<<< HEAD
         Change Dir: '/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-9fbldl'
         
@@ -1479,6 +1749,8 @@ events:
         /usr/bin/cc -L/usr/lib/x86_64-linux-gnu/openmpi/lib CMakeFiles/cmTC_5632e.dir/test_mpi.c.o -o cmTC_5632e  /usr/lib/x86_64-linux-gnu/libmpi.so 
         gmake[1]: Leaving directory '/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-9fbldl'
 =======
+=======
+>>>>>>> 02c1642 (build stuff)
         Change Dir: '/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-FRnuHU'
         
         Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_888ca/fast
@@ -1490,7 +1762,10 @@ events:
         /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_888ca.dir/link.txt --verbose=1
         /usr/bin/cc -L/usr/lib/x86_64-linux-gnu/openmpi/lib CMakeFiles/cmTC_888ca.dir/test_mpi.c.o -o cmTC_888ca  /usr/lib/x86_64-linux-gnu/libmpi.so 
         gmake[1]: Leaving directory '/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-FRnuHU'
+<<<<<<< HEAD
 >>>>>>> 50fe51d (build stuff)
+=======
+>>>>>>> 02c1642 (build stuff)
         
       exitCode: 0
   -
@@ -1510,12 +1785,17 @@ events:
     description: "The MPI test test_mpi for C in mode normal"
     directories:
 <<<<<<< HEAD
+<<<<<<< HEAD
       source: "/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-J3zyG0"
       binary: "/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-J3zyG0"
 =======
       source: "/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-Ys6koV"
       binary: "/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-Ys6koV"
 >>>>>>> 50fe51d (build stuff)
+=======
+      source: "/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-Ys6koV"
+      binary: "/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-Ys6koV"
+>>>>>>> 02c1642 (build stuff)
     cmakeVariables:
       CMAKE_C_FLAGS: ""
       CMAKE_C_FLAGS_DEBUG: "-g"
@@ -1525,6 +1805,7 @@ events:
       variable: "MPI_RESULT_C_test_mpi_normal"
       cached: true
       stdout: |
+<<<<<<< HEAD
 <<<<<<< HEAD
         Change Dir: '/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-J3zyG0'
         
@@ -1538,6 +1819,8 @@ events:
         /usr/bin/cc -L/usr/lib/x86_64-linux-gnu/openmpi/lib CMakeFiles/cmTC_8afcf.dir/test_mpi.c.o -o cmTC_8afcf  /usr/lib/x86_64-linux-gnu/libmpi.so 
         gmake[1]: Leaving directory '/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-J3zyG0'
 =======
+=======
+>>>>>>> 02c1642 (build stuff)
         Change Dir: '/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-Ys6koV'
         
         Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_56efb/fast
@@ -1549,7 +1832,10 @@ events:
         /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_56efb.dir/link.txt --verbose=1
         /usr/bin/cc -L/usr/lib/x86_64-linux-gnu/openmpi/lib CMakeFiles/cmTC_56efb.dir/test_mpi.c.o -o cmTC_56efb  /usr/lib/x86_64-linux-gnu/libmpi.so 
         gmake[1]: Leaving directory '/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-Ys6koV'
+<<<<<<< HEAD
 >>>>>>> 50fe51d (build stuff)
+=======
+>>>>>>> 02c1642 (build stuff)
         
       exitCode: 0
   -
@@ -1569,12 +1855,17 @@ events:
     description: "The MPI test test_mpi for C in mode normal"
     directories:
 <<<<<<< HEAD
+<<<<<<< HEAD
       source: "/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-CrZnfu"
       binary: "/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-CrZnfu"
 =======
       source: "/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-OqTTBX"
       binary: "/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-OqTTBX"
 >>>>>>> 50fe51d (build stuff)
+=======
+      source: "/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-OqTTBX"
+      binary: "/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-OqTTBX"
+>>>>>>> 02c1642 (build stuff)
     cmakeVariables:
       CMAKE_C_FLAGS: ""
       CMAKE_C_FLAGS_DEBUG: "-g"
@@ -1584,6 +1875,7 @@ events:
       variable: "MPI_RESULT_C_test_mpi_normal"
       cached: true
       stdout: |
+<<<<<<< HEAD
 <<<<<<< HEAD
         Change Dir: '/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-CrZnfu'
         
@@ -1597,6 +1889,8 @@ events:
         /usr/bin/cc -L/usr/lib/x86_64-linux-gnu/openmpi/lib CMakeFiles/cmTC_b10d5.dir/test_mpi.c.o -o cmTC_b10d5  /usr/lib/x86_64-linux-gnu/libmpi.so 
         gmake[1]: Leaving directory '/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-CrZnfu'
 =======
+=======
+>>>>>>> 02c1642 (build stuff)
         Change Dir: '/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-OqTTBX'
         
         Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_5065b/fast
@@ -1608,7 +1902,10 @@ events:
         /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_5065b.dir/link.txt --verbose=1
         /usr/bin/cc -L/usr/lib/x86_64-linux-gnu/openmpi/lib CMakeFiles/cmTC_5065b.dir/test_mpi.c.o -o cmTC_5065b  /usr/lib/x86_64-linux-gnu/libmpi.so 
         gmake[1]: Leaving directory '/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-OqTTBX'
+<<<<<<< HEAD
 >>>>>>> 50fe51d (build stuff)
+=======
+>>>>>>> 02c1642 (build stuff)
         
       exitCode: 0
   -
@@ -1628,12 +1925,17 @@ events:
     description: "The MPI test test_mpi for C in mode normal"
     directories:
 <<<<<<< HEAD
+<<<<<<< HEAD
       source: "/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-5nf3A3"
       binary: "/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-5nf3A3"
 =======
       source: "/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-gQJF1J"
       binary: "/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-gQJF1J"
 >>>>>>> 50fe51d (build stuff)
+=======
+      source: "/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-gQJF1J"
+      binary: "/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-gQJF1J"
+>>>>>>> 02c1642 (build stuff)
     cmakeVariables:
       CMAKE_C_FLAGS: ""
       CMAKE_C_FLAGS_DEBUG: "-g"
@@ -1643,6 +1945,7 @@ events:
       variable: "MPI_RESULT_C_test_mpi_normal"
       cached: true
       stdout: |
+<<<<<<< HEAD
 <<<<<<< HEAD
         Change Dir: '/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-5nf3A3'
         
@@ -1656,6 +1959,8 @@ events:
         /usr/bin/cc -L/usr/lib/x86_64-linux-gnu/openmpi/lib CMakeFiles/cmTC_6fda9.dir/test_mpi.c.o -o cmTC_6fda9  /usr/lib/x86_64-linux-gnu/libmpi.so 
         gmake[1]: Leaving directory '/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-5nf3A3'
 =======
+=======
+>>>>>>> 02c1642 (build stuff)
         Change Dir: '/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-gQJF1J'
         
         Run Build Command(s): /usr/bin/cmake -E env VERBOSE=1 /usr/bin/gmake -f Makefile cmTC_92d76/fast
@@ -1667,7 +1972,10 @@ events:
         /usr/bin/cmake -E cmake_link_script CMakeFiles/cmTC_92d76.dir/link.txt --verbose=1
         /usr/bin/cc -L/usr/lib/x86_64-linux-gnu/openmpi/lib CMakeFiles/cmTC_92d76.dir/test_mpi.c.o -o cmTC_92d76  /usr/lib/x86_64-linux-gnu/libmpi.so 
         gmake[1]: Leaving directory '/home/group3-robot/robp_group3/build/icp_cpp/CMakeFiles/CMakeScratch/TryCompile-gQJF1J'
+<<<<<<< HEAD
 >>>>>>> 50fe51d (build stuff)
+=======
+>>>>>>> 02c1642 (build stuff)
         
       exitCode: 0
 ...

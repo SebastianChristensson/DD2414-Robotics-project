@@ -546,6 +546,7 @@
 		{
 			"backtrace" : 56,
 			"id" : "robp_interfaces__py::@cf7fa9c1333436d1d448"
+<<<<<<< HEAD
 <<<<<<<< HEAD:build/robp_interfaces/.cmake/api/v1/reply/target-robp_interfaces_s__rosidl_typesupport_introspection_c-8ff9e0437486b27e1f93.json
 		},
 		{
@@ -553,6 +554,8 @@
 			"id" : "robp_interfaces__rosidl_generator_c::@6890427a1f51a3e7e1df"
 ========
 >>>>>>>> 50fe51d (build stuff):build/robp_interfaces/.cmake/api/v1/reply/target-robp_interfaces_s__rosidl_typesupport_introspection_c-c24c26c02366cc13073b.json
+=======
+>>>>>>> 02c1642 (build stuff)
 		}
 	],
 	"id" : "robp_interfaces_s__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",

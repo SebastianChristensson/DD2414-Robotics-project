@@ -25,6 +25,7 @@
 -- Using RMW implementation 'rmw_fastrtps_cpp' as default
 -- Found sensor_msgs: 5.3.5 (/opt/ros/jazzy/share/sensor_msgs/cmake)
 -- Found std_srvs: 5.3.5 (/opt/ros/jazzy/share/std_srvs/cmake)
+<<<<<<< HEAD
 <<<<<<<< HEAD:log/build_2025-03-04_14-44-44/sllidar_ros2/stdout.log
 -- Configuring done (2.7s)
 -- Generating done (0.0s)
@@ -38,6 +39,8 @@
 [ 35%] [32mBuilding CXX object CMakeFiles/sllidar_node.dir/sdk/src/dataunpacker/unpacker/handler_capsules.cpp.o[0m
 [ 40%] [32mBuilding CXX object CMakeFiles/sllidar_node.dir/sdk/src/dataunpacker/unpacker/handler_hqnode.cpp.o[0m
 ========
+=======
+>>>>>>> 02c1642 (build stuff)
 -- Configuring done (3.1s)
 -- Generating done (0.0s)
 -- Build files have been written to: /home/group3-robot/robp_group3/build/sllidar_ros2
@@ -49,7 +52,10 @@
 [ 35%] [32mBuilding CXX object CMakeFiles/sllidar_node.dir/sdk/src/dataunpacker/unpacker/handler_hqnode.cpp.o[0m
 [ 35%] [32mBuilding CXX object CMakeFiles/sllidar_client.dir/src/sllidar_client.cpp.o[0m
 [ 40%] [32mBuilding CXX object CMakeFiles/sllidar_node.dir/sdk/src/arch/linux/timer.cpp.o[0m
+<<<<<<< HEAD
 >>>>>>>> 50fe51d (build stuff):log/build_2025-03-04_16-16-56/sllidar_ros2/stdout.log
+=======
+>>>>>>> 02c1642 (build stuff)
 [ 45%] [32mBuilding CXX object CMakeFiles/sllidar_node.dir/sdk/src/dataunpacker/unpacker/handler_normalnode.cpp.o[0m
 [ 50%] [32mBuilding CXX object CMakeFiles/sllidar_node.dir/sdk/src/hal/thread.cpp.o[0m
 [ 55%] [32mBuilding CXX object CMakeFiles/sllidar_node.dir/sdk/src/rplidar_driver.cpp.o[0m

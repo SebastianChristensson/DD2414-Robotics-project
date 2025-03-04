@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 <<<<<<<< HEAD:log/build_2025-03-04_14-44-44/mapping/streams.log
 [2.064s] Invoking command in '/home/group3-robot/robp_group3/build/mapping': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/group3-robot/robp_group3/build/mapping/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/group3-robot/robp_group3/install/mapping/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/group3-robot/robp_group3/build/mapping/build --no-deps symlink_data
 [4.986s] running develop
@@ -25,6 +26,8 @@
 [4.994s] symbolically linking /home/group3-robot/robp_group3/build/mapping/package.xml -> /home/group3-robot/robp_group3/install/mapping/share/mapping
 [5.010s] Invoked command in '/home/group3-robot/robp_group3/build/mapping' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/group3-robot/robp_group3/build/mapping/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/group3-robot/robp_group3/install/mapping/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/group3-robot/robp_group3/build/mapping/build --no-deps symlink_data
 ========
+=======
+>>>>>>> 02c1642 (build stuff)
 [2.654s] Invoking command in '/home/group3-robot/robp_group3/build/mapping': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/group3-robot/robp_group3/build/mapping/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/group3-robot/robp_group3/install/mapping/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/group3-robot/robp_group3/build/mapping/build --no-deps symlink_data
 [4.734s] running develop
 [4.735s] running egg_info
@@ -50,4 +53,7 @@
 [4.736s] symbolically linking /home/group3-robot/robp_group3/build/mapping/resource/mapping -> /home/group3-robot/robp_group3/install/mapping/share/ament_index/resource_index/packages
 [4.736s] symbolically linking /home/group3-robot/robp_group3/build/mapping/package.xml -> /home/group3-robot/robp_group3/install/mapping/share/mapping
 [4.742s] Invoked command in '/home/group3-robot/robp_group3/build/mapping' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/group3-robot/robp_group3/build/mapping/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/group3-robot/robp_group3/install/mapping/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/group3-robot/robp_group3/build/mapping/build --no-deps symlink_data
+<<<<<<< HEAD
 >>>>>>>> 50fe51d (build stuff):log/build_2025-03-04_16-16-56/mapping/streams.log
+=======
+>>>>>>> 02c1642 (build stuff)

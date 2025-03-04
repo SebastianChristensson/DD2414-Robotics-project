@@ -5,11 +5,14 @@
 #include <string.h>
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 #include "micro_ros_msgs/msg/detail/node__type_support.h"
 #include "micro_ros_msgs/msg/detail/node__struct.h"
 #include "rosidl_typesupport_interface/macros.h"
 =======
 >>>>>>> 50fe51d (build stuff)
+=======
+>>>>>>> 02c1642 (build stuff)
 #include "micro_ros_msgs/msg/detail/node__functions.h"
 #include "micro_ros_msgs/msg/detail/node__type_support.h"
 #include "micro_ros_msgs/msg/detail/node__struct.h"

@@ -177,11 +177,17 @@ CMakeFiles/robp_interfaces_uninstall.dir/clean:
 
 # All Build rule for target.
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 CMakeFiles/robp_interfaces.dir/all: CMakeFiles/robp_interfaces__rosidl_generator_type_description.dir/all
 CMakeFiles/robp_interfaces.dir/all: CMakeFiles/robp_interfaces__rosidl_generator_c.dir/all
 CMakeFiles/robp_interfaces.dir/all: CMakeFiles/robp_interfaces__rosidl_typesupport_fastrtps_c.dir/all
 >>>>>>> 50fe51d (build stuff)
+=======
+CMakeFiles/robp_interfaces.dir/all: CMakeFiles/robp_interfaces__rosidl_generator_type_description.dir/all
+CMakeFiles/robp_interfaces.dir/all: CMakeFiles/robp_interfaces__rosidl_generator_c.dir/all
+CMakeFiles/robp_interfaces.dir/all: CMakeFiles/robp_interfaces__rosidl_typesupport_fastrtps_c.dir/all
+>>>>>>> 02c1642 (build stuff)
 CMakeFiles/robp_interfaces.dir/all: CMakeFiles/robp_interfaces__rosidl_typesupport_introspection_c.dir/all
 CMakeFiles/robp_interfaces.dir/all: CMakeFiles/robp_interfaces__rosidl_typesupport_c.dir/all
 CMakeFiles/robp_interfaces.dir/all: CMakeFiles/robp_interfaces__cpp.dir/all
@@ -189,11 +195,14 @@ CMakeFiles/robp_interfaces.dir/all: CMakeFiles/robp_interfaces__rosidl_typesuppo
 CMakeFiles/robp_interfaces.dir/all: CMakeFiles/robp_interfaces__rosidl_typesupport_introspection_cpp.dir/all
 CMakeFiles/robp_interfaces.dir/all: CMakeFiles/robp_interfaces__rosidl_typesupport_cpp.dir/all
 <<<<<<< HEAD
+<<<<<<< HEAD
 CMakeFiles/robp_interfaces.dir/all: CMakeFiles/robp_interfaces__rosidl_generator_type_description.dir/all
 CMakeFiles/robp_interfaces.dir/all: CMakeFiles/robp_interfaces__rosidl_generator_c.dir/all
 CMakeFiles/robp_interfaces.dir/all: CMakeFiles/robp_interfaces__rosidl_typesupport_fastrtps_c.dir/all
 =======
 >>>>>>> 50fe51d (build stuff)
+=======
+>>>>>>> 02c1642 (build stuff)
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/robp_interfaces.dir/build.make CMakeFiles/robp_interfaces.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/robp_interfaces.dir/build.make CMakeFiles/robp_interfaces.dir/build
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/group3-robot/robp_group3/build/robp_interfaces/CMakeFiles --progress-num= "Built target robp_interfaces"
@@ -567,17 +576,24 @@ CMakeFiles/robp_interfaces_s__rosidl_typesupport_fastrtps_c.dir/clean:
 
 # All Build rule for target.
 <<<<<<< HEAD
+<<<<<<< HEAD
 =======
 CMakeFiles/robp_interfaces_s__rosidl_typesupport_introspection_c.dir/all: CMakeFiles/robp_interfaces__rosidl_generator_c.dir/all
 >>>>>>> 50fe51d (build stuff)
+=======
+CMakeFiles/robp_interfaces_s__rosidl_typesupport_introspection_c.dir/all: CMakeFiles/robp_interfaces__rosidl_generator_c.dir/all
+>>>>>>> 02c1642 (build stuff)
 CMakeFiles/robp_interfaces_s__rosidl_typesupport_introspection_c.dir/all: CMakeFiles/robp_interfaces__rosidl_typesupport_introspection_c.dir/all
 CMakeFiles/robp_interfaces_s__rosidl_typesupport_introspection_c.dir/all: CMakeFiles/robp_interfaces__rosidl_typesupport_c.dir/all
 CMakeFiles/robp_interfaces_s__rosidl_typesupport_introspection_c.dir/all: CMakeFiles/robp_interfaces__rosidl_generator_py.dir/all
 CMakeFiles/robp_interfaces_s__rosidl_typesupport_introspection_c.dir/all: robp_interfaces__py/CMakeFiles/robp_interfaces__py.dir/all
 <<<<<<< HEAD
+<<<<<<< HEAD
 CMakeFiles/robp_interfaces_s__rosidl_typesupport_introspection_c.dir/all: CMakeFiles/robp_interfaces__rosidl_generator_c.dir/all
 =======
 >>>>>>> 50fe51d (build stuff)
+=======
+>>>>>>> 02c1642 (build stuff)
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/robp_interfaces_s__rosidl_typesupport_introspection_c.dir/build.make CMakeFiles/robp_interfaces_s__rosidl_typesupport_introspection_c.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/robp_interfaces_s__rosidl_typesupport_introspection_c.dir/build.make CMakeFiles/robp_interfaces_s__rosidl_typesupport_introspection_c.dir/build
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --progress-dir=/home/group3-robot/robp_group3/build/robp_interfaces/CMakeFiles --progress-num=83,84 "Built target robp_interfaces_s__rosidl_typesupport_introspection_c"

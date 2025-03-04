@@ -426,8 +426,11 @@
 		{
 			"backtrace" : 8,
 			"id" : "micro_ros_msgs__rosidl_generator_py::@6890427a1f51a3e7e1df"
+<<<<<<< HEAD
 <<<<<<<< HEAD:build/micro_ros_msgs/.cmake/api/v1/reply/target-micro_ros_msgs_s__rosidl_typesupport_c-e2dae5ea2b3e7e1586bd.json
 ========
+=======
+>>>>>>> 02c1642 (build stuff)
 		},
 		{
 			"backtrace" : 41,
@@ -436,11 +439,15 @@
 		{
 			"backtrace" : 41,
 			"id" : "micro_ros_msgs__rosidl_typesupport_c::@6890427a1f51a3e7e1df"
+<<<<<<< HEAD
 >>>>>>>> 50fe51d (build stuff):build/micro_ros_msgs/.cmake/api/v1/reply/target-micro_ros_msgs_s__rosidl_typesupport_c-7a384c52836ff677b569.json
+=======
+>>>>>>> 02c1642 (build stuff)
 		},
 		{
 			"backtrace" : 8,
 			"id" : "micro_ros_msgs__rosidl_generator_c::@6890427a1f51a3e7e1df"
+<<<<<<< HEAD
 		},
 		{
 			"backtrace" : 41,
@@ -449,6 +456,8 @@
 		{
 			"backtrace" : 41,
 			"id" : "micro_ros_msgs__rosidl_typesupport_c::@6890427a1f51a3e7e1df"
+=======
+>>>>>>> 02c1642 (build stuff)
 		}
 	],
 	"id" : "micro_ros_msgs_s__rosidl_typesupport_c::@6890427a1f51a3e7e1df",

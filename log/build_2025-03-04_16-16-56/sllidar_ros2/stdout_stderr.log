@@ -25,6 +25,7 @@
 -- Using RMW implementation 'rmw_fastrtps_cpp' as default
 -- Found sensor_msgs: 5.3.5 (/opt/ros/jazzy/share/sensor_msgs/cmake)
 -- Found std_srvs: 5.3.5 (/opt/ros/jazzy/share/std_srvs/cmake)
+<<<<<<< HEAD
 <<<<<<<< HEAD:log/build_2025-03-04_14-44-44/sllidar_ros2/stdout_stderr.log
 -- Configuring done (2.7s)
 -- Generating done (0.0s)
@@ -58,6 +59,19 @@
   427 |     [01;35m[K(int)::write(_selfpipe[1], "x", 1)[m[K;
       |     [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
 [ 45%] [32mBuilding CXX object CMakeFiles/sllidar_node.dir/sdk/src/dataunpacker/unpacker/handler_normalnode.cpp.o[0m
+=======
+-- Configuring done (3.1s)
+-- Generating done (0.0s)
+-- Build files have been written to: /home/group3-robot/robp_group3/build/sllidar_ros2
+[  5%] [32mBuilding CXX object CMakeFiles/sllidar_node.dir/src/sllidar_node.cpp.o[0m
+[ 20%] [32mBuilding CXX object CMakeFiles/sllidar_node.dir/sdk/src/dataunpacker/unpacker/handler_capsules.cpp.o[0m
+[ 20%] [32mBuilding CXX object CMakeFiles/sllidar_node.dir/sdk/src/arch/linux/net_socket.cpp.o[0m
+[ 25%] [32mBuilding CXX object CMakeFiles/sllidar_node.dir/sdk/src/dataunpacker/dataunpacker.cpp.o[0m
+[ 30%] [32mBuilding CXX object CMakeFiles/sllidar_node.dir/sdk/src/arch/linux/net_serial.cpp.o[0m
+[ 35%] [32mBuilding CXX object CMakeFiles/sllidar_node.dir/sdk/src/dataunpacker/unpacker/handler_hqnode.cpp.o[0m
+[ 35%] [32mBuilding CXX object CMakeFiles/sllidar_client.dir/src/sllidar_client.cpp.o[0m
+[ 40%] [32mBuilding CXX object CMakeFiles/sllidar_node.dir/sdk/src/arch/linux/timer.cpp.o[0m
+>>>>>>> 02c1642 (build stuff)
 In file included from [01m[K/home/group3-robot/robp_group3/robp_ws/src/robp_robot/sllidar_ros2/./sdk/include/rplidar_protocol.h:36[m[K,
                  from [01m[K/home/group3-robot/robp_group3/robp_ws/src/robp_robot/sllidar_ros2/./sdk/include/rplidar.h:39[m[K,
                  from [01m[K/home/group3-robot/robp_group3/robp_ws/src/robp_robot/sllidar_ros2/./sdk/src/sdkcommon.h:49[m[K,
@@ -71,6 +85,7 @@ In file included from [01m[K/home/group3-robot/robp_group3/robp_ws/src/robp_ro
 [01m[K/home/group3-robot/robp_group3/robp_ws/src/robp_robot/sllidar_ros2/./sdk/include/sl_lidar_cmd.h:324:20:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kpayload[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
   324 |     sl_u8  payload[[01;35m[K0[m[K];
       |                    [01;35m[K^[m[K
+<<<<<<< HEAD
 In file included from [01m[K/home/group3-robot/robp_group3/robp_ws/src/robp_robot/sllidar_ros2/./sdk/include/rplidar_protocol.h:36[m[K,
                  from [01m[K/home/group3-robot/robp_group3/robp_ws/src/robp_robot/sllidar_ros2/./sdk/include/rplidar.h:39[m[K,
                  from [01m[K/home/group3-robot/robp_group3/robp_ws/src/robp_robot/sllidar_ros2/./sdk/src/sdkcommon.h:49[m[K,
@@ -131,6 +146,8 @@ In file included from [01m[K/home/group3-robot/robp_group3/robp_ws/src/robp_ro
   733 |             assert([01;35m[Kans == len[m[K);
       |                    [01;35m[K~~~~^~~~~~[m[K
 ========
+=======
+>>>>>>> 02c1642 (build stuff)
 [ 45%] [32mBuilding CXX object CMakeFiles/sllidar_node.dir/sdk/src/dataunpacker/unpacker/handler_normalnode.cpp.o[0m
 In file included from [01m[K/home/group3-robot/robp_group3/robp_ws/src/robp_robot/sllidar_ros2/./sdk/include/rplidar_protocol.h:36[m[K,
                  from [01m[K/home/group3-robot/robp_group3/robp_ws/src/robp_robot/sllidar_ros2/./sdk/include/rplidar.h:39[m[K,
@@ -145,7 +162,10 @@ In file included from [01m[K/home/group3-robot/robp_group3/robp_ws/src/robp_ro
 [01m[K/home/group3-robot/robp_group3/robp_ws/src/robp_robot/sllidar_ros2/./sdk/include/sl_lidar_cmd.h:324:20:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kpayload[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
   324 |     sl_u8  payload[[01;35m[K0[m[K];
       |                    [01;35m[K^[m[K
+<<<<<<< HEAD
 >>>>>>>> 50fe51d (build stuff):log/build_2025-03-04_16-16-56/sllidar_ros2/stdout_stderr.log
+=======
+>>>>>>> 02c1642 (build stuff)
 In file included from [01m[K/home/group3-robot/robp_group3/robp_ws/src/robp_robot/sllidar_ros2/sdk/src/dataunpacker/dataunpacker.cpp:40[m[K:
 [01m[K/home/group3-robot/robp_group3/robp_ws/src/robp_robot/sllidar_ros2/sdk/src/dataunpacker/dataunpacker.h:[m[K In member function ‘[01m[Kvirtual void sl::internal::LIDARSampleDataListener::[01;32m[KonCustomSampleDataDecoded[m[K(_u8, _u32, const void*, size_t)[m[K’:
 [01m[K/home/group3-robot/robp_group3/robp_ws/src/robp_robot/sllidar_ros2/sdk/src/dataunpacker/dataunpacker.h:54:52:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KansType[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
@@ -173,8 +193,11 @@ In file included from [01m[K/home/group3-robot/robp_group3/robp_ws/src/robp_ro
 [01m[K/home/group3-robot/robp_group3/robp_ws/src/robp_robot/sllidar_ros2/sdk/src/dataunpacker/dataunpacker.h:56:91:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ksize[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
    56 |         virtual void onDecodingError(int errMsg, _u8 ansType, const void* payload, [01;35m[Ksize_t size[m[K) {}
       |                                                                                    [01;35m[K~~~~~~~^~~~[m[K
+<<<<<<< HEAD
 <<<<<<<< HEAD:log/build_2025-03-04_14-44-44/sllidar_ros2/stdout_stderr.log
 ========
+=======
+>>>>>>> 02c1642 (build stuff)
 [01m[K/home/group3-robot/robp_group3/robp_ws/src/robp_robot/sllidar_ros2/sdk/src/arch/linux/net_serial.cpp:[m[K In member function ‘[01m[Kbool rp::arch::net::raw_serial::[01;32m[Kopen[m[K(const char*, uint32_t, uint32_t)[m[K’:
 [01m[K/home/group3-robot/robp_group3/robp_ws/src/robp_robot/sllidar_ros2/sdk/src/arch/linux/net_serial.cpp:97:74:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kflags[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
    97 | bool raw_serial::open(const char * portname, uint32_t baudrate, [01;35m[Kuint32_t flags[m[K)
@@ -195,7 +218,10 @@ In file included from [01m[K/home/group3-robot/robp_group3/robp_ws/src/robp_ro
 [01m[K/home/group3-robot/robp_group3/robp_ws/src/robp_robot/sllidar_ros2/sdk/src/arch/linux/net_serial.cpp:427:5:[m[K [01;35m[Kwarning: [m[Kvalue computed is not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-value-Wunused-value]8;;[m[K]
   427 |     [01;35m[K(int)::write(_selfpipe[1], "x", 1)[m[K;
       |     [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+<<<<<<< HEAD
 >>>>>>>> 50fe51d (build stuff):log/build_2025-03-04_16-16-56/sllidar_ros2/stdout_stderr.log
+=======
+>>>>>>> 02c1642 (build stuff)
 In file included from [01m[K/home/group3-robot/robp_group3/robp_ws/src/robp_robot/sllidar_ros2/sdk/src/dataunpacker/unpacker/handler_hqnode.cpp:40[m[K:
 [01m[K/home/group3-robot/robp_group3/robp_ws/src/robp_robot/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunpacker.h:[m[K In member function ‘[01m[Kvirtual void sl::internal::LIDARSampleDataListener::[01;32m[KonCustomSampleDataDecoded[m[K(_u8, _u32, const void*, size_t)[m[K’:
 [01m[K/home/group3-robot/robp_group3/robp_ws/src/robp_robot/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunpacker.h:54:52:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KansType[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
@@ -223,6 +249,7 @@ In file included from [01m[K/home/group3-robot/robp_group3/robp_ws/src/robp_ro
 [01m[K/home/group3-robot/robp_group3/robp_ws/src/robp_robot/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunpacker.h:56:91:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ksize[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
    56 |         virtual void onDecodingError(int errMsg, _u8 ansType, const void* payload, [01;35m[Ksize_t size[m[K) {}
       |                                                                                    [01;35m[K~~~~~~~^~~~[m[K
+<<<<<<< HEAD
 <<<<<<<< HEAD:log/build_2025-03-04_14-44-44/sllidar_ros2/stdout_stderr.log
 In file included from [01m[K/home/group3-robot/robp_group3/robp_ws/src/robp_robot/sllidar_ros2/sdk/src/dataunpacker/unpacker/handler_capsules.cpp:40[m[K:
 [01m[K/home/group3-robot/robp_group3/robp_ws/src/robp_robot/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunpacker.h:[m[K In member function ‘[01m[Kvirtual void sl::internal::LIDARSampleDataListener::[01;32m[KonCustomSampleDataDecoded[m[K(_u8, _u32, const void*, size_t)[m[K’:
@@ -262,11 +289,16 @@ In file included from [01m[K/home/group3-robot/robp_group3/robp_ws/src/robp_ro
                  from [01m[K/home/group3-robot/robp_group3/robp_ws/src/robp_robot/sllidar_ros2/./sdk/include/sl_crc.h:36[m[K,
                  from [01m[K/home/group3-robot/robp_group3/robp_ws/src/robp_robot/sllidar_ros2/sdk/src/sl_crc.cpp:33[m[K:
 ========
+=======
+>>>>>>> 02c1642 (build stuff)
 In file included from [01m[K/home/group3-robot/robp_group3/robp_ws/src/robp_robot/sllidar_ros2/./sdk/include/rplidar_protocol.h:36[m[K,
                  from [01m[K/home/group3-robot/robp_group3/robp_ws/src/robp_robot/sllidar_ros2/./sdk/include/rplidar.h:39[m[K,
                  from [01m[K/home/group3-robot/robp_group3/robp_ws/src/robp_robot/sllidar_ros2/./sdk/src/sdkcommon.h:49[m[K,
                  from [01m[K/home/group3-robot/robp_group3/robp_ws/src/robp_robot/sllidar_ros2/sdk/src/arch/linux/net_socket.cpp:10[m[K:
+<<<<<<< HEAD
 >>>>>>>> 50fe51d (build stuff):log/build_2025-03-04_16-16-56/sllidar_ros2/stdout_stderr.log
+=======
+>>>>>>> 02c1642 (build stuff)
 [01m[K/home/group3-robot/robp_group3/robp_ws/src/robp_robot/sllidar_ros2/./sdk/include/sl_lidar_protocol.h:66:16:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kdata[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
    66 |     sl_u8 data[[01;35m[K0[m[K];
       |                [01;35m[K^[m[K
@@ -275,8 +307,11 @@ In file included from [01m[K/home/group3-robot/robp_group3/robp_ws/src/robp_ro
 [01m[K/home/group3-robot/robp_group3/robp_ws/src/robp_robot/sllidar_ros2/./sdk/include/sl_lidar_cmd.h:324:20:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kpayload[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
   324 |     sl_u8  payload[[01;35m[K0[m[K];
       |                    [01;35m[K^[m[K
+<<<<<<< HEAD
 [ 70%] [32mBuilding CXX object CMakeFiles/sllidar_node.dir/sdk/src/sl_lidar_driver.cpp.o[0m
 [ 75%] [32mBuilding CXX object CMakeFiles/sllidar_node.dir/sdk/src/sl_lidarprotocol_codec.cpp.o[0m
+=======
+>>>>>>> 02c1642 (build stuff)
 In file included from [01m[K/home/group3-robot/robp_group3/robp_ws/src/robp_robot/sllidar_ros2/./sdk/include/rplidar_protocol.h:36[m[K,
                  from [01m[K/home/group3-robot/robp_group3/robp_ws/src/robp_robot/sllidar_ros2/./sdk/include/rplidar.h:39[m[K,
                  from [01m[K/home/group3-robot/robp_group3/robp_ws/src/robp_robot/sllidar_ros2/./sdk/src/sdkcommon.h:49[m[K,
@@ -343,8 +378,11 @@ In file included from [01m[K/home/group3-robot/robp_group3/robp_ws/src/robp_ro
 [01m[K/home/group3-robot/robp_group3/robp_ws/src/robp_robot/sllidar_ros2/./sdk/include/sl_lidar_cmd.h:324:20:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kpayload[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
   324 |     sl_u8  payload[[01;35m[K0[m[K];
       |                    [01;35m[K^[m[K
+<<<<<<< HEAD
 <<<<<<<< HEAD:log/build_2025-03-04_14-44-44/sllidar_ros2/stdout_stderr.log
 ========
+=======
+>>>>>>> 02c1642 (build stuff)
 [ 65%] [32mBuilding CXX object CMakeFiles/sllidar_node.dir/sdk/src/sl_crc.cpp.o[0m
 In file included from [01m[K/home/group3-robot/robp_group3/robp_ws/src/robp_robot/sllidar_ros2/./sdk/include/sl_lidar_cmd.h:41[m[K,
                  from [01m[K/home/group3-robot/robp_group3/robp_ws/src/robp_robot/sllidar_ros2/./sdk/include/sl_crc.h:36[m[K,
@@ -356,7 +394,10 @@ In file included from [01m[K/home/group3-robot/robp_group3/robp_ws/src/robp_ro
   324 |     sl_u8  payload[[01;35m[K0[m[K];
       |                    [01;35m[K^[m[K
 [ 70%] [32mBuilding CXX object CMakeFiles/sllidar_node.dir/sdk/src/sl_lidar_driver.cpp.o[0m
+<<<<<<< HEAD
 >>>>>>>> 50fe51d (build stuff):log/build_2025-03-04_16-16-56/sllidar_ros2/stdout_stderr.log
+=======
+>>>>>>> 02c1642 (build stuff)
 In file included from [01m[K/home/group3-robot/robp_group3/robp_ws/src/robp_robot/sllidar_ros2/sdk/src/dataunpacker/unpacker/handler_normalnode.cpp:40[m[K:
 [01m[K/home/group3-robot/robp_group3/robp_ws/src/robp_robot/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunpacker.h:[m[K In member function ‘[01m[Kvirtual void sl::internal::LIDARSampleDataListener::[01;32m[KonCustomSampleDataDecoded[m[K(_u8, _u32, const void*, size_t)[m[K’:
 [01m[K/home/group3-robot/robp_group3/robp_ws/src/robp_robot/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunpacker.h:54:52:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KansType[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
@@ -384,11 +425,16 @@ In file included from [01m[K/home/group3-robot/robp_group3/robp_ws/src/robp_ro
 [01m[K/home/group3-robot/robp_group3/robp_ws/src/robp_robot/sllidar_ros2/sdk/src/dataunpacker/unpacker/../dataunpacker.h:56:91:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ksize[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
    56 |         virtual void onDecodingError(int errMsg, _u8 ansType, const void* payload, [01;35m[Ksize_t size[m[K) {}
       |                                                                                    [01;35m[K~~~~~~~^~~~[m[K
+<<<<<<< HEAD
 <<<<<<<< HEAD:log/build_2025-03-04_14-44-44/sllidar_ros2/stdout_stderr.log
 ========
 [ 75%] [32mBuilding CXX object CMakeFiles/sllidar_node.dir/sdk/src/sl_lidarprotocol_codec.cpp.o[0m
 [ 80%] [32mBuilding CXX object CMakeFiles/sllidar_node.dir/sdk/src/sl_serial_channel.cpp.o[0m
 >>>>>>>> 50fe51d (build stuff):log/build_2025-03-04_16-16-56/sllidar_ros2/stdout_stderr.log
+=======
+[ 75%] [32mBuilding CXX object CMakeFiles/sllidar_node.dir/sdk/src/sl_lidarprotocol_codec.cpp.o[0m
+[ 80%] [32mBuilding CXX object CMakeFiles/sllidar_node.dir/sdk/src/sl_serial_channel.cpp.o[0m
+>>>>>>> 02c1642 (build stuff)
 In file included from [01m[K/home/group3-robot/robp_group3/robp_ws/src/robp_robot/sllidar_ros2/./sdk/include/rplidar_protocol.h:36[m[K,
                  from [01m[K/home/group3-robot/robp_group3/robp_ws/src/robp_robot/sllidar_ros2/./sdk/include/rplidar.h:39[m[K,
                  from [01m[K/home/group3-robot/robp_group3/robp_ws/src/robp_robot/sllidar_ros2/./sdk/src/sdkcommon.h:49[m[K,
@@ -410,6 +456,7 @@ In file included from [01m[K/home/group3-robot/robp_group3/robp_ws/src/robp_ro
 [01m[K/home/group3-robot/robp_group3/robp_ws/src/robp_robot/sllidar_ros2/./sdk/src/arch/linux/thread.hpp:176:37:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ktimeout[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
   176 | u_result Thread::join([01;35m[Kunsigned long timeout[m[K)
       |                       [01;35m[K~~~~~~~~~~~~~~^~~~~~~[m[K
+<<<<<<< HEAD
 <<<<<<<< HEAD:log/build_2025-03-04_14-44-44/sllidar_ros2/stdout_stderr.log
 [ 80%] [32mBuilding CXX object CMakeFiles/sllidar_node.dir/sdk/src/sl_serial_channel.cpp.o[0m
 [ 85%] [32mBuilding CXX object CMakeFiles/sllidar_node.dir/sdk/src/sl_tcp_channel.cpp.o[0m
@@ -442,6 +489,8 @@ In file included from [01m[K/home/group3-robot/robp_group3/robp_ws/src/robp_ro
       |                                                                                                       [01;35m[K~~~~~~~~~^~~~~[m[K
 ========
 >>>>>>>> 50fe51d (build stuff):log/build_2025-03-04_16-16-56/sllidar_ros2/stdout_stderr.log
+=======
+>>>>>>> 02c1642 (build stuff)
 In file included from [01m[K/home/group3-robot/robp_group3/robp_ws/src/robp_robot/sllidar_ros2/./sdk/include/rplidar_protocol.h:36[m[K,
                  from [01m[K/home/group3-robot/robp_group3/robp_ws/src/robp_robot/sllidar_ros2/./sdk/include/rplidar.h:39[m[K,
                  from [01m[K/home/group3-robot/robp_group3/robp_ws/src/robp_robot/sllidar_ros2/sdk/src/sdkcommon.h:49[m[K,
@@ -454,6 +503,7 @@ In file included from [01m[K/home/group3-robot/robp_group3/robp_ws/src/robp_ro
 [01m[K/home/group3-robot/robp_group3/robp_ws/src/robp_robot/sllidar_ros2/./sdk/include/sl_lidar_cmd.h:324:20:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kpayload[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
   324 |     sl_u8  payload[[01;35m[K0[m[K];
       |                    [01;35m[K^[m[K
+<<<<<<< HEAD
 <<<<<<<< HEAD:log/build_2025-03-04_14-44-44/sllidar_ros2/stdout_stderr.log
 In file included from [01m[K/home/group3-robot/robp_group3/robp_ws/src/robp_robot/sllidar_ros2/./sdk/include/rplidar_protocol.h:36[m[K,
                  from [01m[K/home/group3-robot/robp_group3/robp_ws/src/robp_robot/sllidar_ros2/./sdk/include/rplidar.h:39[m[K,
@@ -469,6 +519,8 @@ In file included from [01m[K/home/group3-robot/robp_group3/robp_ws/src/robp_ro
       |                    [01;35m[K^[m[K
 ========
 >>>>>>>> 50fe51d (build stuff):log/build_2025-03-04_16-16-56/sllidar_ros2/stdout_stderr.log
+=======
+>>>>>>> 02c1642 (build stuff)
 In file included from [01m[K/home/group3-robot/robp_group3/robp_ws/src/robp_robot/sllidar_ros2/./sdk/include/rplidar_protocol.h:36[m[K,
                  from [01m[K/home/group3-robot/robp_group3/robp_ws/src/robp_robot/sllidar_ros2/./sdk/include/rplidar.h:39[m[K,
                  from [01m[K/home/group3-robot/robp_group3/robp_ws/src/robp_robot/sllidar_ros2/sdk/src/sdkcommon.h:49[m[K,
@@ -481,19 +533,25 @@ In file included from [01m[K/home/group3-robot/robp_group3/robp_ws/src/robp_ro
 [01m[K/home/group3-robot/robp_group3/robp_ws/src/robp_robot/sllidar_ros2/./sdk/include/sl_lidar_cmd.h:324:20:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kpayload[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
   324 |     sl_u8  payload[[01;35m[K0[m[K];
       |                    [01;35m[K^[m[K
+<<<<<<< HEAD
 In file included from [01m[K/home/group3-robot/robp_group3/robp_ws/src/robp_robot/sllidar_ros2/sdk/src/sl_lidarprotocol_codec.cpp:49[m[K:
 [01m[K/home/group3-robot/robp_group3/robp_ws/src/robp_robot/sllidar_ros2/sdk/src/sl_async_transceiver.h:[m[K In member function ‘[01m[Kvirtual void sl::internal::IAsyncProtocolCodec::[01;32m[KonChannelError[m[K(u_result)[m[K’:
 [01m[K/home/group3-robot/robp_group3/robp_ws/src/robp_robot/sllidar_ros2/sdk/src/sl_async_transceiver.h:90:48:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KerrCode[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
    90 |         virtual void   onChannelError([01;35m[Ku_result errCode[m[K) {}
       |                                       [01;35m[K~~~~~~~~~^~~~~~~[m[K
+=======
+>>>>>>> 02c1642 (build stuff)
 In file included from [01m[K/home/group3-robot/robp_group3/robp_ws/src/robp_robot/sllidar_ros2/sdk/src/sl_async_transceiver.cpp:44[m[K:
 [01m[K/home/group3-robot/robp_group3/robp_ws/src/robp_robot/sllidar_ros2/sdk/src/sl_async_transceiver.h:[m[K In member function ‘[01m[Kvirtual void sl::internal::IAsyncProtocolCodec::[01;32m[KonChannelError[m[K(u_result)[m[K’:
 [01m[K/home/group3-robot/robp_group3/robp_ws/src/robp_robot/sllidar_ros2/sdk/src/sl_async_transceiver.h:90:48:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KerrCode[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
    90 |         virtual void   onChannelError([01;35m[Ku_result errCode[m[K) {}
       |                                       [01;35m[K~~~~~~~~~^~~~~~~[m[K
+<<<<<<< HEAD
 <<<<<<<< HEAD:log/build_2025-03-04_14-44-44/sllidar_ros2/stdout_stderr.log
 [ 90%] [32mBuilding CXX object CMakeFiles/sllidar_node.dir/sdk/src/sl_udp_channel.cpp.o[0m
 ========
+=======
+>>>>>>> 02c1642 (build stuff)
 [01m[K/home/group3-robot/robp_group3/robp_ws/src/robp_robot/sllidar_ros2/sdk/src/rplidar_driver.cpp:[m[K In member function ‘[01m[Ku_result rp::standalone::rplidar::RPlidarDriver::[01;32m[Kconnect[m[K(const char*, _u32, _u32)[m[K’:
 [01m[K/home/group3-robot/robp_group3/robp_ws/src/robp_robot/sllidar_ros2/sdk/src/rplidar_driver.cpp:67:77:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kflag[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
    67 |     u_result RPlidarDriver::connect(const char *path, _u32 portOrBaud, [01;35m[K_u32 flag[m[K)
@@ -522,7 +580,10 @@ In file included from [01m[K/home/group3-robot/robp_group3/robp_ws/src/robp_ro
 [01m[K/home/group3-robot/robp_group3/robp_ws/src/robp_robot/sllidar_ros2/./sdk/include/sl_lidar_cmd.h:324:20:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kpayload[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
   324 |     sl_u8  payload[[01;35m[K0[m[K];
       |                    [01;35m[K^[m[K
+<<<<<<< HEAD
 >>>>>>>> 50fe51d (build stuff):log/build_2025-03-04_16-16-56/sllidar_ros2/stdout_stderr.log
+=======
+>>>>>>> 02c1642 (build stuff)
 In file included from [01m[K/home/group3-robot/robp_group3/robp_ws/src/robp_robot/sllidar_ros2/./sdk/include/sl_lidar_cmd.h:41[m[K,
                  from [01m[K/home/group3-robot/robp_group3/robp_ws/src/robp_robot/sllidar_ros2/./sdk/include/sl_lidar_driver.h:54[m[K,
                  from [01m[K/home/group3-robot/robp_group3/robp_ws/src/robp_robot/sllidar_ros2/sdk/src/sl_serial_channel.cpp:33[m[K:
@@ -532,6 +593,7 @@ In file included from [01m[K/home/group3-robot/robp_group3/robp_ws/src/robp_ro
 [01m[K/home/group3-robot/robp_group3/robp_ws/src/robp_robot/sllidar_ros2/./sdk/include/sl_lidar_cmd.h:324:20:[m[K [01;35m[Kwarning: [m[KISO C++ forbids zero-size array ‘[01m[Kpayload[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wpedantic-Wpedantic]8;;[m[K]
   324 |     sl_u8  payload[[01;35m[K0[m[K];
       |                    [01;35m[K^[m[K
+<<<<<<< HEAD
 <<<<<<<< HEAD:log/build_2025-03-04_14-44-44/sllidar_ros2/stdout_stderr.log
 In file included from [01m[K/home/group3-robot/robp_group3/robp_ws/src/robp_robot/sllidar_ros2/./sdk/include/sl_lidar_cmd.h:41[m[K,
                  from [01m[K/home/group3-robot/robp_group3/robp_ws/src/robp_robot/sllidar_ros2/./sdk/include/sl_lidar_driver.h:54[m[K,
@@ -547,6 +609,8 @@ In file included from [01m[K/home/group3-robot/robp_group3/robp_ws/src/robp_ro
   109 |         void setStatus([01;35m[K_u32 flag[m[K){}
       |                        [01;35m[K~~~~~^~~~[m[K
 ========
+=======
+>>>>>>> 02c1642 (build stuff)
 [ 90%] [32mBuilding CXX object CMakeFiles/sllidar_node.dir/sdk/src/sl_udp_channel.cpp.o[0m
 In file included from [01m[K/home/group3-robot/robp_group3/robp_ws/src/robp_robot/sllidar_ros2/./sdk/include/rplidar_protocol.h:36[m[K,
                  from [01m[K/home/group3-robot/robp_group3/robp_ws/src/robp_robot/sllidar_ros2/./sdk/include/rplidar.h:39[m[K,
@@ -565,7 +629,10 @@ In file included from [01m[K/home/group3-robot/robp_group3/robp_ws/src/robp_ro
 [01m[K/home/group3-robot/robp_group3/robp_ws/src/robp_robot/sllidar_ros2/sdk/src/sl_async_transceiver.h:90:48:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KerrCode[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
    90 |         virtual void   onChannelError([01;35m[Ku_result errCode[m[K) {}
       |                                       [01;35m[K~~~~~~~~~^~~~~~~[m[K
+<<<<<<< HEAD
 >>>>>>>> 50fe51d (build stuff):log/build_2025-03-04_16-16-56/sllidar_ros2/stdout_stderr.log
+=======
+>>>>>>> 02c1642 (build stuff)
 In file included from [01m[K/home/group3-robot/robp_group3/robp_ws/src/robp_robot/sllidar_ros2/sdk/src/sl_lidar_driver.cpp:50[m[K:
 [01m[K/home/group3-robot/robp_group3/robp_ws/src/robp_robot/sllidar_ros2/sdk/src/dataunpacker/dataunpacker.h:[m[K In member function ‘[01m[Kvirtual void sl::internal::LIDARSampleDataListener::[01;32m[KonCustomSampleDataDecoded[m[K(_u8, _u32, const void*, size_t)[m[K’:
 [01m[K/home/group3-robot/robp_group3/robp_ws/src/robp_robot/sllidar_ros2/sdk/src/dataunpacker/dataunpacker.h:54:52:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[KansType[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]

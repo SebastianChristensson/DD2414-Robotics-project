@@ -14,20 +14,27 @@
 		[
 			"/opt/ros/jazzy/share/rosidl_cmake/cmake/rosidl_generate_interfaces.cmake",
 			"CMakeLists.txt",
+<<<<<<< HEAD
 <<<<<<<< HEAD:build/robp_interfaces/.cmake/api/v1/reply/target-robp_interfaces-4c20bd20fd6d1a07aa47.json
 			"/opt/ros/jazzy/share/rosidl_typesupport_introspection_c/cmake/rosidl_typesupport_introspection_c_generate_interfaces.cmake",
 			"/opt/ros/jazzy/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake",
 ========
+=======
+>>>>>>> 02c1642 (build stuff)
 			"/opt/ros/jazzy/share/rosidl_generator_type_description/cmake/rosidl_generator_type_description_generate_interfaces.cmake",
 			"/opt/ros/jazzy/share/ament_cmake_core/cmake/core/ament_execute_extensions.cmake",
 			"/opt/ros/jazzy/share/rosidl_generator_c/cmake/rosidl_generator_c_generate_interfaces.cmake",
 			"/opt/ros/jazzy/share/rosidl_typesupport_fastrtps_c/cmake/rosidl_typesupport_fastrtps_c_generate_interfaces.cmake",
 			"/opt/ros/jazzy/share/rosidl_typesupport_introspection_c/cmake/rosidl_typesupport_introspection_c_generate_interfaces.cmake",
+<<<<<<< HEAD
 >>>>>>>> 50fe51d (build stuff):build/robp_interfaces/.cmake/api/v1/reply/target-robp_interfaces-8e7db545bb4ba5791e1c.json
+=======
+>>>>>>> 02c1642 (build stuff)
 			"/opt/ros/jazzy/share/rosidl_typesupport_c/cmake/rosidl_typesupport_c_generate_interfaces.cmake",
 			"/opt/ros/jazzy/share/rosidl_generator_cpp/cmake/rosidl_generator_cpp_generate_interfaces.cmake",
 			"/opt/ros/jazzy/share/rosidl_typesupport_fastrtps_cpp/cmake/rosidl_typesupport_fastrtps_cpp_generate_interfaces.cmake",
 			"/opt/ros/jazzy/share/rosidl_typesupport_introspection_cpp/cmake/rosidl_typesupport_introspection_cpp_generate_interfaces.cmake",
+<<<<<<< HEAD
 <<<<<<<< HEAD:build/robp_interfaces/.cmake/api/v1/reply/target-robp_interfaces-4c20bd20fd6d1a07aa47.json
 			"/opt/ros/jazzy/share/rosidl_typesupport_cpp/cmake/rosidl_typesupport_cpp_generate_interfaces.cmake",
 			"/opt/ros/jazzy/share/rosidl_generator_type_description/cmake/rosidl_generator_type_description_generate_interfaces.cmake",
@@ -36,6 +43,9 @@
 ========
 			"/opt/ros/jazzy/share/rosidl_typesupport_cpp/cmake/rosidl_typesupport_cpp_generate_interfaces.cmake"
 >>>>>>>> 50fe51d (build stuff):build/robp_interfaces/.cmake/api/v1/reply/target-robp_interfaces-8e7db545bb4ba5791e1c.json
+=======
+			"/opt/ros/jazzy/share/rosidl_typesupport_cpp/cmake/rosidl_typesupport_cpp_generate_interfaces.cmake"
+>>>>>>> 02c1642 (build stuff)
 		],
 		"nodes" : 
 		[
@@ -73,11 +83,15 @@
 			{
 				"command" : 2,
 				"file" : 2,
+<<<<<<< HEAD
 <<<<<<<< HEAD:build/robp_interfaces/.cmake/api/v1/reply/target-robp_interfaces-4c20bd20fd6d1a07aa47.json
 				"line" : 157,
 ========
 				"line" : 97,
 >>>>>>>> 50fe51d (build stuff):build/robp_interfaces/.cmake/api/v1/reply/target-robp_interfaces-8e7db545bb4ba5791e1c.json
+=======
+				"line" : 97,
+>>>>>>> 02c1642 (build stuff)
 				"parent" : 5
 			},
 			{
@@ -93,11 +107,15 @@
 			{
 				"command" : 2,
 				"file" : 4,
+<<<<<<< HEAD
 <<<<<<<< HEAD:build/robp_interfaces/.cmake/api/v1/reply/target-robp_interfaces-4c20bd20fd6d1a07aa47.json
 				"line" : 151,
 ========
 				"line" : 179,
 >>>>>>>> 50fe51d (build stuff):build/robp_interfaces/.cmake/api/v1/reply/target-robp_interfaces-8e7db545bb4ba5791e1c.json
+=======
+				"line" : 179,
+>>>>>>> 02c1642 (build stuff)
 				"parent" : 8
 			},
 			{
@@ -113,11 +131,15 @@
 			{
 				"command" : 2,
 				"file" : 5,
+<<<<<<< HEAD
 <<<<<<<< HEAD:build/robp_interfaces/.cmake/api/v1/reply/target-robp_interfaces-4c20bd20fd6d1a07aa47.json
 				"line" : 164,
 ========
 				"line" : 161,
 >>>>>>>> 50fe51d (build stuff):build/robp_interfaces/.cmake/api/v1/reply/target-robp_interfaces-8e7db545bb4ba5791e1c.json
+=======
+				"line" : 161,
+>>>>>>> 02c1642 (build stuff)
 				"parent" : 11
 			},
 			{
@@ -133,11 +155,15 @@
 			{
 				"command" : 2,
 				"file" : 6,
+<<<<<<< HEAD
 <<<<<<<< HEAD:build/robp_interfaces/.cmake/api/v1/reply/target-robp_interfaces-4c20bd20fd6d1a07aa47.json
 				"line" : 180,
 ========
 				"line" : 157,
 >>>>>>>> 50fe51d (build stuff):build/robp_interfaces/.cmake/api/v1/reply/target-robp_interfaces-8e7db545bb4ba5791e1c.json
+=======
+				"line" : 157,
+>>>>>>> 02c1642 (build stuff)
 				"parent" : 14
 			},
 			{
@@ -169,11 +195,15 @@
 			{
 				"command" : 2,
 				"file" : 8,
+<<<<<<< HEAD
 <<<<<<<< HEAD:build/robp_interfaces/.cmake/api/v1/reply/target-robp_interfaces-4c20bd20fd6d1a07aa47.json
 				"line" : 151,
 ========
 				"line" : 164,
 >>>>>>>> 50fe51d (build stuff):build/robp_interfaces/.cmake/api/v1/reply/target-robp_interfaces-8e7db545bb4ba5791e1c.json
+=======
+				"line" : 164,
+>>>>>>> 02c1642 (build stuff)
 				"parent" : 20
 			},
 			{
@@ -189,11 +219,15 @@
 			{
 				"command" : 2,
 				"file" : 9,
+<<<<<<< HEAD
 <<<<<<<< HEAD:build/robp_interfaces/.cmake/api/v1/reply/target-robp_interfaces-4c20bd20fd6d1a07aa47.json
 				"line" : 97,
 ========
 				"line" : 180,
 >>>>>>>> 50fe51d (build stuff):build/robp_interfaces/.cmake/api/v1/reply/target-robp_interfaces-8e7db545bb4ba5791e1c.json
+=======
+				"line" : 180,
+>>>>>>> 02c1642 (build stuff)
 				"parent" : 23
 			},
 			{
@@ -209,11 +243,15 @@
 			{
 				"command" : 2,
 				"file" : 10,
+<<<<<<< HEAD
 <<<<<<<< HEAD:build/robp_interfaces/.cmake/api/v1/reply/target-robp_interfaces-4c20bd20fd6d1a07aa47.json
 				"line" : 179,
 ========
 				"line" : 151,
 >>>>>>>> 50fe51d (build stuff):build/robp_interfaces/.cmake/api/v1/reply/target-robp_interfaces-8e7db545bb4ba5791e1c.json
+=======
+				"line" : 151,
+>>>>>>> 02c1642 (build stuff)
 				"parent" : 26
 			},
 			{
@@ -229,11 +267,15 @@
 			{
 				"command" : 2,
 				"file" : 11,
+<<<<<<< HEAD
 <<<<<<<< HEAD:build/robp_interfaces/.cmake/api/v1/reply/target-robp_interfaces-4c20bd20fd6d1a07aa47.json
 				"line" : 161,
 ========
 				"line" : 151,
 >>>>>>>> 50fe51d (build stuff):build/robp_interfaces/.cmake/api/v1/reply/target-robp_interfaces-8e7db545bb4ba5791e1c.json
+=======
+				"line" : 151,
+>>>>>>> 02c1642 (build stuff)
 				"parent" : 29
 			}
 		]
@@ -242,6 +284,7 @@
 	[
 		{
 			"backtrace" : 6,
+<<<<<<< HEAD
 <<<<<<<< HEAD:build/robp_interfaces/.cmake/api/v1/reply/target-robp_interfaces-4c20bd20fd6d1a07aa47.json
 			"id" : "robp_interfaces__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df"
 		},
@@ -277,6 +320,8 @@
 			"backtrace" : 30,
 			"id" : "robp_interfaces__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df"
 ========
+=======
+>>>>>>> 02c1642 (build stuff)
 			"id" : "robp_interfaces__rosidl_generator_type_description::@6890427a1f51a3e7e1df"
 		},
 		{
@@ -310,7 +355,10 @@
 		{
 			"backtrace" : 30,
 			"id" : "robp_interfaces__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df"
+<<<<<<< HEAD
 >>>>>>>> 50fe51d (build stuff):build/robp_interfaces/.cmake/api/v1/reply/target-robp_interfaces-8e7db545bb4ba5791e1c.json
+=======
+>>>>>>> 02c1642 (build stuff)
 		}
 	],
 	"id" : "robp_interfaces::@6890427a1f51a3e7e1df",

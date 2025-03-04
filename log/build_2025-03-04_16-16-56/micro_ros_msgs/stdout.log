@@ -27,11 +27,15 @@
 -- Added test 'copyright' to check source files copyright and LICENSE
 -- Added test 'lint_cmake' to check CMake code style
 -- Added test 'xmllint' to check XML markup files
+<<<<<<< HEAD
 <<<<<<<< HEAD:log/build_2025-03-04_14-44-44/micro_ros_msgs/stdout.log
 -- Configuring done (3.9s)
 ========
 -- Configuring done (3.8s)
 >>>>>>>> 50fe51d (build stuff):log/build_2025-03-04_16-16-56/micro_ros_msgs/stdout.log
+=======
+-- Configuring done (3.8s)
+>>>>>>> 02c1642 (build stuff)
 -- Generating done (0.0s)
 -- Build files have been written to: /home/group3-robot/robp_group3/build/micro_ros_msgs
 [  1%] [34m[1mGenerating type hashes for ROS interfaces[0m
@@ -45,17 +49,21 @@ writing micro_ros_msgs.egg-info/PKG-INFO
 writing dependency_links to micro_ros_msgs.egg-info/dependency_links.txt
 writing top-level names to micro_ros_msgs.egg-info/top_level.txt
 writing manifest file 'micro_ros_msgs.egg-info/SOURCES.txt'
+<<<<<<< HEAD
 <<<<<<<< HEAD:log/build_2025-03-04_14-44-44/micro_ros_msgs/stdout.log
 [  1%] Built target micro_ros_msgs__rosidl_generator_type_description
 [  3%] [34m[1mGenerating C code for ROS interfaces[0m
 [  5%] [34m[1mGenerating C++ code for ROS interfaces[0m
 ========
 >>>>>>>> 50fe51d (build stuff):log/build_2025-03-04_16-16-56/micro_ros_msgs/stdout.log
+=======
+>>>>>>> 02c1642 (build stuff)
 reading manifest file 'micro_ros_msgs.egg-info/SOURCES.txt'
 writing manifest file 'micro_ros_msgs.egg-info/SOURCES.txt'
 [  5%] Built target ament_cmake_python_build_micro_ros_msgs_egg
 [  5%] Built target micro_ros_msgs__cpp
 [  7%] [32mBuilding C object CMakeFiles/micro_ros_msgs__rosidl_generator_c.dir/rosidl_generator_c/micro_ros_msgs/msg/detail/graph__description.c.o[0m
+<<<<<<< HEAD
 <<<<<<<< HEAD:log/build_2025-03-04_14-44-44/micro_ros_msgs/stdout.log
 [  9%] [32mBuilding C object CMakeFiles/micro_ros_msgs__rosidl_generator_c.dir/rosidl_generator_c/micro_ros_msgs/msg/detail/graph__functions.c.o[0m
 [ 11%] [32mBuilding C object CMakeFiles/micro_ros_msgs__rosidl_generator_c.dir/rosidl_generator_c/micro_ros_msgs/msg/detail/entity__description.c.o[0m
@@ -65,6 +73,8 @@ writing manifest file 'micro_ros_msgs.egg-info/SOURCES.txt'
 [ 18%] [32mBuilding C object CMakeFiles/micro_ros_msgs__rosidl_generator_c.dir/rosidl_generator_c/micro_ros_msgs/msg/detail/node__type_support.c.o[0m
 [ 20%] [32mBuilding C object CMakeFiles/micro_ros_msgs__rosidl_generator_c.dir/rosidl_generator_c/micro_ros_msgs/msg/detail/entity__functions.c.o[0m
 ========
+=======
+>>>>>>> 02c1642 (build stuff)
 [  9%] [32mBuilding C object CMakeFiles/micro_ros_msgs__rosidl_generator_c.dir/rosidl_generator_c/micro_ros_msgs/msg/detail/graph__type_support.c.o[0m
 [ 11%] [32mBuilding C object CMakeFiles/micro_ros_msgs__rosidl_generator_c.dir/rosidl_generator_c/micro_ros_msgs/msg/detail/graph__functions.c.o[0m
 [ 12%] [32mBuilding C object CMakeFiles/micro_ros_msgs__rosidl_generator_c.dir/rosidl_generator_c/micro_ros_msgs/msg/detail/node__functions.c.o[0m
@@ -72,12 +82,16 @@ writing manifest file 'micro_ros_msgs.egg-info/SOURCES.txt'
 [ 16%] [32mBuilding C object CMakeFiles/micro_ros_msgs__rosidl_generator_c.dir/rosidl_generator_c/micro_ros_msgs/msg/detail/entity__description.c.o[0m
 [ 18%] [32mBuilding C object CMakeFiles/micro_ros_msgs__rosidl_generator_c.dir/rosidl_generator_c/micro_ros_msgs/msg/detail/entity__functions.c.o[0m
 [ 20%] [32mBuilding C object CMakeFiles/micro_ros_msgs__rosidl_generator_c.dir/rosidl_generator_c/micro_ros_msgs/msg/detail/node__description.c.o[0m
+<<<<<<< HEAD
 >>>>>>>> 50fe51d (build stuff):log/build_2025-03-04_16-16-56/micro_ros_msgs/stdout.log
+=======
+>>>>>>> 02c1642 (build stuff)
 [ 22%] [32mBuilding C object CMakeFiles/micro_ros_msgs__rosidl_generator_c.dir/rosidl_generator_c/micro_ros_msgs/msg/detail/entity__type_support.c.o[0m
 [ 24%] [32m[1mLinking C shared library libmicro_ros_msgs__rosidl_generator_c.so[0m
 [ 24%] Built target micro_ros_msgs__rosidl_generator_c
 [ 25%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
 [ 27%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+<<<<<<< HEAD
 <<<<<<<< HEAD:log/build_2025-03-04_14-44-44/micro_ros_msgs/stdout.log
 [ 29%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
 [ 31%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
@@ -112,6 +126,8 @@ writing manifest file 'micro_ros_msgs.egg-info/SOURCES.txt'
 [ 77%] [32m[1mLinking CXX shared library libmicro_ros_msgs__rosidl_typesupport_fastrtps_cpp.so[0m
 [ 79%] [32m[1mLinking CXX shared library libmicro_ros_msgs__rosidl_typesupport_fastrtps_c.so[0m
 ========
+=======
+>>>>>>> 02c1642 (build stuff)
 [ 29%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
 [ 31%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
 [ 33%] [34m[1mGenerating C introspection for ROS interfaces[0m
@@ -145,9 +161,13 @@ writing manifest file 'micro_ros_msgs.egg-info/SOURCES.txt'
 [ 77%] [32m[1mLinking CXX shared library libmicro_ros_msgs__rosidl_typesupport_fastrtps_c.so[0m
 [ 77%] Built target micro_ros_msgs__rosidl_typesupport_fastrtps_c
 [ 79%] [32m[1mLinking CXX shared library libmicro_ros_msgs__rosidl_typesupport_fastrtps_cpp.so[0m
+<<<<<<< HEAD
 >>>>>>>> 50fe51d (build stuff):log/build_2025-03-04_16-16-56/micro_ros_msgs/stdout.log
 [ 79%] Built target micro_ros_msgs__rosidl_typesupport_fastrtps_cpp
 [ 79%] Built target micro_ros_msgs__rosidl_typesupport_fastrtps_c
+=======
+[ 79%] Built target micro_ros_msgs__rosidl_typesupport_fastrtps_cpp
+>>>>>>> 02c1642 (build stuff)
 [ 79%] Built target micro_ros_msgs
 [ 81%] [34m[1mGenerating Python code for ROS interfaces[0m
 [ 81%] Built target micro_ros_msgs__py
@@ -156,6 +176,7 @@ writing manifest file 'micro_ros_msgs.egg-info/SOURCES.txt'
 [ 87%] [32mBuilding C object CMakeFiles/micro_ros_msgs__rosidl_generator_py.dir/rosidl_generator_py/micro_ros_msgs/msg/_entity_s.c.o[0m
 [ 88%] [32m[1mLinking C shared library libmicro_ros_msgs__rosidl_generator_py.so[0m
 [ 88%] Built target micro_ros_msgs__rosidl_generator_py
+<<<<<<< HEAD
 <<<<<<<< HEAD:log/build_2025-03-04_14-44-44/micro_ros_msgs/stdout.log
 [ 90%] [32mBuilding C object CMakeFiles/micro_ros_msgs_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/micro_ros_msgs/_micro_ros_msgs_s.ep.rosidl_typesupport_introspection_c.c.o[0m
 [ 92%] [32mBuilding C object CMakeFiles/micro_ros_msgs_s__rosidl_typesupport_fastrtps_c.dir/rosidl_generator_py/micro_ros_msgs/_micro_ros_msgs_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
@@ -167,6 +188,8 @@ writing manifest file 'micro_ros_msgs.egg-info/SOURCES.txt'
 [100%] Built target micro_ros_msgs_s__rosidl_typesupport_c
 [100%] Built target micro_ros_msgs_s__rosidl_typesupport_fastrtps_c
 ========
+=======
+>>>>>>> 02c1642 (build stuff)
 [ 90%] [32mBuilding C object CMakeFiles/micro_ros_msgs_s__rosidl_typesupport_fastrtps_c.dir/rosidl_generator_py/micro_ros_msgs/_micro_ros_msgs_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
 [ 92%] [32mBuilding C object CMakeFiles/micro_ros_msgs_s__rosidl_typesupport_c.dir/rosidl_generator_py/micro_ros_msgs/_micro_ros_msgs_s.ep.rosidl_typesupport_c.c.o[0m
 [ 94%] [32mBuilding C object CMakeFiles/micro_ros_msgs_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/micro_ros_msgs/_micro_ros_msgs_s.ep.rosidl_typesupport_introspection_c.c.o[0m
@@ -176,7 +199,10 @@ writing manifest file 'micro_ros_msgs.egg-info/SOURCES.txt'
 [100%] Built target micro_ros_msgs_s__rosidl_typesupport_fastrtps_c
 [100%] Built target micro_ros_msgs_s__rosidl_typesupport_introspection_c
 [100%] Built target micro_ros_msgs_s__rosidl_typesupport_c
+<<<<<<< HEAD
 >>>>>>>> 50fe51d (build stuff):log/build_2025-03-04_16-16-56/micro_ros_msgs/stdout.log
+=======
+>>>>>>> 02c1642 (build stuff)
 -- Install configuration: ""
 -- Execute custom install script
 -- Symlinking: /home/group3-robot/robp_group3/install/micro_ros_msgs/share/ament_index/resource_index/rosidl_interfaces/micro_ros_msgs

@@ -5,6 +5,7 @@
 #include <string.h>
 
 <<<<<<< HEAD
+<<<<<<< HEAD
 #include "rosidl_typesupport_interface/macros.h"
 #include "robp_interfaces/msg/detail/encoders__functions.h"
 #include "robp_interfaces/msg/detail/encoders__type_support.h"
@@ -13,6 +14,11 @@
 #include "robp_interfaces/msg/detail/encoders__functions.h"
 #include "rosidl_typesupport_interface/macros.h"
 >>>>>>> 50fe51d (build stuff)
+=======
+#include "robp_interfaces/msg/detail/encoders__type_support.h"
+#include "robp_interfaces/msg/detail/encoders__functions.h"
+#include "rosidl_typesupport_interface/macros.h"
+>>>>>>> 02c1642 (build stuff)
 #include "robp_interfaces/msg/detail/encoders__struct.h"
 
 #ifdef __cplusplus
