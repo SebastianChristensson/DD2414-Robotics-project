@@ -1,0 +1,25 @@
+[1.845s] Invoking command in '/home/group3-robot/robp_group3/build/handle_objects': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/group3-robot/robp_group3/build/handle_objects/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/group3-robot/robp_group3/install/handle_objects/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/group3-robot/robp_group3/build/handle_objects/build --no-deps symlink_data
+[2.371s] running develop
+[2.730s] running egg_info
+[2.730s] creating handle_objects.egg-info
+[2.760s] writing handle_objects.egg-info/PKG-INFO
+[2.761s] writing dependency_links to handle_objects.egg-info/dependency_links.txt
+[2.761s] writing entry points to handle_objects.egg-info/entry_points.txt
+[2.761s] writing requirements to handle_objects.egg-info/requires.txt
+[2.762s] writing top-level names to handle_objects.egg-info/top_level.txt
+[2.762s] writing manifest file 'handle_objects.egg-info/SOURCES.txt'
+[2.822s] reading manifest file 'handle_objects.egg-info/SOURCES.txt'
+[2.823s] writing manifest file 'handle_objects.egg-info/SOURCES.txt'
+[2.853s] running build_ext
+[2.853s] Creating /home/group3-robot/robp_group3/install/handle_objects/lib/python3.12/site-packages/handle-objects.egg-link (link to .)
+[2.854s] Installing ik_solver script to /home/group3-robot/robp_group3/install/handle_objects/lib/handle_objects
+[2.855s] Installing pick_objects script to /home/group3-robot/robp_group3/install/handle_objects/lib/handle_objects
+[2.857s] 
+[2.857s] Installed /home/group3-robot/robp_group3/build/handle_objects
+[2.857s] running symlink_data
+[2.857s] creating /home/group3-robot/robp_group3/install/handle_objects/share/ament_index
+[2.857s] creating /home/group3-robot/robp_group3/install/handle_objects/share/ament_index/resource_index
+[2.858s] creating /home/group3-robot/robp_group3/install/handle_objects/share/ament_index/resource_index/packages
+[2.858s] symbolically linking /home/group3-robot/robp_group3/build/handle_objects/resource/handle_objects -> /home/group3-robot/robp_group3/install/handle_objects/share/ament_index/resource_index/packages
+[2.858s] symbolically linking /home/group3-robot/robp_group3/build/handle_objects/package.xml -> /home/group3-robot/robp_group3/install/handle_objects/share/handle_objects
+[2.930s] Invoked command in '/home/group3-robot/robp_group3/build/handle_objects' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/group3-robot/robp_group3/build/handle_objects/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/group3-robot/robp_group3/install/handle_objects/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/group3-robot/robp_group3/build/handle_objects/build --no-deps symlink_data

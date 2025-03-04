@@ -4,9 +4,9 @@
 
 #include <string.h>
 
-#include "robp_interfaces/msg/detail/object_position__struct.h"
-#include "rosidl_typesupport_interface/macros.h"
 #include "robp_interfaces/msg/detail/object_position__type_support.h"
+#include "rosidl_typesupport_interface/macros.h"
+#include "robp_interfaces/msg/detail/object_position__struct.h"
 #include "robp_interfaces/msg/detail/object_position__functions.h"
 
 #ifdef __cplusplus
