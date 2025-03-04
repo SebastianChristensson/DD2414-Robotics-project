@@ -1,0 +1,62 @@
+{
+	"cmake" : 
+	{
+		"generator" : 
+		{
+			"multiConfig" : false,
+			"name" : "Unix Makefiles"
+		},
+		"paths" : 
+		{
+			"cmake" : "/usr/bin/cmake",
+			"cpack" : "/usr/bin/cpack",
+			"ctest" : "/usr/bin/ctest",
+			"root" : "/usr/share/cmake-3.28"
+		},
+		"version" : 
+		{
+			"isDirty" : false,
+			"major" : 3,
+			"minor" : 28,
+			"patch" : 3,
+			"string" : "3.28.3",
+			"suffix" : ""
+		}
+	},
+	"objects" : 
+	[
+		{
+<<<<<<<< HEAD:build/detection/.cmake/api/v1/reply/index-2025-03-04T13-44-55-0428.json
+			"jsonFile" : "codemodel-v2-05b5434a1eed2158f0df.json",
+========
+			"jsonFile" : "codemodel-v2-16b46852d82bfe78ce1e.json",
+>>>>>>>> 50fe51d (build stuff):build/drive_base_msgs/.cmake/api/v1/reply/index-2025-03-04T15-17-06-0477.json
+			"kind" : "codemodel",
+			"version" : 
+			{
+				"major" : 2,
+				"minor" : 6
+			}
+		}
+	],
+	"reply" : 
+	{
+		"client-colcon-cmake" : 
+		{
+			"codemodel-v2" : 
+			{
+<<<<<<<< HEAD:build/detection/.cmake/api/v1/reply/index-2025-03-04T13-44-55-0428.json
+				"jsonFile" : "codemodel-v2-05b5434a1eed2158f0df.json",
+========
+				"jsonFile" : "codemodel-v2-16b46852d82bfe78ce1e.json",
+>>>>>>>> 50fe51d (build stuff):build/drive_base_msgs/.cmake/api/v1/reply/index-2025-03-04T15-17-06-0477.json
+				"kind" : "codemodel",
+				"version" : 
+				{
+					"major" : 2,
+					"minor" : 6
+				}
+			}
+		}
+	}
+}

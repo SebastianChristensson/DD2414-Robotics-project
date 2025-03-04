@@ -2,7 +2,11 @@ package.xml
 setup.cfg
 setup.py
 localization/__init__.py
+<<<<<<< HEAD
 localization/moveRosbag.py
+=======
+localization/ekf.py
+>>>>>>> 50fe51d (build stuff)
 localization.egg-info/PKG-INFO
 localization.egg-info/SOURCES.txt
 localization.egg-info/dependency_links.txt

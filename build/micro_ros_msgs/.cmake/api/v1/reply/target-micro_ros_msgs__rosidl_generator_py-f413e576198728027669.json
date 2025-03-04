@@ -410,12 +410,17 @@
 	"dependencies" : 
 	[
 		{
+<<<<<<<< HEAD:build/micro_ros_msgs/.cmake/api/v1/reply/target-micro_ros_msgs__rosidl_generator_py-f413e576198728027669.json
 			"backtrace" : 11,
 			"id" : "micro_ros_msgs__rosidl_generator_c::@6890427a1f51a3e7e1df"
+========
+			"backtrace" : 42,
+			"id" : "micro_ros_msgs__py::@066035a0f769e6a643ed"
+>>>>>>>> 50fe51d (build stuff):build/micro_ros_msgs/.cmake/api/v1/reply/target-micro_ros_msgs__rosidl_generator_py-d50f294723aa0962b272.json
 		},
 		{
 			"backtrace" : 42,
-			"id" : "micro_ros_msgs__py::@066035a0f769e6a643ed"
+			"id" : "micro_ros_msgs__rosidl_typesupport_c::@6890427a1f51a3e7e1df"
 		},
 		{
 			"backtrace" : 42,

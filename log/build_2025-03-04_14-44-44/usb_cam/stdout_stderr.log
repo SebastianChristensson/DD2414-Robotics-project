@@ -50,6 +50,7 @@
 -- Added test 'uncrustify' to check C / C++ code style
 -- Configured uncrustify additional arguments: 
 -- Added test 'xmllint' to check XML markup files
+<<<<<<<< HEAD:log/build_2025-03-04_14-44-44/usb_cam/stdout_stderr.log
 -- Configuring done (5.7s)
 -- Generating done (0.1s)
 -- Build files have been written to: /home/group3-robot/robp_group3/build/usb_cam
@@ -57,6 +58,15 @@
 [ 14%] [32mBuilding CXX object gtest/CMakeFiles/gtest.dir/src/gtest-all.cc.o[0m
 [ 21%] [32mBuilding CXX object gtest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o[0m
 [ 28%] [32mBuilding CXX object CMakeFiles/usb_cam_node_exe.dir/rclcpp_components/node_main_usb_cam_node_exe.cpp.o[0m
+========
+-- Configuring done (5.9s)
+-- Generating done (0.1s)
+-- Build files have been written to: /home/group3-robot/robp_group3/build/usb_cam
+[  7%] [32mBuilding CXX object CMakeFiles/usb_cam.dir/src/usb_cam.cpp.o[0m
+[ 14%] [32mBuilding CXX object CMakeFiles/usb_cam_node_exe.dir/rclcpp_components/node_main_usb_cam_node_exe.cpp.o[0m
+[ 21%] [32mBuilding CXX object gtest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o[0m
+[ 28%] [32mBuilding CXX object gtest/CMakeFiles/gtest.dir/src/gtest-all.cc.o[0m
+>>>>>>>> 50fe51d (build stuff):log/build_2025-03-04_16-16-56/usb_cam/stdout_stderr.log
 [ 35%] [32m[1mLinking CXX static library libgtest_main.a[0m
 [ 35%] Built target gtest_main
 [ 42%] [32m[1mLinking CXX shared library libusb_cam.so[0m
@@ -66,11 +76,19 @@
 [ 57%] Built target usb_cam_node_exe
 [ 64%] [32m[1mLinking CXX static library libgtest.a[0m
 [ 64%] Built target gtest
+<<<<<<<< HEAD:log/build_2025-03-04_14-44-44/usb_cam/stdout_stderr.log
 [ 71%] [32mBuilding CXX object CMakeFiles/test_pixel_formats.dir/test/test_pixel_formats.cpp.o[0m
 [ 78%] [32mBuilding CXX object CMakeFiles/test_usb_cam_utils.dir/test/test_usb_cam_utils.cpp.o[0m
 [ 85%] [32m[1mLinking CXX executable test_usb_cam_utils[0m
 [ 85%] Built target test_usb_cam_utils
 [ 92%] [32m[1mLinking CXX executable test_pixel_formats[0m
+========
+[ 71%] [32mBuilding CXX object CMakeFiles/test_usb_cam_utils.dir/test/test_usb_cam_utils.cpp.o[0m
+[ 78%] [32mBuilding CXX object CMakeFiles/test_pixel_formats.dir/test/test_pixel_formats.cpp.o[0m
+[ 85%] [32m[1mLinking CXX executable test_usb_cam_utils[0m
+[ 92%] [32m[1mLinking CXX executable test_pixel_formats[0m
+[ 92%] Built target test_usb_cam_utils
+>>>>>>>> 50fe51d (build stuff):log/build_2025-03-04_16-16-56/usb_cam/stdout_stderr.log
 [ 92%] Built target test_pixel_formats
 [100%] [32m[1mLinking CXX shared library libusb_cam_node.so[0m
 [100%] Built target usb_cam_node

@@ -4,9 +4,15 @@
 
 #include <string.h>
 
+<<<<<<< HEAD
 #include "rosidl_typesupport_interface/macros.h"
 #include "robp_interfaces/srv/detail/object_position_srv__functions.h"
 #include "robp_interfaces/srv/detail/object_position_srv__struct.h"
+=======
+#include "robp_interfaces/srv/detail/object_position_srv__struct.h"
+#include "robp_interfaces/srv/detail/object_position_srv__functions.h"
+#include "rosidl_typesupport_interface/macros.h"
+>>>>>>> 50fe51d (build stuff)
 #include "robp_interfaces/srv/detail/object_position_srv__type_support.h"
 
 #ifdef __cplusplus

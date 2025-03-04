@@ -5,8 +5,13 @@
 #include <string.h>
 
 #include "drive_base_msgs/msg/detail/trv_command__functions.h"
+<<<<<<< HEAD
 #include "rosidl_typesupport_interface/macros.h"
 #include "drive_base_msgs/msg/detail/trv_command__type_support.h"
+=======
+#include "drive_base_msgs/msg/detail/trv_command__type_support.h"
+#include "rosidl_typesupport_interface/macros.h"
+>>>>>>> 50fe51d (build stuff)
 #include "drive_base_msgs/msg/detail/trv_command__struct.h"
 
 #ifdef __cplusplus

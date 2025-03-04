@@ -1,0 +1,53 @@
+<<<<<<<< HEAD:log/build_2025-03-04_14-44-44/arm_servos_pubs_subs/streams.log
+[1.658s] Invoking command in '/home/group3-robot/robp_group3/build/arm_servos_pubs_subs': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/group3-robot/robp_group3/build/arm_servos_pubs_subs/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/group3-robot/robp_group3/install/arm_servos_pubs_subs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/group3-robot/robp_group3/build/arm_servos_pubs_subs/build --no-deps symlink_data
+[2.114s] running develop
+[2.383s] running egg_info
+[2.383s] creating arm_servos_pubs_subs.egg-info
+[2.410s] writing arm_servos_pubs_subs.egg-info/PKG-INFO
+[2.410s] writing dependency_links to arm_servos_pubs_subs.egg-info/dependency_links.txt
+[2.411s] writing entry points to arm_servos_pubs_subs.egg-info/entry_points.txt
+[2.411s] writing requirements to arm_servos_pubs_subs.egg-info/requires.txt
+[2.411s] writing top-level names to arm_servos_pubs_subs.egg-info/top_level.txt
+[2.411s] writing manifest file 'arm_servos_pubs_subs.egg-info/SOURCES.txt'
+[2.467s] reading manifest file 'arm_servos_pubs_subs.egg-info/SOURCES.txt'
+[2.468s] writing manifest file 'arm_servos_pubs_subs.egg-info/SOURCES.txt'
+[2.497s] running build_ext
+[2.497s] Creating /home/group3-robot/robp_group3/install/arm_servos_pubs_subs/lib/python3.12/site-packages/arm-servos-pubs-subs.egg-link (link to .)
+[2.498s] Installing listener script to /home/group3-robot/robp_group3/install/arm_servos_pubs_subs/lib/arm_servos_pubs_subs
+[2.499s] Installing talker script to /home/group3-robot/robp_group3/install/arm_servos_pubs_subs/lib/arm_servos_pubs_subs
+[2.499s] 
+[2.500s] Installed /home/group3-robot/robp_group3/build/arm_servos_pubs_subs
+[2.500s] running symlink_data
+[2.500s] creating /home/group3-robot/robp_group3/install/arm_servos_pubs_subs/share/ament_index
+[2.501s] creating /home/group3-robot/robp_group3/install/arm_servos_pubs_subs/share/ament_index/resource_index
+[2.501s] creating /home/group3-robot/robp_group3/install/arm_servos_pubs_subs/share/ament_index/resource_index/packages
+[2.502s] symbolically linking /home/group3-robot/robp_group3/build/arm_servos_pubs_subs/resource/arm_servos_pubs_subs -> /home/group3-robot/robp_group3/install/arm_servos_pubs_subs/share/ament_index/resource_index/packages
+[2.502s] symbolically linking /home/group3-robot/robp_group3/build/arm_servos_pubs_subs/package.xml -> /home/group3-robot/robp_group3/install/arm_servos_pubs_subs/share/arm_servos_pubs_subs
+[2.580s] Invoked command in '/home/group3-robot/robp_group3/build/arm_servos_pubs_subs' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/group3-robot/robp_group3/build/arm_servos_pubs_subs/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/group3-robot/robp_group3/install/arm_servos_pubs_subs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/group3-robot/robp_group3/build/arm_servos_pubs_subs/build --no-deps symlink_data
+========
+[1.623s] Invoking command in '/home/group3-robot/robp_group3/build/arm_servos_pubs_subs': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/group3-robot/robp_group3/build/arm_servos_pubs_subs/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/group3-robot/robp_group3/install/arm_servos_pubs_subs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/group3-robot/robp_group3/build/arm_servos_pubs_subs/build --no-deps symlink_data
+[2.487s] running develop
+[2.487s] running egg_info
+[2.487s] creating arm_servos_pubs_subs.egg-info
+[2.487s] writing arm_servos_pubs_subs.egg-info/PKG-INFO
+[2.487s] writing dependency_links to arm_servos_pubs_subs.egg-info/dependency_links.txt
+[2.487s] writing entry points to arm_servos_pubs_subs.egg-info/entry_points.txt
+[2.488s] writing requirements to arm_servos_pubs_subs.egg-info/requires.txt
+[2.488s] writing top-level names to arm_servos_pubs_subs.egg-info/top_level.txt
+[2.488s] writing manifest file 'arm_servos_pubs_subs.egg-info/SOURCES.txt'
+[2.489s] reading manifest file 'arm_servos_pubs_subs.egg-info/SOURCES.txt'
+[2.489s] writing manifest file 'arm_servos_pubs_subs.egg-info/SOURCES.txt'
+[2.489s] running build_ext
+[2.490s] Creating /home/group3-robot/robp_group3/install/arm_servos_pubs_subs/lib/python3.12/site-packages/arm-servos-pubs-subs.egg-link (link to .)
+[2.490s] Installing listener script to /home/group3-robot/robp_group3/install/arm_servos_pubs_subs/lib/arm_servos_pubs_subs
+[2.490s] Installing talker script to /home/group3-robot/robp_group3/install/arm_servos_pubs_subs/lib/arm_servos_pubs_subs
+[2.490s] 
+[2.490s] Installed /home/group3-robot/robp_group3/build/arm_servos_pubs_subs
+[2.490s] running symlink_data
+[2.490s] creating /home/group3-robot/robp_group3/install/arm_servos_pubs_subs/share/ament_index
+[2.490s] creating /home/group3-robot/robp_group3/install/arm_servos_pubs_subs/share/ament_index/resource_index
+[2.490s] creating /home/group3-robot/robp_group3/install/arm_servos_pubs_subs/share/ament_index/resource_index/packages
+[2.490s] symbolically linking /home/group3-robot/robp_group3/build/arm_servos_pubs_subs/resource/arm_servos_pubs_subs -> /home/group3-robot/robp_group3/install/arm_servos_pubs_subs/share/ament_index/resource_index/packages
+[2.490s] symbolically linking /home/group3-robot/robp_group3/build/arm_servos_pubs_subs/package.xml -> /home/group3-robot/robp_group3/install/arm_servos_pubs_subs/share/arm_servos_pubs_subs
+[2.567s] Invoked command in '/home/group3-robot/robp_group3/build/arm_servos_pubs_subs' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/group3-robot/robp_group3/build/arm_servos_pubs_subs/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/group3-robot/robp_group3/install/arm_servos_pubs_subs/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/group3-robot/robp_group3/build/arm_servos_pubs_subs/build --no-deps symlink_data
+>>>>>>>> 50fe51d (build stuff):log/build_2025-03-04_16-16-56/arm_servos_pubs_subs/streams.log

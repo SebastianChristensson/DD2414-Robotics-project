@@ -27,8 +27,13 @@
 -- Found ament_lint_auto: 0.17.1 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
 -- Added test 'lint_cmake' to check CMake code style
 -- Added test 'xmllint' to check XML markup files
+<<<<<<<< HEAD:log/build_2025-03-04_14-44-44/robp_interfaces/stdout_stderr.log
 -- Configuring done (4.1s)
 -- Generating done (0.1s)
+========
+-- Configuring done (3.9s)
+-- Generating done (0.0s)
+>>>>>>>> 50fe51d (build stuff):log/build_2025-03-04_16-16-56/robp_interfaces/stdout_stderr.log
 -- Build files have been written to: /home/group3-robot/robp_group3/build/robp_interfaces
 [  1%] [34m[1mGenerating type hashes for ROS interfaces[0m
 [  1%] Built target ament_cmake_python_symlink_robp_interfaces
@@ -40,11 +45,12 @@ writing top-level names to robp_interfaces.egg-info/top_level.txt
 writing manifest file 'robp_interfaces.egg-info/SOURCES.txt'
 reading manifest file 'robp_interfaces.egg-info/SOURCES.txt'
 writing manifest file 'robp_interfaces.egg-info/SOURCES.txt'
-[  1%] Built target ament_cmake_python_build_robp_interfaces_egg
 [  1%] Built target robp_interfaces__rosidl_generator_type_description
 [  2%] [34m[1mGenerating C code for ROS interfaces[0m
+[  2%] Built target ament_cmake_python_build_robp_interfaces_egg
 [  3%] [34m[1mGenerating C++ code for ROS interfaces[0m
 [  3%] Built target robp_interfaces__cpp
+<<<<<<<< HEAD:log/build_2025-03-04_14-44-44/robp_interfaces/stdout_stderr.log
 [  4%] [32mBuilding C object CMakeFiles/robp_interfaces__rosidl_generator_c.dir/rosidl_generator_c/robp_interfaces/msg/detail/duty_cycles__description.c.o[0m
 [  7%] [32mBuilding C object CMakeFiles/robp_interfaces__rosidl_generator_c.dir/rosidl_generator_c/robp_interfaces/msg/detail/duty_cycles__type_support.c.o[0m
 [  7%] [32mBuilding C object CMakeFiles/robp_interfaces__rosidl_generator_c.dir/rosidl_generator_c/robp_interfaces/msg/detail/encoders__description.c.o[0m
@@ -58,6 +64,21 @@ writing manifest file 'robp_interfaces.egg-info/SOURCES.txt'
 [ 16%] [32mBuilding C object CMakeFiles/robp_interfaces__rosidl_generator_c.dir/rosidl_generator_c/robp_interfaces/msg/detail/box_position__type_support.c.o[0m
 [ 17%] [32mBuilding C object CMakeFiles/robp_interfaces__rosidl_generator_c.dir/rosidl_generator_c/robp_interfaces/msg/detail/box_position__functions.c.o[0m
 [ 19%] [32mBuilding C object CMakeFiles/robp_interfaces__rosidl_generator_c.dir/rosidl_generator_c/robp_interfaces/srv/detail/object_position_srv__description.c.o[0m
+========
+[  4%] [32mBuilding C object CMakeFiles/robp_interfaces__rosidl_generator_c.dir/rosidl_generator_c/robp_interfaces/msg/detail/duty_cycles__functions.c.o[0m
+[  5%] [32mBuilding C object CMakeFiles/robp_interfaces__rosidl_generator_c.dir/rosidl_generator_c/robp_interfaces/msg/detail/duty_cycles__description.c.o[0m
+[  7%] [32mBuilding C object CMakeFiles/robp_interfaces__rosidl_generator_c.dir/rosidl_generator_c/robp_interfaces/msg/detail/encoders__description.c.o[0m
+[  8%] [32mBuilding C object CMakeFiles/robp_interfaces__rosidl_generator_c.dir/rosidl_generator_c/robp_interfaces/msg/detail/duty_cycles__type_support.c.o[0m
+[  9%] [32mBuilding C object CMakeFiles/robp_interfaces__rosidl_generator_c.dir/rosidl_generator_c/robp_interfaces/msg/detail/encoders__type_support.c.o[0m
+[ 10%] [32mBuilding C object CMakeFiles/robp_interfaces__rosidl_generator_c.dir/rosidl_generator_c/robp_interfaces/msg/detail/object_position__description.c.o[0m
+[ 11%] [32mBuilding C object CMakeFiles/robp_interfaces__rosidl_generator_c.dir/rosidl_generator_c/robp_interfaces/msg/detail/object_position__functions.c.o[0m
+[ 13%] [32mBuilding C object CMakeFiles/robp_interfaces__rosidl_generator_c.dir/rosidl_generator_c/robp_interfaces/msg/detail/encoders__functions.c.o[0m
+[ 14%] [32mBuilding C object CMakeFiles/robp_interfaces__rosidl_generator_c.dir/rosidl_generator_c/robp_interfaces/msg/detail/object_position__type_support.c.o[0m
+[ 15%] [32mBuilding C object CMakeFiles/robp_interfaces__rosidl_generator_c.dir/rosidl_generator_c/robp_interfaces/msg/detail/box_position__description.c.o[0m
+[ 16%] [32mBuilding C object CMakeFiles/robp_interfaces__rosidl_generator_c.dir/rosidl_generator_c/robp_interfaces/srv/detail/object_position_srv__description.c.o[0m
+[ 17%] [32mBuilding C object CMakeFiles/robp_interfaces__rosidl_generator_c.dir/rosidl_generator_c/robp_interfaces/msg/detail/box_position__functions.c.o[0m
+[ 19%] [32mBuilding C object CMakeFiles/robp_interfaces__rosidl_generator_c.dir/rosidl_generator_c/robp_interfaces/msg/detail/box_position__type_support.c.o[0m
+>>>>>>>> 50fe51d (build stuff):log/build_2025-03-04_16-16-56/robp_interfaces/stdout_stderr.log
 [ 20%] [32mBuilding C object CMakeFiles/robp_interfaces__rosidl_generator_c.dir/rosidl_generator_c/robp_interfaces/srv/detail/object_position_srv__functions.c.o[0m
 [ 21%] [32mBuilding C object CMakeFiles/robp_interfaces__rosidl_generator_c.dir/rosidl_generator_c/robp_interfaces/srv/detail/box_position_srv__description.c.o[0m
 [ 22%] [32mBuilding C object CMakeFiles/robp_interfaces__rosidl_generator_c.dir/rosidl_generator_c/robp_interfaces/srv/detail/object_position_srv__type_support.c.o[0m
@@ -66,6 +87,7 @@ writing manifest file 'robp_interfaces.egg-info/SOURCES.txt'
 [ 26%] [32m[1mLinking C shared library librobp_interfaces__rosidl_generator_c.so[0m
 [ 26%] Built target robp_interfaces__rosidl_generator_c
 [ 27%] [34m[1mGenerating C type support for eProsima Fast-RTPS[0m
+<<<<<<<< HEAD:log/build_2025-03-04_14-44-44/robp_interfaces/stdout_stderr.log
 [ 28%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
 [ 29%] [34m[1mGenerating C introspection for ROS interfaces[0m
 [ 33%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
@@ -74,10 +96,21 @@ writing manifest file 'robp_interfaces.egg-info/SOURCES.txt'
 [ 34%] [32mBuilding CXX object CMakeFiles/robp_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robp_interfaces/msg/duty_cycles__type_support.cpp.o[0m
 [ 35%] [32mBuilding CXX object CMakeFiles/robp_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robp_interfaces/msg/object_position__type_support.cpp.o[0m
 [ 36%] [32mBuilding CXX object CMakeFiles/robp_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robp_interfaces/msg/encoders__type_support.cpp.o[0m
+========
+[ 28%] [34m[1mGenerating C++ type support dispatch for ROS interfaces[0m
+[ 29%] [34m[1mGenerating C type support dispatch for ROS interfaces[0m
+[ 30%] [34m[1mGenerating C introspection for ROS interfaces[0m
+[ 32%] [34m[1mGenerating C++ introspection for ROS interfaces[0m
+[ 33%] [34m[1mGenerating C++ type support for eProsima Fast-RTPS[0m
+[ 34%] [32mBuilding CXX object CMakeFiles/robp_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robp_interfaces/msg/duty_cycles__type_support.cpp.o[0m
+[ 35%] [32mBuilding CXX object CMakeFiles/robp_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robp_interfaces/msg/encoders__type_support.cpp.o[0m
+[ 36%] [32mBuilding CXX object CMakeFiles/robp_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robp_interfaces/msg/object_position__type_support.cpp.o[0m
+>>>>>>>> 50fe51d (build stuff):log/build_2025-03-04_16-16-56/robp_interfaces/stdout_stderr.log
 [ 38%] [32mBuilding CXX object CMakeFiles/robp_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/robp_interfaces/msg/duty_cycles__type_support.cpp.o[0m
 [ 39%] [32mBuilding CXX object CMakeFiles/robp_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/robp_interfaces/msg/encoders__type_support.cpp.o[0m
 [ 40%] [32mBuilding CXX object CMakeFiles/robp_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/robp_interfaces/msg/object_position__type_support.cpp.o[0m
 [ 41%] [32mBuilding CXX object CMakeFiles/robp_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/robp_interfaces/msg/box_position__type_support.cpp.o[0m
+<<<<<<<< HEAD:log/build_2025-03-04_14-44-44/robp_interfaces/stdout_stderr.log
 [ 42%] [32mBuilding C object CMakeFiles/robp_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/robp_interfaces/msg/detail/duty_cycles__type_support.c.o[0m
 [ 44%] [32mBuilding CXX object CMakeFiles/robp_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/robp_interfaces/srv/object_position_srv__type_support.cpp.o[0m
 [ 45%] [32mBuilding C object CMakeFiles/robp_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/robp_interfaces/msg/detail/encoders__type_support.c.o[0m
@@ -113,6 +146,43 @@ writing manifest file 'robp_interfaces.egg-info/SOURCES.txt'
 [ 77%] [32mBuilding CXX object CMakeFiles/robp_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/robp_interfaces/srv/detail/object_position_srv__type_support_c.cpp.o[0m
 [ 78%] [32mBuilding CXX object CMakeFiles/robp_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/robp_interfaces/srv/detail/dds_fastrtps/box_position_srv__type_support.cpp.o[0m
 [ 79%] [32mBuilding CXX object CMakeFiles/robp_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/robp_interfaces/srv/detail/box_position_srv__type_support_c.cpp.o[0m
+========
+[ 42%] [32mBuilding CXX object CMakeFiles/robp_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/robp_interfaces/srv/object_position_srv__type_support.cpp.o[0m
+[ 44%] [32mBuilding CXX object CMakeFiles/robp_interfaces__rosidl_typesupport_c.dir/rosidl_typesupport_c/robp_interfaces/srv/box_position_srv__type_support.cpp.o[0m
+[ 45%] [32mBuilding CXX object CMakeFiles/robp_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robp_interfaces/msg/box_position__type_support.cpp.o[0m
+[ 46%] [32mBuilding CXX object CMakeFiles/robp_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robp_interfaces/srv/object_position_srv__type_support.cpp.o[0m
+[ 47%] [32mBuilding CXX object CMakeFiles/robp_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/robp_interfaces/msg/detail/duty_cycles__type_support.cpp.o[0m
+[ 48%] [32mBuilding C object CMakeFiles/robp_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/robp_interfaces/msg/detail/duty_cycles__type_support.c.o[0m
+[ 50%] [32m[1mLinking CXX shared library librobp_interfaces__rosidl_typesupport_c.so[0m
+[ 51%] [32mBuilding C object CMakeFiles/robp_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/robp_interfaces/msg/detail/encoders__type_support.c.o[0m
+[ 51%] Built target robp_interfaces__rosidl_typesupport_c
+[ 52%] [32mBuilding C object CMakeFiles/robp_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/robp_interfaces/msg/detail/object_position__type_support.c.o[0m
+[ 53%] [32mBuilding CXX object CMakeFiles/robp_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/robp_interfaces/msg/detail/encoders__type_support.cpp.o[0m
+[ 54%] [32mBuilding CXX object CMakeFiles/robp_interfaces__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/robp_interfaces/srv/box_position_srv__type_support.cpp.o[0m
+[ 55%] [32mBuilding C object CMakeFiles/robp_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/robp_interfaces/msg/detail/box_position__type_support.c.o[0m
+[ 57%] [32mBuilding CXX object CMakeFiles/robp_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/robp_interfaces/msg/detail/dds_fastrtps/duty_cycles__type_support.cpp.o[0m
+[ 58%] [32mBuilding C object CMakeFiles/robp_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/robp_interfaces/srv/detail/object_position_srv__type_support.c.o[0m
+[ 59%] [32mBuilding C object CMakeFiles/robp_interfaces__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/robp_interfaces/srv/detail/box_position_srv__type_support.c.o[0m
+[ 60%] [32mBuilding CXX object CMakeFiles/robp_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/robp_interfaces/msg/detail/object_position__type_support.cpp.o[0m
+[ 61%] [32mBuilding CXX object CMakeFiles/robp_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/robp_interfaces/msg/detail/duty_cycles__type_support_c.cpp.o[0m
+[ 63%] [32m[1mLinking C shared library librobp_interfaces__rosidl_typesupport_introspection_c.so[0m
+[ 63%] Built target robp_interfaces__rosidl_typesupport_introspection_c
+[ 64%] [32mBuilding CXX object CMakeFiles/robp_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/robp_interfaces/msg/detail/dds_fastrtps/encoders__type_support.cpp.o[0m
+[ 65%] [32mBuilding CXX object CMakeFiles/robp_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/robp_interfaces/msg/detail/box_position__type_support.cpp.o[0m
+[ 66%] [32mBuilding CXX object CMakeFiles/robp_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/robp_interfaces/msg/detail/dds_fastrtps/object_position__type_support.cpp.o[0m
+[ 67%] [32mBuilding CXX object CMakeFiles/robp_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/robp_interfaces/msg/detail/encoders__type_support_c.cpp.o[0m
+[ 69%] [32m[1mLinking CXX shared library librobp_interfaces__rosidl_typesupport_cpp.so[0m
+[ 69%] Built target robp_interfaces__rosidl_typesupport_cpp
+[ 70%] [32mBuilding CXX object CMakeFiles/robp_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/robp_interfaces/msg/detail/object_position__type_support_c.cpp.o[0m
+[ 71%] [32mBuilding CXX object CMakeFiles/robp_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/robp_interfaces/srv/detail/object_position_srv__type_support.cpp.o[0m
+[ 72%] [32mBuilding CXX object CMakeFiles/robp_interfaces__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/robp_interfaces/srv/detail/box_position_srv__type_support.cpp.o[0m
+[ 73%] [32mBuilding CXX object CMakeFiles/robp_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/robp_interfaces/msg/detail/box_position__type_support_c.cpp.o[0m
+[ 75%] [32mBuilding CXX object CMakeFiles/robp_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/robp_interfaces/msg/detail/dds_fastrtps/box_position__type_support.cpp.o[0m
+[ 76%] [32mBuilding CXX object CMakeFiles/robp_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/robp_interfaces/srv/detail/dds_fastrtps/object_position_srv__type_support.cpp.o[0m
+[ 77%] [32mBuilding CXX object CMakeFiles/robp_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/robp_interfaces/srv/detail/object_position_srv__type_support_c.cpp.o[0m
+[ 78%] [32mBuilding CXX object CMakeFiles/robp_interfaces__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/robp_interfaces/srv/detail/box_position_srv__type_support_c.cpp.o[0m
+[ 79%] [32mBuilding CXX object CMakeFiles/robp_interfaces__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/robp_interfaces/srv/detail/dds_fastrtps/box_position_srv__type_support.cpp.o[0m
+>>>>>>>> 50fe51d (build stuff):log/build_2025-03-04_16-16-56/robp_interfaces/stdout_stderr.log
 [ 80%] [32m[1mLinking CXX shared library librobp_interfaces__rosidl_typesupport_introspection_cpp.so[0m
 [ 80%] Built target robp_interfaces__rosidl_typesupport_introspection_cpp
 [ 82%] [32m[1mLinking CXX shared library librobp_interfaces__rosidl_typesupport_fastrtps_c.so[0m
@@ -125,6 +195,7 @@ writing manifest file 'robp_interfaces.egg-info/SOURCES.txt'
 [ 85%] [32mBuilding C object CMakeFiles/robp_interfaces__rosidl_generator_py.dir/rosidl_generator_py/robp_interfaces/msg/_duty_cycles_s.c.o[0m
 [ 86%] [32mBuilding C object CMakeFiles/robp_interfaces__rosidl_generator_py.dir/rosidl_generator_py/robp_interfaces/msg/_encoders_s.c.o[0m
 [ 88%] [32mBuilding C object CMakeFiles/robp_interfaces__rosidl_generator_py.dir/rosidl_generator_py/robp_interfaces/msg/_object_position_s.c.o[0m
+<<<<<<<< HEAD:log/build_2025-03-04_14-44-44/robp_interfaces/stdout_stderr.log
 [ 89%] [32mBuilding C object CMakeFiles/robp_interfaces__rosidl_generator_py.dir/rosidl_generator_py/robp_interfaces/msg/_box_position_s.c.o[0m
 [ 90%] [32mBuilding C object CMakeFiles/robp_interfaces__rosidl_generator_py.dir/rosidl_generator_py/robp_interfaces/srv/_object_position_srv_s.c.o[0m
 [ 91%] [32mBuilding C object CMakeFiles/robp_interfaces__rosidl_generator_py.dir/rosidl_generator_py/robp_interfaces/srv/_box_position_srv_s.c.o[0m
@@ -139,6 +210,22 @@ writing manifest file 'robp_interfaces.egg-info/SOURCES.txt'
 [100%] [32m[1mLinking C shared module rosidl_generator_py/robp_interfaces/robp_interfaces_s__rosidl_typesupport_c.so[0m
 [100%] Built target robp_interfaces_s__rosidl_typesupport_fastrtps_c
 [100%] Built target robp_interfaces_s__rosidl_typesupport_c
+========
+[ 90%] [32mBuilding C object CMakeFiles/robp_interfaces__rosidl_generator_py.dir/rosidl_generator_py/robp_interfaces/srv/_object_position_srv_s.c.o[0m
+[ 90%] [32mBuilding C object CMakeFiles/robp_interfaces__rosidl_generator_py.dir/rosidl_generator_py/robp_interfaces/msg/_box_position_s.c.o[0m
+[ 91%] [32mBuilding C object CMakeFiles/robp_interfaces__rosidl_generator_py.dir/rosidl_generator_py/robp_interfaces/srv/_box_position_srv_s.c.o[0m
+[ 92%] [32m[1mLinking C shared library librobp_interfaces__rosidl_generator_py.so[0m
+[ 92%] Built target robp_interfaces__rosidl_generator_py
+[ 95%] [32mBuilding C object CMakeFiles/robp_interfaces_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/robp_interfaces/_robp_interfaces_s.ep.rosidl_typesupport_introspection_c.c.o[0m
+[ 96%] [32mBuilding C object CMakeFiles/robp_interfaces_s__rosidl_typesupport_fastrtps_c.dir/rosidl_generator_py/robp_interfaces/_robp_interfaces_s.ep.rosidl_typesupport_fastrtps_c.c.o[0m
+[ 94%] [32mBuilding C object CMakeFiles/robp_interfaces_s__rosidl_typesupport_c.dir/rosidl_generator_py/robp_interfaces/_robp_interfaces_s.ep.rosidl_typesupport_c.c.o[0m
+[ 97%] [32m[1mLinking C shared module rosidl_generator_py/robp_interfaces/robp_interfaces_s__rosidl_typesupport_introspection_c.so[0m
+[ 97%] Built target robp_interfaces_s__rosidl_typesupport_introspection_c
+[ 98%] [32m[1mLinking C shared module rosidl_generator_py/robp_interfaces/robp_interfaces_s__rosidl_typesupport_c.so[0m
+[100%] [32m[1mLinking C shared module rosidl_generator_py/robp_interfaces/robp_interfaces_s__rosidl_typesupport_fastrtps_c.so[0m
+[100%] Built target robp_interfaces_s__rosidl_typesupport_c
+[100%] Built target robp_interfaces_s__rosidl_typesupport_fastrtps_c
+>>>>>>>> 50fe51d (build stuff):log/build_2025-03-04_16-16-56/robp_interfaces/stdout_stderr.log
 -- Install configuration: ""
 -- Execute custom install script
 -- Symlinking: /home/group3-robot/robp_group3/install/robp_interfaces/share/ament_index/resource_index/rosidl_interfaces/robp_interfaces

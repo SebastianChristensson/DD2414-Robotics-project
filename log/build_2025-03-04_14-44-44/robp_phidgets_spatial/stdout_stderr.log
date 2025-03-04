@@ -36,7 +36,11 @@
 -- Found eigen3_cmake_module: 0.3.0 (/opt/ros/jazzy/share/eigen3_cmake_module/cmake)
 -- Found Eigen3: TRUE (found version "3.4.0") 
 -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+<<<<<<<< HEAD:log/build_2025-03-04_14-44-44/robp_phidgets_spatial/stdout_stderr.log
 -- Configuring done (2.1s)
+========
+-- Configuring done (2.3s)
+>>>>>>>> 50fe51d (build stuff):log/build_2025-03-04_16-16-56/robp_phidgets_spatial/stdout_stderr.log
 -- Generating done (0.0s)
 -- Build files have been written to: /home/group3-robot/robp_group3/build/robp_phidgets_spatial
 [ 50%] [32mBuilding CXX object CMakeFiles/robp_phidgets_spatial.dir/src/spatial.cpp.o[0m

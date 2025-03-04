@@ -4,10 +4,17 @@
 
 #include <string.h>
 
+<<<<<<< HEAD
 #include "drive_base_msgs/msg/detail/command_status__functions.h"
 #include "rosidl_typesupport_interface/macros.h"
 #include "drive_base_msgs/msg/detail/command_status__struct.h"
 #include "drive_base_msgs/msg/detail/command_status__type_support.h"
+=======
+#include "drive_base_msgs/msg/detail/command_status__struct.h"
+#include "drive_base_msgs/msg/detail/command_status__type_support.h"
+#include "rosidl_typesupport_interface/macros.h"
+#include "drive_base_msgs/msg/detail/command_status__functions.h"
+>>>>>>> 50fe51d (build stuff)
 
 #ifdef __cplusplus
 extern "C"

@@ -27,7 +27,11 @@
 -- Using RMW implementation 'rmw_fastrtps_cpp' as default
 -- Found rclcpp_components: 28.1.6 (/opt/ros/jazzy/share/rclcpp_components/cmake)
 -- Found robp_interfaces: 1.0.0 (/home/group3-robot/robp_group3/install/robp_interfaces/share/robp_interfaces/cmake)
+<<<<<<<< HEAD:log/build_2025-03-04_14-44-44/robp_phidgets_encoders/stdout_stderr.log
 -- Configuring done (3.0s)
+========
+-- Configuring done (3.5s)
+>>>>>>>> 50fe51d (build stuff):log/build_2025-03-04_16-16-56/robp_phidgets_encoders/stdout_stderr.log
 -- Generating done (0.0s)
 -- Build files have been written to: /home/group3-robot/robp_group3/build/robp_phidgets_encoders
 [ 33%] [32mBuilding CXX object CMakeFiles/robp_phidgets_encoders.dir/src/encoders.cpp.o[0m

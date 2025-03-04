@@ -4,6 +4,11 @@
 
 #include <string.h>
 
+<<<<<<< HEAD
+=======
+#include "robp_interfaces/msg/detail/object_position__struct.h"
+#include "robp_interfaces/msg/detail/object_position__type_support.h"
+>>>>>>> 50fe51d (build stuff)
 #include "rosidl_typesupport_interface/macros.h"
 #include "robp_interfaces/msg/detail/object_position__functions.h"
 #include "robp_interfaces/msg/detail/object_position__type_support.h"

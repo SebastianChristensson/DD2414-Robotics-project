@@ -1,3 +1,4 @@
+<<<<<<<< HEAD:log/build_2025-03-04_14-44-44/joystick_teleop/streams.log
 [1.514s] Invoking command in '/home/group3-robot/robp_group3/build/joystick_teleop': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/group3-robot/robp_group3/build/joystick_teleop/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/group3-robot/robp_group3/install/joystick_teleop/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/group3-robot/robp_group3/build/joystick_teleop/build --no-deps symlink_data
 [1.983s] running develop
 [2.337s] running egg_info
@@ -23,3 +24,30 @@
 [2.470s] symbolically linking /home/group3-robot/robp_group3/build/joystick_teleop/resource/joystick_teleop -> /home/group3-robot/robp_group3/install/joystick_teleop/share/ament_index/resource_index/packages
 [2.473s] symbolically linking /home/group3-robot/robp_group3/build/joystick_teleop/package.xml -> /home/group3-robot/robp_group3/install/joystick_teleop/share/joystick_teleop
 [2.538s] Invoked command in '/home/group3-robot/robp_group3/build/joystick_teleop' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/group3-robot/robp_group3/build/joystick_teleop/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/group3-robot/robp_group3/install/joystick_teleop/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/group3-robot/robp_group3/build/joystick_teleop/build --no-deps symlink_data
+========
+[1.502s] Invoking command in '/home/group3-robot/robp_group3/build/joystick_teleop': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/group3-robot/robp_group3/build/joystick_teleop/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/group3-robot/robp_group3/install/joystick_teleop/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/group3-robot/robp_group3/build/joystick_teleop/build --no-deps symlink_data
+[1.993s] running develop
+[2.329s] running egg_info
+[2.329s] creating joystick_teleop.egg-info
+[2.394s] writing joystick_teleop.egg-info/PKG-INFO
+[2.395s] writing dependency_links to joystick_teleop.egg-info/dependency_links.txt
+[2.395s] writing entry points to joystick_teleop.egg-info/entry_points.txt
+[2.395s] writing requirements to joystick_teleop.egg-info/requires.txt
+[2.395s] writing top-level names to joystick_teleop.egg-info/top_level.txt
+[2.395s] writing manifest file 'joystick_teleop.egg-info/SOURCES.txt'
+[2.496s] reading manifest file 'joystick_teleop.egg-info/SOURCES.txt'
+[2.496s] writing manifest file 'joystick_teleop.egg-info/SOURCES.txt'
+[2.528s] running build_ext
+[2.528s] Creating /home/group3-robot/robp_group3/install/joystick_teleop/lib/python3.12/site-packages/joystick-teleop.egg-link (link to .)
+[2.528s] Installing teleop script to /home/group3-robot/robp_group3/install/joystick_teleop/lib/joystick_teleop
+[2.528s] Installing twist2duty script to /home/group3-robot/robp_group3/install/joystick_teleop/lib/joystick_teleop
+[2.529s] 
+[2.529s] Installed /home/group3-robot/robp_group3/build/joystick_teleop
+[2.529s] running symlink_data
+[2.529s] creating /home/group3-robot/robp_group3/install/joystick_teleop/share/ament_index
+[2.529s] creating /home/group3-robot/robp_group3/install/joystick_teleop/share/ament_index/resource_index
+[2.529s] creating /home/group3-robot/robp_group3/install/joystick_teleop/share/ament_index/resource_index/packages
+[2.529s] symbolically linking /home/group3-robot/robp_group3/build/joystick_teleop/resource/joystick_teleop -> /home/group3-robot/robp_group3/install/joystick_teleop/share/ament_index/resource_index/packages
+[2.529s] symbolically linking /home/group3-robot/robp_group3/build/joystick_teleop/package.xml -> /home/group3-robot/robp_group3/install/joystick_teleop/share/joystick_teleop
+[2.593s] Invoked command in '/home/group3-robot/robp_group3/build/joystick_teleop' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/group3-robot/robp_group3/build/joystick_teleop/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/group3-robot/robp_group3/install/joystick_teleop/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/group3-robot/robp_group3/build/joystick_teleop/build --no-deps symlink_data
+>>>>>>>> 50fe51d (build stuff):log/build_2025-03-04_16-16-56/joystick_teleop/streams.log

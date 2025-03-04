@@ -13,11 +13,15 @@ CMakeFiles/micro_ros_msgs__rosidl_generator_c.dir/rosidl_generator_c/micro_ros_m
  /usr/include/x86_64-linux-gnu/bits/types/locale_t.h \
  /usr/include/x86_64-linux-gnu/bits/types/__locale_t.h \
  /usr/include/strings.h \
+<<<<<<< HEAD
  /home/group3-robot/robp_group3/build/micro_ros_msgs/rosidl_generator_c/micro_ros_msgs/msg/detail/graph__type_support.h \
  /opt/ros/jazzy/include/rosidl_typesupport_interface/rosidl_typesupport_interface/macros.h \
  /home/group3-robot/robp_group3/build/micro_ros_msgs/rosidl_generator_c/micro_ros_msgs/msg/rosidl_generator_c__visibility_control.h \
  /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/message_type_support_struct.h \
  /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/type_description/type_description__struct.h \
+=======
+ /home/group3-robot/robp_group3/build/micro_ros_msgs/rosidl_generator_c/micro_ros_msgs/msg/detail/graph__struct.h \
+>>>>>>> 50fe51d (build stuff)
  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdbool.h \
  /usr/lib/gcc/x86_64-linux-gnu/13/include/stdint.h /usr/include/stdint.h \
  /usr/include/x86_64-linux-gnu/bits/types.h \
@@ -30,6 +34,16 @@ CMakeFiles/micro_ros_msgs__rosidl_generator_c.dir/rosidl_generator_c/micro_ros_m
  /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/type_description/individual_type_description__struct.h \
  /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/string.h \
  /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/primitives_sequence.h \
+<<<<<<< HEAD
+=======
+ /home/group3-robot/robp_group3/build/micro_ros_msgs/rosidl_generator_c/micro_ros_msgs/msg/detail/entity__struct.h \
+ /home/group3-robot/robp_group3/build/micro_ros_msgs/rosidl_generator_c/micro_ros_msgs/msg/detail/graph__type_support.h \
+ /opt/ros/jazzy/include/rosidl_typesupport_interface/rosidl_typesupport_interface/macros.h \
+ /home/group3-robot/robp_group3/build/micro_ros_msgs/rosidl_generator_c/micro_ros_msgs/msg/rosidl_generator_c__visibility_control.h \
+ /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/message_type_support_struct.h \
+ /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/type_description/type_description__struct.h \
+ /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/type_description/individual_type_description__struct.h \
+>>>>>>> 50fe51d (build stuff)
  /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/type_description/field__struct.h \
  /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/type_description/field_type__struct.h \
  /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/type_description/type_source__struct.h \
@@ -69,7 +83,11 @@ CMakeFiles/micro_ros_msgs__rosidl_generator_c.dir/rosidl_generator_c/micro_ros_m
  /usr/include/x86_64-linux-gnu/bits/struct_rwlock.h /usr/include/alloca.h \
  /usr/include/x86_64-linux-gnu/bits/stdlib-float.h \
  /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/action_type_support_struct.h \
+<<<<<<< HEAD
  /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/service_type_support_struct.h \
  /home/group3-robot/robp_group3/build/micro_ros_msgs/rosidl_generator_c/micro_ros_msgs/msg/detail/graph__struct.h \
  /home/group3-robot/robp_group3/build/micro_ros_msgs/rosidl_generator_c/micro_ros_msgs/msg/detail/node__struct.h \
  /home/group3-robot/robp_group3/build/micro_ros_msgs/rosidl_generator_c/micro_ros_msgs/msg/detail/entity__struct.h
+=======
+ /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/service_type_support_struct.h
+>>>>>>> 50fe51d (build stuff)

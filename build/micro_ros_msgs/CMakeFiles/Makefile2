@@ -176,7 +176,17 @@ CMakeFiles/micro_ros_msgs_uninstall.dir/clean:
 # Target rules for target CMakeFiles/micro_ros_msgs.dir
 
 # All Build rule for target.
+<<<<<<< HEAD
 CMakeFiles/micro_ros_msgs.dir/all: CMakeFiles/micro_ros_msgs__rosidl_typesupport_cpp.dir/all
+=======
+CMakeFiles/micro_ros_msgs.dir/all: CMakeFiles/micro_ros_msgs__rosidl_typesupport_fastrtps_cpp.dir/all
+CMakeFiles/micro_ros_msgs.dir/all: CMakeFiles/micro_ros_msgs__rosidl_typesupport_introspection_cpp.dir/all
+CMakeFiles/micro_ros_msgs.dir/all: CMakeFiles/micro_ros_msgs__rosidl_typesupport_cpp.dir/all
+CMakeFiles/micro_ros_msgs.dir/all: CMakeFiles/micro_ros_msgs__rosidl_typesupport_introspection_c.dir/all
+CMakeFiles/micro_ros_msgs.dir/all: CMakeFiles/micro_ros_msgs__rosidl_typesupport_c.dir/all
+CMakeFiles/micro_ros_msgs.dir/all: CMakeFiles/micro_ros_msgs__cpp.dir/all
+CMakeFiles/micro_ros_msgs.dir/all: CMakeFiles/micro_ros_msgs__rosidl_generator_type_description.dir/all
+>>>>>>> 50fe51d (build stuff)
 CMakeFiles/micro_ros_msgs.dir/all: CMakeFiles/micro_ros_msgs__rosidl_generator_c.dir/all
 CMakeFiles/micro_ros_msgs.dir/all: CMakeFiles/micro_ros_msgs__rosidl_typesupport_fastrtps_c.dir/all
 CMakeFiles/micro_ros_msgs.dir/all: CMakeFiles/micro_ros_msgs__rosidl_generator_type_description.dir/all
@@ -499,6 +509,11 @@ CMakeFiles/ament_cmake_python_build_micro_ros_msgs_egg.dir/clean:
 # Target rules for target CMakeFiles/micro_ros_msgs__rosidl_generator_py.dir
 
 # All Build rule for target.
+<<<<<<< HEAD
+=======
+CMakeFiles/micro_ros_msgs__rosidl_generator_py.dir/all: micro_ros_msgs__py/CMakeFiles/micro_ros_msgs__py.dir/all
+CMakeFiles/micro_ros_msgs__rosidl_generator_py.dir/all: CMakeFiles/micro_ros_msgs__rosidl_typesupport_c.dir/all
+>>>>>>> 50fe51d (build stuff)
 CMakeFiles/micro_ros_msgs__rosidl_generator_py.dir/all: CMakeFiles/micro_ros_msgs__rosidl_generator_c.dir/all
 CMakeFiles/micro_ros_msgs__rosidl_generator_py.dir/all: micro_ros_msgs__py/CMakeFiles/micro_ros_msgs__py.dir/all
 CMakeFiles/micro_ros_msgs__rosidl_generator_py.dir/all: CMakeFiles/micro_ros_msgs__rosidl_typesupport_c.dir/all
@@ -528,6 +543,8 @@ CMakeFiles/micro_ros_msgs__rosidl_generator_py.dir/clean:
 
 # All Build rule for target.
 CMakeFiles/micro_ros_msgs_s__rosidl_typesupport_fastrtps_c.dir/all: CMakeFiles/micro_ros_msgs__rosidl_generator_py.dir/all
+CMakeFiles/micro_ros_msgs_s__rosidl_typesupport_fastrtps_c.dir/all: micro_ros_msgs__py/CMakeFiles/micro_ros_msgs__py.dir/all
+CMakeFiles/micro_ros_msgs_s__rosidl_typesupport_fastrtps_c.dir/all: CMakeFiles/micro_ros_msgs__rosidl_typesupport_c.dir/all
 CMakeFiles/micro_ros_msgs_s__rosidl_typesupport_fastrtps_c.dir/all: CMakeFiles/micro_ros_msgs__rosidl_generator_c.dir/all
 CMakeFiles/micro_ros_msgs_s__rosidl_typesupport_fastrtps_c.dir/all: CMakeFiles/micro_ros_msgs__rosidl_typesupport_fastrtps_c.dir/all
 CMakeFiles/micro_ros_msgs_s__rosidl_typesupport_fastrtps_c.dir/all: micro_ros_msgs__py/CMakeFiles/micro_ros_msgs__py.dir/all
@@ -558,6 +575,12 @@ CMakeFiles/micro_ros_msgs_s__rosidl_typesupport_fastrtps_c.dir/clean:
 
 # All Build rule for target.
 CMakeFiles/micro_ros_msgs_s__rosidl_typesupport_introspection_c.dir/all: CMakeFiles/micro_ros_msgs__rosidl_generator_py.dir/all
+<<<<<<< HEAD
+=======
+CMakeFiles/micro_ros_msgs_s__rosidl_typesupport_introspection_c.dir/all: micro_ros_msgs__py/CMakeFiles/micro_ros_msgs__py.dir/all
+CMakeFiles/micro_ros_msgs_s__rosidl_typesupport_introspection_c.dir/all: CMakeFiles/micro_ros_msgs__rosidl_typesupport_introspection_c.dir/all
+CMakeFiles/micro_ros_msgs_s__rosidl_typesupport_introspection_c.dir/all: CMakeFiles/micro_ros_msgs__rosidl_typesupport_c.dir/all
+>>>>>>> 50fe51d (build stuff)
 CMakeFiles/micro_ros_msgs_s__rosidl_typesupport_introspection_c.dir/all: CMakeFiles/micro_ros_msgs__rosidl_generator_c.dir/all
 CMakeFiles/micro_ros_msgs_s__rosidl_typesupport_introspection_c.dir/all: micro_ros_msgs__py/CMakeFiles/micro_ros_msgs__py.dir/all
 CMakeFiles/micro_ros_msgs_s__rosidl_typesupport_introspection_c.dir/all: CMakeFiles/micro_ros_msgs__rosidl_typesupport_introspection_c.dir/all
@@ -588,6 +611,8 @@ CMakeFiles/micro_ros_msgs_s__rosidl_typesupport_introspection_c.dir/clean:
 
 # All Build rule for target.
 CMakeFiles/micro_ros_msgs_s__rosidl_typesupport_c.dir/all: CMakeFiles/micro_ros_msgs__rosidl_generator_py.dir/all
+CMakeFiles/micro_ros_msgs_s__rosidl_typesupport_c.dir/all: micro_ros_msgs__py/CMakeFiles/micro_ros_msgs__py.dir/all
+CMakeFiles/micro_ros_msgs_s__rosidl_typesupport_c.dir/all: CMakeFiles/micro_ros_msgs__rosidl_typesupport_c.dir/all
 CMakeFiles/micro_ros_msgs_s__rosidl_typesupport_c.dir/all: CMakeFiles/micro_ros_msgs__rosidl_generator_c.dir/all
 CMakeFiles/micro_ros_msgs_s__rosidl_typesupport_c.dir/all: micro_ros_msgs__py/CMakeFiles/micro_ros_msgs__py.dir/all
 CMakeFiles/micro_ros_msgs_s__rosidl_typesupport_c.dir/all: CMakeFiles/micro_ros_msgs__rosidl_typesupport_c.dir/all

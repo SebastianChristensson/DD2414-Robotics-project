@@ -14,7 +14,11 @@
 -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
 -- Override CMake install command with custom implementation using symlinks instead of copying resources
 -- Found ament_lint_auto: 0.17.1 (/opt/ros/jazzy/share/ament_lint_auto/cmake)
+<<<<<<<< HEAD:log/build_2025-03-04_14-44-44/micro_ros_setup/stdout.log
 -- Configuring done (2.1s)
+========
+-- Configuring done (2.5s)
+>>>>>>>> 50fe51d (build stuff):log/build_2025-03-04_16-16-56/micro_ros_setup/stdout.log
 -- Generating done (0.0s)
 -- Build files have been written to: /home/group3-robot/robp_group3/build/micro_ros_setup
 -- Install configuration: ""
