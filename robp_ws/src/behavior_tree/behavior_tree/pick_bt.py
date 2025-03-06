@@ -29,14 +29,14 @@ class PickBT(Node):
         x_box = 0.8
         y_box = 0.3
         # Initialize behaviors and pass ROS node to them
-        go_collect = goTo(x_object, y_object, name = 'go_collect')
-        move_to_pick = Move2Pick()
+        # go_collect = goTo(x_object, y_object, name = 'go_collect')
+        # move_to_pick = Move2Pick()
         obj_tuck_bhv = Lift()
-        go_place = goTo(x_box, y_box, name = 'go_place')
-        place = Place()
+        # go_place = goTo(x_box, y_box, name = 'go_place')
+        # place = Place()
         
-        root.add_children([go_collect, move_to_pick, obj_tuck_bhv, go_place, place]) #, move_to_pick, obj_tuck_bhv
-        #root.add_children([obj_tuck_bhv])
+        #root.add_children([go_collect, move_to_pick, obj_tuck_bhv, go_place, place]) #, move_to_pick, obj_tuck_bhv
+        root.add_children([obj_tuck_bhv])
         
         return root
 

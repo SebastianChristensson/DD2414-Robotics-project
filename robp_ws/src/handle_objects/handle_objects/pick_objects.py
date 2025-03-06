@@ -420,7 +420,7 @@ class Lift(py_trees.behaviour.Behaviour): # this class is a py_tree node and a r
              
             # init tuck arm angles
             #self.desired_servo_angles = [45, 230, 80.5232360099144, 201.20685353937313, 68.846193182243155, 139.65382600499612]
-            self.desired_servo_angles = [12000]*6
+            self.desired_servo_angles = [10000]*6
             self.desired_servo_angles[0] = 10000 # gripper is different
             
             # self.solve_fk([-15.706226190621685, -58.89322565161596, 89.19116421034657, -83.70501671216269, -6.281438203134586, -15.707868506470371])
