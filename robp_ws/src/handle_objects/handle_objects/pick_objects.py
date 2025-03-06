@@ -66,6 +66,7 @@ class Move2Pick(py_trees.behaviour.Behaviour, Node): # this class is a py_tree n
         self.arm_moving = False
         self.arm_tucked = False  
         self.object_grasped = False  
+        self.done = False
 
         # Initialize the transform buffer and listener
         self.tf_buffer = Buffer()
@@ -115,8 +116,9 @@ class Move2Pick(py_trees.behaviour.Behaviour, Node): # this class is a py_tree n
             #self.node.get_logger().info(f'Object ({self.X, self.Y}) in map -> ({self.x,self.y,self.z}) in arm_base')
 
             # if object position is available, compute target and perform inverse kinematics
-            
-            if self.ready2move and not self.arm_moving and not self.arm_tucked : # if necessary, self.x is not None and self.y is not None and self.z is not None and 
+            if self.done:
+                return py_trees.common.Status.SUCCESS
+            elif self.ready2move and not self.arm_moving and not self.arm_tucked : # if necessary, self.x is not None and self.y is not None and self.z is not None and 
                 self.object_transform() # tranform object position from map frame to arm base frame
                 self.node.get_logger().info(f"Trying to reach {[self.x, self.y, self.z]}")
                 # target_pose = kdl.Frame(kdl.Rotation.RPY(0, 0, 0), kdl.Vector(self.x, self.y, self.z))
@@ -175,6 +177,7 @@ class Move2Pick(py_trees.behaviour.Behaviour, Node): # this class is a py_tree n
             # if object is grasped, return success
             elif self.object_grasped:
                 self.node.get_logger().info(f"Sucess, lifting arm now")
+                self.done = True
                 return py_trees.common.Status.SUCCESS
             
             else:
@@ -244,7 +247,7 @@ class Move2Pick(py_trees.behaviour.Behaviour, Node): # this class is a py_tree n
 
     def servo_angles_callback(self, msg):
         """ Callback to check if arm is in a good enough position while moving. improve later on"""
-        self.node.get_logger().warn(f"Checking joints")
+        #self.node.get_logger().warn(f"Checking joints")
         self.current_angles = msg.position
         if self.arm_moving and not self.arm_tucked and not self.object_grasped:
             self.arm_tucked = True
@@ -390,8 +393,6 @@ class Move2Pick(py_trees.behaviour.Behaviour, Node): # this class is a py_tree n
 class Lift(py_trees.behaviour.Behaviour): # this class is a py_tree node and a ros node
     def __init__(self, name="Lift"):
         super().__init__(name=name)
-        #self.logger.debug("ObjTuckArm was called.")
-        #self.cached_context = None
     
     def setup(self, **kwargs):
             """ Setup fcn to Hardware or driver initialisation, Middleware initialisation (e.g. ROS pubs/subs/services) or
@@ -399,6 +400,9 @@ class Lift(py_trees.behaviour.Behaviour): # this class is a py_tree node and a r
             print("Setting up ObjTuckArm node.")
             self.node = kwargs['node']
             self.arm_started = False
+            self.arm_moving = False
+            self.arm_tucked = False
+            self.done = False
             qos_profile = QoSProfile(
                 reliability=ReliabilityPolicy.RELIABLE,  # Ensures message delivery
                 durability=DurabilityPolicy.VOLATILE,    # No history saved for late subscribers
@@ -456,8 +460,7 @@ class Lift(py_trees.behaviour.Behaviour): # this class is a py_tree node and a r
         self.ota_publisher_.publish(msg)
 
     def initialise(self):
-        self.arm_moving = False
-        self.arm_tucked = False
+
         self.timer = self.node.create_timer(3, self.timer_callback)
         
     def timer_callback(self):
@@ -468,25 +471,23 @@ class Lift(py_trees.behaviour.Behaviour): # this class is a py_tree node and a r
     def update(self):
         """ Behavior Tree execution step. Called whenever the node is ticked """
 
-        print(f"started = {self.arm_started}, moving = {self.arm_moving}, tucked = {self.arm_tucked}")
-
-        if not self.arm_started and not self.arm_tucked and not self.arm_moving: #initial condition, before the delay
+        print(f"Arm lifting: started = {self.arm_started}, moving = {self.arm_moving}, tucked = {self.arm_tucked}")
+        if self.done:
+            return py_trees.common.Status.SUCCESS
+        elif not self.arm_started and not self.arm_tucked and not self.arm_moving: #initial condition, before the delay
             return py_trees.common.Status.RUNNING
         
         elif self.arm_started and not self.arm_moving and not self.arm_tucked: #after the timer callback
             self.publish_msg()
-            print("Publishing INITIAL tuck arm command.")
             self.arm_moving = True
             return py_trees.common.Status.RUNNING  # Keep running while the arm moves
         
         elif self.arm_started and self.arm_moving and not self.arm_tucked:
             #self.publish_msg()
-            print("Arm moving.")
             return py_trees.common.Status.RUNNING # Keep running while the arm moves
         
         elif self.arm_tucked:
-            print("Arm is in a good position")
-            self.arm_started,self.arm_tucked, self.arm_moving= False, False, False
+            self.arm_started,self.arm_tucked, self.arm_moving, self.done= False, False, False, True
             return py_trees.common.Status.SUCCESS
 
         else:
@@ -641,7 +642,8 @@ class Place(py_trees.behaviour.Behaviour): # this class is a py_tree node and a 
             #self.desired_servo_angles = [45, 230, 80.5232360099144, 201.20685353937313, 68.846193182243155, 139.65382600499612]
             self.desired_servo_angles = [12000]*6
             self.desired_servo_angles[0] = 10000 # gripper is different
-            self.desired_servo_angles[4] = 8000 # 
+            self.desired_servo_angles[4] = 6500 # 
+            self.desired_servo_angles[3] = 8000 # 
             self.angle_threshold = 100 #1 degree  
 
     def servo_angles_callback(self, msg):
@@ -680,7 +682,7 @@ class Place(py_trees.behaviour.Behaviour): # this class is a py_tree node and a 
     def update(self):
         """ Behavior Tree execution step. Called whenever the node is ticked """
 
-        print(f"started = {self.arm_started}, moving = {self.arm_moving}, tucked = {self.arm_tucked}")
+        print(f"Placing: started = {self.arm_started}, moving = {self.arm_moving}, tucked = {self.arm_tucked}")
 
         if not self.arm_started and not self.arm_tucked and not self.arm_moving: #initial condition, before the delay
             return py_trees.common.Status.RUNNING

@@ -62,7 +62,7 @@ class CollectObjectMS2(Node):
         self.goal_position.x = msg.point.x
         self.goal_position.y = msg.point.y
         self.goal_reached_flag = False
-        self.get_logger().info(f"New goal received: x={msg.point.x:.2f}, y={msg.point.y:.2f}")
+        #self.get_logger().info(f"New goal received: x={msg.point.x:.2f}, y={msg.point.y:.2f}")
         self.mline = (self.goal_position.y - self.y_map)/(self.goal_position.x - self.x_map) if (self.goal_position.x - self.x_map) !=0 else float('inf')
 
 
@@ -152,7 +152,7 @@ class CollectObjectMS2(Node):
             self.stop()
             self.goal_reached_publisher.publish(Bool(data=True))
             self.goal_reached_flag = True
-            self.get_logger().info("Goal reached!")
+            #self.get_logger().info("Goal reached!")
             return
         self.cmd_vel_publisher.publish(self.vel_cmd)
         self.rate.sleep()
