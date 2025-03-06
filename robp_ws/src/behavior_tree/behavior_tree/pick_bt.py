@@ -32,6 +32,7 @@ class PickBT(Node):
         # go_collect = goTo(x_object, y_object, name = 'go_collect')
         # move_to_pick = Move2Pick()
         obj_tuck_bhv = Lift()
+
         # go_place = goTo(x_box, y_box, name = 'go_place')
         # place = Place()
         
