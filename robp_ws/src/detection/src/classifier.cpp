@@ -66,26 +66,15 @@ Classifier::Classifier() : Node("clustering", rclcpp::NodeOptions()
 }
 
 bool Classifier::perform_classification()
-{    
-    
-    if (cluster_queue_.empty()) {
-        RCLCPP_WARN(this->get_logger(), "No clusters to classify.");
+{
+    if (std::abs(angular_z_) >= ang_vel_threshold_ || std::abs(linear_x_) >= lin_vel_threshold_ || std::abs(linear_y_) >= lin_vel_threshold_) {
         return false;
     }
 
     bool any_success = false;
 
-    while (!cluster_queue_.empty()) {
-        auto latest_cluster_ = cluster_queue_.front();  // Access the first element
-        cluster_queue_.erase(cluster_queue_.begin());  // Remove the first element
-        
-        pcl::PointCloud<pcl::PointXYZ>::Ptr cloud(new pcl::PointCloud<pcl::PointXYZ>);
-        pcl::fromROSMsg(*latest_cluster_, *cloud);
-
-        // Initialize variables for classification
-        pcl::PointCloud<pcl::PointXYZ>::Ptr box_filtered (new pcl::PointCloud<pcl::PointXYZ>);
-        pcl::PointCloud<pcl::PointXYZ>::Ptr animal_filtered (new pcl::PointCloud<pcl::PointXYZ>);
-        pcl::PointCloud<pcl::PointXYZ>::Ptr sphere_filtered (new pcl::PointCloud<pcl::PointXYZ>);
+    pcl::PointCloud<pcl::PointXYZ>::Ptr cloud(new pcl::PointCloud<pcl::PointXYZ>);
+    pcl::fromROSMsg(latest_cluster_, *cloud);
 
         OBBData obb;
         obb = computeOBB(cloud);
@@ -103,12 +92,17 @@ bool Classifier::perform_classification()
         pass.setInputCloud(cloud);
         pass.setFilterFieldName("y");
 
-        double box_filter_height = interpolate(box_filter_min_, box_filter_max_, dist);
-        pass.setFilterLimits(box_filter_height, box_filter_height + 0.01);
-        pass.filter(*box_filtered);
-
-        // RCLCPP_INFO(this->get_logger(), "start classification");
-        if (box_filtered->size() > box_filter_threshold_) 
+    RCLCPP_INFO(this->get_logger(), "start classification");
+    if (box_filtered->size() > box_filter_threshold_) 
+    {
+        classification = "Box";
+    }
+    else 
+    {
+        pass.setFilterLimits(animal_filter_min_, animal_filter_max_);
+        pass.filter(*animal_filtered);
+        // RCLCPP_INFO(this->get_logger(), "Animal filtering: %zu", animal_filtered->size());
+        if(animal_filtered->size()>0)
         {
             classification = "Box";
         }
@@ -165,7 +159,30 @@ bool Classifier::perform_classification()
         any_success |= tf(pose, latest_cluster_->header.stamp, label, obb);
     }
 
-    return any_success;
+    RCLCPP_INFO(this->get_logger(), "Classified as: %s", classification.c_str());
+    
+    geometry_msgs::msg::PoseStamped pose;
+    pose.header.stamp = latest_cluster_.header.stamp;
+    pose.header.frame_id = latest_cluster_.header.frame_id;
+
+    // Set the position of the OBB (center)
+    pose.pose.position.x = obb.position.x;
+    pose.pose.position.y = obb.position.y;
+    pose.pose.position.z = obb.position.z;
+
+    // Convert the Eigen rotation matrix (3x3) to a quaternion
+    Eigen::Quaternionf quat(obb.rotation);  // Eigen provides the conversion directly
+
+    // Set the orientation using the quaternion
+    pose.pose.orientation.x = quat.x();
+    pose.pose.orientation.y = quat.y();
+    pose.pose.orientation.z = quat.z();
+    pose.pose.orientation.w = quat.w();
+
+    // Broadcast TF and return result
+    std::string label = classification;
+    return tf(pose, latest_cluster_.header.stamp, label, obb);
+
     // tf_buffer_->waitForTransform("map", latest_cluster_.header.frame_id, latest_cluster_.header.stamp, timeout, 
                                 // std::bind(&Classifier::tf_callback, this, std::placeholders::_1, pose, latest_cluster_.header.stamp, label, obb));
 }
@@ -281,10 +298,10 @@ bool Classifier::tf(const geometry_msgs::msg::PoseStamped &pose, const rclcpp::T
     detection_msg.data = ss.str();
     class_pub_->publish(detection_msg);
 
-    // // Broadcast the transform
-    // tf_broadcaster_->sendTransform(transform_msg);
+    // Broadcast the transform
+    tf_broadcaster_->sendTransform(transform_msg);
 
-    // RCLCPP_INFO(this->get_logger(), "Classification successful");
+    RCLCPP_INFO(this->get_logger(), "Classification successful");
     
     return true;
 }
