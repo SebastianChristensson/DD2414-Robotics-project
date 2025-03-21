@@ -37,6 +37,7 @@ class ExplorationBT(Node):
         self.object_detected = ClusterBT(new_request=False)
         self.classify = ClassifyBT()
         self.update_map_file = MapFileBT()
+        self.tree = py_trees_ros.trees.BehaviourTree(root=self.root, unicode_tree_debug=False)
         self.path_plan = PathPlan()
 
     def create_root(self, executor):
@@ -53,7 +54,6 @@ class ExplorationBT(Node):
         executor.add_node(self.classify)
         executor.add_node(self.update_map_file)
         executor.add_node(self.path_plan)
-        executor.add_node(self.obstacle_on_path_detected)
 
         executor.add_node(self.update_map_file.map_file_node)
         executor.add_node(self.pub_occupancy_grid.occupancy_grid)
@@ -66,50 +66,23 @@ class ExplorationBT(Node):
         fourth_sequence = py_trees.composites.Sequence(name='third_seq', memory=True)
         fourth_sequence.add_children([self.object_detected, self.classify, self.update_map_file])
 
-        short_wait = py_trees.timers.Timer("Timer", duration=4)
+        # third_sequence = py_trees.composites.Sequence(name='third_seq', memory=True)
+        # third_sequence.add_children([self.object_detected, self.classify, self.update_map_file])
 
-        decorator = py_trees.decorators.Repeat(
-            name='dec_repeat', 
-            child=fourth_sequence,
-            num_success=5   # 5 consecutive successes
-        )
+        # decorator = py_trees.decorators.Repeat(
+        #     name='dec_repeat', 
+        #     child=third_sequence,
+        #     num_success=5   # 5 consecutive successes
+        # )
 
-        # Parallel Node: Runs both detection and navigation simultaneously, success on one
-        second_parallel = py_trees.composites.Parallel(
-            name="parallel_detect_navigate",
-            policy=py_trees.common.ParallelPolicy.SuccessOnOne()
-        )
-        second_parallel.add_children([self.new_object_detected, self.obstacle_on_path_detected, self.navigate_to_goal])
+        # second_sequence = py_trees.composites.Sequence(name='second_seq', memory=True)
+        # second_sequence.add_children([self.new_object_detected, decorator])
 
-        third_sequence = py_trees.composites.Sequence(name='third_seq', memory=True)
-        third_sequence.add_children([short_wait, decorator])
-
-        # EternalGuard: Ensures that the decorator only runs if new_object_detected is successful
-        object_detected_guard = py_trees.decorators.EternalGuard(
-            name="object_detected_guard", 
-            child=third_sequence,                     # The decorator should only execute if the condition is met
-            condition=self.object_detected_condition  # Condition to check if new_object_detected was successful
-        )
-
-        fail_is_success = py_trees.decorators.FailureIsSuccess(name='fail2success', child=object_detected_guard)
-
-        second_sequence = py_trees.composites.Sequence(name="second_seq", memory=True)
-        second_sequence.add_children([second_parallel, fail_is_success])
-
-        first_sequence = py_trees.composites.Sequence(name='first_seq', memory=True)
-        first_sequence.add_children([self.goal, self.path_plan, second_sequence, self.pub_occupancy_grid])
-
-        timer = CustomTimer(name='timer', duration=300.0)
-
-        first_parallel = py_trees.composites.Parallel(
-            name="Stop Tree Parallel",
-            policy=py_trees.common.ParallelPolicy.SuccessOnOne()
-        )
-
-        first_parallel.add_children([timer, self.check_occupancy_grid])
+        # first_selector = py_trees.composites.Selector(name='first_sel', memory=False)
+        # first_selector.add_children([second_sequence, self.navigate_to_goal])
 
         # Add behavior tree child nodes to the root
-        self.root.add_children([first_parallel, first_sequence])
+        self.root.add_children([self.pub_occupancy_grid, self.goal, self.path_plan, self.navigate_to_goal])
 
         return self.root
     
