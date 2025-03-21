@@ -66,11 +66,12 @@ Classifier::Classifier() : Node("clustering", rclcpp::NodeOptions()
 }
 
 bool Classifier::perform_classification()
-{    
-    if (!latest_cluster_) {
-        RCLCPP_WARN(this->get_logger(), "No cloud received yet.");
+{
+    if (std::abs(angular_z_) >= ang_vel_threshold_ || std::abs(linear_x_) >= lin_vel_threshold_ || std::abs(linear_y_) >= lin_vel_threshold_) {
         return false;
     }
+
+    RCLCPP_INFO(this->get_logger(), "enter classification");    
 
     pcl::PointCloud<pcl::PointXYZ>::Ptr cloud(new pcl::PointCloud<pcl::PointXYZ>);
     pcl::fromROSMsg(*latest_cluster_, *cloud);
@@ -96,11 +97,7 @@ bool Classifier::perform_classification()
     pass.setInputCloud(cloud);
     pass.setFilterFieldName("y");
 
-    double box_filter_height = interpolate(box_filter_min_, box_filter_max_, dist);
-    pass.setFilterLimits(box_filter_height, box_filter_height + 0.01);
-    pass.filter(*box_filtered);
-
-    // RCLCPP_INFO(this->get_logger(), "start classification");
+    RCLCPP_INFO(this->get_logger(), "start classification");
     if (box_filtered->size() > box_filter_threshold_) 
     {
         classification = "Box";
@@ -272,10 +269,10 @@ bool Classifier::tf(const geometry_msgs::msg::PoseStamped &pose, const rclcpp::T
     detection_msg.data = ss.str();
     class_pub_->publish(detection_msg);
 
-    // // Broadcast the transform
-    // tf_broadcaster_->sendTransform(transform_msg);
+    // Broadcast the transform
+    tf_broadcaster_->sendTransform(transform_msg);
 
-    // RCLCPP_INFO(this->get_logger(), "Classification successful");
+    RCLCPP_INFO(this->get_logger(), "Classification successful");
     
     return true;
 }
