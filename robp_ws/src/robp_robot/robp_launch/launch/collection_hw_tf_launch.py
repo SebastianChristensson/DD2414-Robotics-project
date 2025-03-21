@@ -32,14 +32,8 @@ def generate_launch_description():
             AnyLaunchDescriptionSource(os.path.join(robp_launch_dir, 'launch/frames_launch.xml'))
         ),
 
-        IncludeLaunchDescription(
-            PythonLaunchDescriptionSource(os.path.join(robp_launch_dir, 'launch/phidgets_launch.py'))
-        ),
-
-        Node(
-            package='odometry',
-            executable='odometry'
-        ),
-
+        # IncludeLaunchDescription(
+        #     PythonLaunchDescriptionSource(os.path.join(robp_launch_dir, 'launch/phidgets_launch.py'))
+        # ),
 
     ])
