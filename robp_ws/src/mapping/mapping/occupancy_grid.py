@@ -64,14 +64,7 @@ class OccupancyGridNode(Node):
         # Camera paramters
         self.camera_FOV = 90 # np.pi/2 # Mapping should run all the time but how?
         self.camera_min_range = 0.2 # True value: 0.2
-        self.camera_max_range = 1.05 # True value: 3.0
-
-        self.angular_vel = 0.0
-
-        # Obstacle tracking dictionary
-        self.lidar_obstacles = {}  # {(x, y): timestamp}
-
-        self.publish_current_grid()
+        self.camera_max_range = 0.6 # True value: 3.0
 
     def read_workspace(self):
         min_x = float('inf')
