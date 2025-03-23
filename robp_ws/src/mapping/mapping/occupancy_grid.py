@@ -20,6 +20,7 @@ from laser_geometry import LaserProjection
 from nav_msgs.msg import OccupancyGrid
 from std_msgs.msg import Header
 from geometry_msgs.msg import Twist
+from visualization_msgs.msg import MarkerArray
 from tf2_sensor_msgs.tf2_sensor_msgs import do_transform_cloud
 from scipy.ndimage import binary_dilation, binary_fill_holes, convolve
 
@@ -37,6 +38,7 @@ class OccupancyGridNode(Node):
         self.config_space_pub = self.create_publisher(OccupancyGrid, '/config_space', 10)
         self.lidar_subscription = self.create_subscription(LaserScan,'/scan',self.listener_callback,10)
         self.vel_subscription = self.create_subscription(Twist, '/cmd_vel', self.vel_callback, 10)
+        self.object_sub = self.create_subscription(MarkerArray, '/object_positions', self.obj_callback, 10)
         self.tf_buffer = Buffer()
         self.tf_listener = TransformListener(self.tf_buffer, self, spin_thread=True) 
         self.proj = LaserProjection()
@@ -53,11 +55,15 @@ class OccupancyGridNode(Node):
         self.grid = np.zeros((self.height, self.width), dtype=np.int8)  # Occupancy grid
         self.config_space = self.grid # Config space
         self.grid.fill(-1) # Sets all cells to unknown
-        self.geofence_mask = None # Geofence mask to check if lidar points are inside the workspace
+        self.config_space = self.grid
         self.geofence(vertices) # Sets a boundry for the workspace
 
-        # Inflation parameter
-        self.robot_radius = 0.3
+        self.robot_radius = 0.20
+        self.cost_ratio = 5
+        # free space from lidar: not marked
+        # free space from camera: 0
+        # Occupied by lidar: 100
+        # Occupied by camera: 99
         
         # Camera paramters
         self.camera_FOV = 90 # np.pi/2 # Mapping should run all the time but how?
@@ -71,7 +77,7 @@ class OccupancyGridNode(Node):
         max_x = float('-inf')
         min_y = float('inf')
         max_y = float('-inf')
-        tsv_file_path = '/home/group3-robot/robp_group3/robp_ws/src/mapping/mapping/workspace_3.tsv'
+        tsv_file_path = '/home/group3-robot/robp_group3/robp_ws/src/mapping/mapping/workspace_2_choped.tsv'
         vertices = [] # Stores verticies as (x, y) tuples
         with open(tsv_file_path, newline='') as tsvfile:
             reader = csv.reader(tsvfile, delimiter='\t') # List of lists  
@@ -140,33 +146,21 @@ class OccupancyGridNode(Node):
 
 
     def inflate_map(self):
-        self.rm_loners()   # We might need this for path planning. The config space updates quicker than the map gets published and doesn't take loners into account. 
-        
         binary_grid = np.zeros_like(self.grid)
-        border_grid = np.zeros_like(self.grid)
-
-        # Threshold for obstacles (usually >50 is considered occupied)
-        binary_grid[(self.grid > 50) & (~self.geofence_mask)] = 1
-        border_grid[self.geofence_mask] = 1
         
-        # Define different kernel sizes
-        large_radius = int(np.ceil(self.robot_radius / self.resolution))  # Larger for workspace
-        small_radius = large_radius // 3  # Smaller for borders
-
-        # Create circular kernels
-        y_large, x_large = np.ogrid[-large_radius:large_radius+1, -large_radius:large_radius+1]
-        kernel_large = x_large**2 + y_large**2 <= large_radius**2
-
-        y_small, x_small = np.ogrid[-small_radius:small_radius+1, -small_radius:small_radius+1]
-        kernel_small = x_small**2 + y_small**2 <= small_radius**2
-
-        # Apply dilation to the entire grid
-        inflated_grid = binary_dilation(binary_grid, kernel_large)
-        inflated_border = binary_dilation(border_grid, kernel_small)
-
-        # Combine the two results
-        self.config_space = ((inflated_grid | inflated_border) * 99).astype(np.int8)
-
+        # Threshold for obstacles (usually >50 is considered occupied)
+        binary_grid[self.grid > 50] = 1
+        # Robot can drive through both known and unknown space
+        
+        # Calculate kernel size based on robot radius and map resolution
+        kernel_radius = int(np.ceil(self.robot_radius / self.resolution))
+        
+        # Create circular kernel for dilation
+        y, x = np.ogrid[-kernel_radius:kernel_radius+1, -kernel_radius:kernel_radius+1]
+        kernel = x**2 + y**2 <= kernel_radius**2
+        
+        # Dilate obstacles to create configuration space
+        self.config_space = binary_dilation(binary_grid, kernel).astype(np.int8)
 
         # Create an OccupancyGrid message
         config_grid_msg = OccupancyGrid()
@@ -207,7 +201,7 @@ class OccupancyGridNode(Node):
         to_frame_rel = 'map'
         time = rclpy.time.Time().from_msg(msg.header.stamp)
 
-        if self.angular_vel < 0.05:
+        if abs(self.angular_vel) == 0.0:
             lidar_from_frame_rel = msg.header.frame_id # Lidar link
             lidar_tf_future = self.tf_buffer.wait_for_transform_async(to_frame_rel, lidar_from_frame_rel, time)
             lidar_tf_future.add_done_callback(lambda future: self.lidar_transform_callback(future, msg))
@@ -320,7 +314,7 @@ class OccupancyGridNode(Node):
                 i_x, i_y = cell
                 if 0 <= i_x < self.width and 0 <= i_y < self.height:
                     # Mark as known by camera (free) if not already a fence/occupied by lidar
-                    if self.grid[i_y, i_x] < 50:
+                    if self.grid[i_y, i_x] < 99:
                         self.grid[i_y, i_x] = 0
                     else:
                         break
@@ -388,6 +382,16 @@ class OccupancyGridNode(Node):
         new_grid[mask & (nr_neighbors == 0)] = -1
         self.grid = new_grid
 
+
+    #TODO: Might want to remove old detections first
+    def obj_callback(self, msg:MarkerArray):
+        for marker in msg.markers:
+            i_x, i_y = self.world_to_grid(marker.pose.position.x*0.01, marker.pose.position.y*0.01)
+
+            # Ensure x, y are within the grid bounds
+            if 0 <= i_x < self.width and 0 <= i_y < self.height:
+                self.grid[i_y][i_x] = 99  # Mark cell as objects
+        # self.inflate_map()
 
 
 def main():
