@@ -65,9 +65,8 @@ class MotionNode(Node):
 
 
         # Setup publishers and subscribers
-        # self.create_subscription(Pose2D, '/odom_pose', self.odometry_callback, 10) # for DEBUG only
-        self.create_subscription(PoseStamped, '/motion/goal', self.goal_callback, 
-                                 rclpy.qos.QoSProfile(history=HistoryPolicy.KEEP_LAST, depth=1, reliability=ReliabilityPolicy.RELIABLE))
+        # self.create_subscription(Pose2D, '/odom_pose', self.odometry_callback, 10)
+        self.create_subscription(PoseStamped, '/motion/goal', self.goal_callback, 10)
         self.create_subscription(Path, '/motion/path', self.path_callback, 10)
         self.goal_reached_publisher = self.create_publisher(Bool, '/motion/goal_reached', 10)
         self.goal_publisher = self.create_publisher(PoseStamped, '/motion/goal', 10)
@@ -81,8 +80,8 @@ class MotionNode(Node):
         self.linear_velocity = 0.17
         self.angular_velocity = 0.4
         self.linear_velocity_fine = 0.1 # TODO untested, adjust this value
-        self.angular_velocity_fine = 0.4 # TODO untested, adjust this value
-        self.goal_threshold = 0.05  
+        self.angular_velocity_fine = 0.2 # TODO untested, adjust this value
+        self.goal_threshold = 0.05
         self.kp = 1.5
         self.ki = 0.015
         self.kd = 0.5
@@ -100,7 +99,7 @@ class MotionNode(Node):
         self.goal_position = msg
         self.goal_reached_publisher.publish(Bool(data=False))
         self.goal_reached_flag = False
-        # self.get_logger().info('New goal received: x={}, y={}'.format(self.goal_position.pose.position.x, self.goal_position.pose.position.x))
+        self.get_logger().info('New goal received: x={}, y={}'.format(self.goal_position.pose.position.x, self.goal_position.pose.position.x))
         self.prev_time = self.get_clock().now().nanoseconds / 1e9
         self.prev_angle_diff = 0.0
 
@@ -159,8 +158,8 @@ class MotionNode(Node):
 
         if x is None or y is None or theta is None: return False
 
-        distance = math.sqrt((self.goal_position.x - x)**2 + (self.goal_position.y - y)**2)
-        angle = math.atan2(self.goal_position.y - y, self.goal_position.x - x)
+        distance = math.sqrt((goal_x - x)**2 + (goal_y - y)**2)
+        angle = math.atan2(goal_y - y, goal_x - x)
         # Normalize angle difference to range [-pi, pi]
         angle_diff = math.atan2(math.sin(angle - theta), math.cos(angle - theta))
         # angle_diff = angle - theta
@@ -186,7 +185,7 @@ class MotionNode(Node):
         else:
             self.goal_reached_publisher.publish(Bool(data=True))
             self.goal_reached_flag = True
-            # self.get_logger().info('Goal reached: x={}, y={}'.format(goal_x, goal_y))
+            self.get_logger().info('Goal reached: x={}, y={}'.format(goal_x, goal_y))
             
             # self.is_goal = False
             if self.is_path and len(self.path.poses) >= 1:
@@ -198,18 +197,10 @@ class MotionNode(Node):
                 
                 # self.is_path = False
                 self.icp_publisher.publish(Bool(data=False))
-                self.vel_cmd.angular.z = 0.0
-                self.vel_cmd.linear.x = 0.0
-                self.cmd_vel_publisher.publish(self.vel_cmd)
-                if do_yaw: self.do_adjust_yaw = True
-
+                self.adjust_yaw(self.angle_goal)            
             else:
-                self.vel_cmd.angular.z = 0.0
-                self.vel_cmd.linear.x = 0.0
-                self.cmd_vel_publisher.publish(self.vel_cmd)
-                if do_yaw: self.do_adjust_yaw = True
-
-        # save state for next iteration
+                self.adjust_yaw(self.angle_goal)
+        
         self.prev_angle_diff = angle_diff
         self.prev_time = self.get_clock().now().nanoseconds / 1e9
 
@@ -232,51 +223,23 @@ class MotionNode(Node):
         return True
     
     def adjust_yaw(self, angle):
-
-        self.get_robot_position()
-        x = self.x_map
-        y = self.y_map
-        theta = self.theta_map
-
-        angle_diff = angle - theta
-        if abs(angle_diff) < 0.1: #TODO: change threshold
-            self.vel_cmd.angular.z = 0.0
-            self.cmd_vel_publisher.publish(self.vel_cmd)
-            # self.get_logger().info(f"REACHED Angle difference = {angle_diff}")
-            return True
-        
-        if angle_diff > 0:
-            self.vel_cmd.angular.z = self.angular_velocity_fine
-        else:
-            self.vel_cmd.angular.z = -self.angular_velocity_fine
-        self.vel_cmd.linear.x = 0.0
-        self.cmd_vel_publisher.publish(self.vel_cmd)
-        # self.get_logger().info(f"Angle difference = {angle_diff}")
-        return False
-
-    """
-    Reverse the robot for a given distance.
-    The robot will move backward at the "fine" linear velocity.
-    Keep in mind that the robot's orientation will not change during this process,
-    and no obstacle avoidance is performed.
-    """
-    def reverse(self, distance):
-        duration = distance / self.linear_velocity_fine
-        start_time = self.get_clock().now().nanoseconds / 1e9
-
         while True:
-            rclpy.spin_once(self)
-            current_time = self.get_clock().now().nanoseconds / 1e9
-            elapsed_time = current_time - start_time
+            self.get_robot_position()
+            x = self.x_map
+            y = self.y_map
+            theta = self.theta_map
 
-            if elapsed_time >= duration:
+            angle_diff = angle - theta
+            if abs(angle_diff) < 0.05:
                 break
-
-            self.vel_cmd.linear.x = -self.linear_velocity_fine
-            self.vel_cmd.angular.z = 0.0
+            if angle_diff > 0:
+                self.vel_cmd.angular.z = self.angular_velocity_fine
+            else:
+                self.vel_cmd.angular.z = -self.angular_velocity_fine
+            self.vel_cmd.linear.x = 0.0
             self.cmd_vel_publisher.publish(self.vel_cmd)
-
-        self.vel_cmd.linear.x = 0.0
+            
+        self.vel_cmd.angular.z = 0.0
         self.cmd_vel_publisher.publish(self.vel_cmd)
 
 def main(args=None):
