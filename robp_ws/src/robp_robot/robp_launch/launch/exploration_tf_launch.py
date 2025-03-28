@@ -20,8 +20,8 @@ def generate_launch_description():
             arguments=['--frame-id', 'map', '--child-frame-id', 'odom']
         ),
 
-        IncludeLaunchDescription(
-            PythonLaunchDescriptionSource(os.path.join(robp_launch_dir, 'launch/phidgets_launch.py'))
-        ),
+        # IncludeLaunchDescription(
+        #     PythonLaunchDescriptionSource(os.path.join(robp_launch_dir, 'launch/phidgets_launch.py'))
+        # ),
 
     ])
