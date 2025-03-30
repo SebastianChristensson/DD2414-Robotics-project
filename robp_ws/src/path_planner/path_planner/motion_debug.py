@@ -8,6 +8,13 @@ import tf2_geometry_msgs
 from geometry_msgs.msg import Point, Pose2D, Twist, PoseStamped, PointStamped
 from nav_msgs.msg import Path
 from std_msgs.msg import Bool
+
+"""
+Panos: This is just for DEBUGGING! The real motion node is in motion.py.
+I just needed a way to avoid the behaviour tree for my tests...
+"""
+
+
 """
 This node is used to control the robot's motion to navigate to a goal position.
 PID controller was implemented to control the robot's angular velocity to reach the goal position.
@@ -70,8 +77,8 @@ class MotionNode(Node):
 
         # Parameters
         # ==================
-        self.linear_velocity = 0.2
-        self.angular_velocity = 0.35
+        self.linear_velocity = 0.17
+        self.angular_velocity = 0.4
         self.linear_velocity_fine = 0.1 # TODO untested, adjust this value
         self.angular_velocity_fine = 0.2 # TODO untested, adjust this value
         self.goal_threshold = 0.05
@@ -220,26 +227,26 @@ class MotionNode(Node):
             self.goal_reached_flag = True
             self.get_logger().info('Goal reached: x={}, y={}'.format(goal_x, goal_y))
             
-            # self.is_goal = False
-            if self.is_path and len(self.path.poses) >= 1:
+            self.is_goal = False
+            if self.is_path and len(self.path.poses) > 1:
                 self.path.poses.pop(0)
                 self.path_publisher.publish(self.path)
             
             elif self.is_path and len(self.path.poses) == 0:
-                # self.get_logger().info('Path execution completed.')
+                self.get_logger().info('Path execution completed.')
                 self.path_reached_publisher.publish(Bool(data=True))
                 self.path_reached = True
-                # self.is_path = False
+                self.is_path = False
                 self.icp_publisher.publish(Bool(data=False))
+                if self.do_yaw: self.adjust_yaw(self.angle_goal)
                 self.vel_cmd.angular.z = 0.0
                 self.vel_cmd.linear.x = 0.0
                 self.cmd_vel_publisher.publish(self.vel_cmd)
-                if self.do_yaw: self.adjust_yaw(self.angle_goal)
             else:
+                if self.do_yaw: self.adjust_yaw(self.angle_goal)
                 self.vel_cmd.angular.z = 0.0
                 self.vel_cmd.linear.x = 0.0
                 self.cmd_vel_publisher.publish(self.vel_cmd)
-                if self.do_yaw: self.adjust_yaw(self.angle_goal)
         
         self.prev_angle_diff = angle_diff
         self.prev_time = self.get_clock().now().nanoseconds / 1e9
@@ -247,54 +254,24 @@ class MotionNode(Node):
         return True
     
     def adjust_yaw(self, angle):
-        self.get_logger().info('Performing yaw adjustment')
-
         while True:
-            rclpy.spin_once(self)
-            if not self.get_robot_position():
-                continue
+            self.get_robot_position()
             x = self.x_map
             y = self.y_map
             theta = self.theta_map
 
             angle_diff = angle - theta
+            self.get_logger().info(f"Adjusting yaw, angle_diff: {angle_diff}")
             if abs(angle_diff) < 0.1:
                 break
             if angle_diff > 0:
-                self.vel_cmd.angular.z = self.angular_velocity
+                self.vel_cmd.angular.z = self.angular_velocity_fine
             else:
-                self.vel_cmd.angular.z = -self.angular_velocity
+                self.vel_cmd.angular.z = -self.angular_velocity_fine
             self.vel_cmd.linear.x = 0.0
             self.cmd_vel_publisher.publish(self.vel_cmd)
             
         self.vel_cmd.angular.z = 0.0
-        self.cmd_vel_publisher.publish(self.vel_cmd)
-        self.get_logger().info('Done!')
-    
-    """
-    Reverse the robot for a given distance.
-    The robot will move backward at the "fine" linear velocity.
-    Keep in mind that the robot's orientation will not change during this process,
-    and no obstacle avoidance is performed.
-    """
-    def reverse(self, distance):
-        duration = distance / self.linear_velocity_fine
-        start_time = self.get_clock().now().nanoseconds / 1e9
-        
-
-        while True:
-            rclpy.spin_once(self)
-            current_time = self.get_clock().now().nanoseconds / 1e9
-            elapsed_time = current_time - start_time
-
-            if elapsed_time >= duration:
-                break
-
-            self.vel_cmd.linear.x = -self.linear_velocity_fine
-            self.vel_cmd.angular.z = 0.0
-            self.cmd_vel_publisher.publish(self.vel_cmd)
-
-        self.vel_cmd.linear.x = 0.0
         self.cmd_vel_publisher.publish(self.vel_cmd)
 
 def main(args=None):
