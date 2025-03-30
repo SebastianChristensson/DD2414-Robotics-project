@@ -34,6 +34,11 @@ from scipy.ndimage import binary_dilation, binary_fill_holes, convolve
 # Occupied by lidar: 100
 # Occupied by camera: 99
 
+# free space from lidar: not marked
+# free space from camera: 0
+# Occupied by lidar: 100
+# Occupied by camera: 99
+
 class OccupancyGridNode(Node):
     def __init__(self): 
 
