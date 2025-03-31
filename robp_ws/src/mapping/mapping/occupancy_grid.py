@@ -22,7 +22,7 @@ from std_msgs.msg import Header
 from geometry_msgs.msg import Twist
 from visualization_msgs.msg import MarkerArray
 from tf2_sensor_msgs.tf2_sensor_msgs import do_transform_cloud
-from scipy.ndimage import binary_dilation, binary_fill_holes, binary_erosion, b
+from scipy.ndimage import binary_dilation, binary_fill_holes, binary_erosion
 
 # free space from lidar: not marked
 # free space from camera: 0 
@@ -66,6 +66,10 @@ class OccupancyGridNode(Node):
         self.camera_max_range = 0.75 # True value: 3.0
 
         self.angular_vel = 0.0
+
+        # Obstacle tracking dictionary
+        self.lidar_obstacles = {}  # {(x, y): timestamp}
+
 
     def read_workspace(self):
         min_x = float('inf')
@@ -247,13 +251,12 @@ class OccupancyGridNode(Node):
         for point in sensor_msgs_py.point_cloud2.read_points(cloud_map, field_names=("x", "y"), skip_nans=True):
             x, y = self.world_to_grid(point[0], point[1])
             if 0 <= x < self.width and 0 <= y < self.height:
-                if not self.geofence_mask[y, x]:  # Only add points if its not part of the geofence mask
-                    self.lidar_obstacles[(x, y)] = current_time
+                self.lidar_obstacles[(x, y)] = current_time
 
         to_remove = []
         for (x, y), timestamp in self.lidar_obstacles.items():
             elapsed_time = (current_time - timestamp) # Elapsed time will be 0.1 seconds since the lidar updates at 10hz 
-            new_value = max(0, int(99 - 10*elapsed_time))
+            new_value = max(0, int(100 - elapsed_time))
 
             if new_value == 0:
                 to_remove.append((x, y))
@@ -265,7 +268,7 @@ class OccupancyGridNode(Node):
             del self.lidar_obstacles[key]
 
 
-        # self.publish_current_grid() 
+        self.publish_current_grid()
     
     def camera_transform_callback(self, future, msg):
         try:
