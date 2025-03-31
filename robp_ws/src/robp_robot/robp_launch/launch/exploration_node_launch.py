@@ -36,12 +36,6 @@ def generate_launch_description():
         # ),
 
         Node(
-            package='tf2_ros',
-            executable='static_transform_publisher',
-            arguments=['--frame-id', 'map', '--child-frame-id', 'odom']
-        ),
-
-        Node(
             package='behavior_tree',
             executable='exploration_BT'
         ),
