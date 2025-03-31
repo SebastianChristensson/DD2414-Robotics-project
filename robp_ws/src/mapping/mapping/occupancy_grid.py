@@ -55,6 +55,7 @@ class OccupancyGridNode(Node):
         self.grid = np.zeros((self.height, self.width), dtype=np.int8)  # Occupancy grid
         self.config_space = self.grid # Config space
         self.grid.fill(-1) # Sets all cells to unknown
+        self.geofence_mask = None # Geofence mask to check if lidar points are inside the workspace
         self.geofence(vertices) # Sets a boundry for the workspace
 
         # Inflation parameter
@@ -69,7 +70,6 @@ class OccupancyGridNode(Node):
 
         # Obstacle tracking dictionary
         self.lidar_obstacles = {}  # {(x, y): timestamp}
-
 
     def read_workspace(self):
         min_x = float('inf')
@@ -251,7 +251,8 @@ class OccupancyGridNode(Node):
         for point in sensor_msgs_py.point_cloud2.read_points(cloud_map, field_names=("x", "y"), skip_nans=True):
             x, y = self.world_to_grid(point[0], point[1])
             if 0 <= x < self.width and 0 <= y < self.height:
-                self.lidar_obstacles[(x, y)] = current_time
+                if not self.geofence_mask[y, x]:  # Only add points if its not part of the geofence mask
+                    self.lidar_obstacles[(x, y)] = current_time
 
         to_remove = []
         for (x, y), timestamp in self.lidar_obstacles.items():
