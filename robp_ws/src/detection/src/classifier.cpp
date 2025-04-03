@@ -84,12 +84,12 @@ bool Classifier::perform_classification()
     obb = computeOBB(cloud);
     double dist = obb.position.z;
 
-    // Eigen::Vector4f min_pt, max_pt;
-    // pcl::getMinMax3D(*cloud, min_pt, max_pt);
+    Eigen::Vector4f min_pt, max_pt;
+    pcl::getMinMax3D(*cloud, min_pt, max_pt);
     
-    // float max_y = min_pt[1]; // Topmost y (highest point)
-    // float min_y = max_pt[1]; // Bottommost y (lowest point)
-    // std::cout << "Depth: " << obb.position.z << "max_y: " << max_y << ", min_y: " << min_y << std::endl;
+    float max_y = min_pt[1]; // Topmost y (highest point)
+    float min_y = max_pt[1]; // Bottommost y (lowest point)
+    std::cout << "Depth: " << obb.position.z << "max_y: " << max_y << ", min_y: " << min_y << std::endl;
 
     // Filter based on height values
     pcl::PassThrough<pcl::PointXYZ> pass;
@@ -101,14 +101,14 @@ bool Classifier::perform_classification()
     pass.filter(*box_filtered);
 
     // RCLCPP_INFO(this->get_logger(), "start classification");
-    if (box_filtered->size() > 0) 
+    if (box_filtered->size() > box_filter_threshold_) 
     {
         classification = "Box";
     }
     else 
     {
         double animal_filter_height = interpolate(animal_filter_min_, animal_filter_max_, dist);
-        pass.setFilterLimits(animal_filter_height, animal_filter_height + 0.005);
+        pass.setFilterLimits(animal_filter_height, animal_filter_height + 0.003);
         pass.filter(*animal_filtered);
         
         if(animal_filtered->size()>0)
@@ -118,7 +118,7 @@ bool Classifier::perform_classification()
         else
         {               
             double sphere_filter_height = interpolate(sphere_filter_min_, sphere_filter_max_, dist);
-            pass.setFilterLimits(sphere_filter_height, sphere_filter_height + 0.005);
+            pass.setFilterLimits(sphere_filter_height, sphere_filter_height + 0.003);
             pass.filter(*sphere_filtered);
 
             if(sphere_filtered->size()>0)
@@ -272,10 +272,10 @@ bool Classifier::tf(const geometry_msgs::msg::PoseStamped &pose, const rclcpp::T
     detection_msg.data = ss.str();
     class_pub_->publish(detection_msg);
 
-    // Broadcast the transform
-    tf_broadcaster_->sendTransform(transform_msg);
+    // // Broadcast the transform
+    // tf_broadcaster_->sendTransform(transform_msg);
 
-    RCLCPP_INFO(this->get_logger(), "Classification successful");
+    // RCLCPP_INFO(this->get_logger(), "Classification successful");
     
     return true;
 }
