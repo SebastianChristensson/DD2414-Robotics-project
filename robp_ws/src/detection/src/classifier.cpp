@@ -27,12 +27,6 @@ Classifier::Classifier() : Node("clustering", rclcpp::NodeOptions()
     this->get_parameter_or("ang_vel_threshold", ang_vel_threshold_, 0.0);
     this->get_parameter_or("lin_vel_threshold", lin_vel_threshold_, 0.0);
     
-    latest_cluster_ = sensor_msgs::msg::PointCloud2();
-    latest_cluster_.width = 0;
-    latest_cluster_.height = 0;
-    latest_cluster_.row_step = 0;
-    latest_cluster_.data.clear();  // Ensures data is empty
-
     angular_z_ = linear_x_ = linear_y_ = 0.0;
 
 
@@ -72,12 +66,11 @@ Classifier::Classifier() : Node("clustering", rclcpp::NodeOptions()
 }
 
 bool Classifier::perform_classification()
-{
-    // if (std::abs(angular_z_) >= ang_vel_threshold_ || std::abs(linear_x_) >= lin_vel_threshold_ || std::abs(linear_y_) >= lin_vel_threshold_) {
-    //     return false;
-    // }
-
-    // RCLCPP_INFO(this->get_logger(), "enter classification");    
+{    
+    if (!latest_cluster_) {
+        RCLCPP_WARN(this->get_logger(), "No cloud received yet.");
+        return false;
+    }
 
     pcl::PointCloud<pcl::PointXYZ>::Ptr cloud(new pcl::PointCloud<pcl::PointXYZ>);
     pcl::fromROSMsg(*latest_cluster_, *cloud);
@@ -91,27 +84,31 @@ bool Classifier::perform_classification()
     obb = computeOBB(cloud);
     double dist = obb.position.z;
 
-    Eigen::Vector4f min_pt, max_pt;
-    pcl::getMinMax3D(*cloud, min_pt, max_pt);
+    // Eigen::Vector4f min_pt, max_pt;
+    // pcl::getMinMax3D(*cloud, min_pt, max_pt);
     
-    float max_y = min_pt[1]; // Topmost y (highest point)
-    float min_y = max_pt[1]; // Bottommost y (lowest point)
-    std::cout << "Depth: " << obb.position.z << "max_y: " << max_y << ", min_y: " << min_y << std::endl;
+    // float max_y = min_pt[1]; // Topmost y (highest point)
+    // float min_y = max_pt[1]; // Bottommost y (lowest point)
+    // std::cout << "Depth: " << obb.position.z << "max_y: " << max_y << ", min_y: " << min_y << std::endl;
 
     // Filter based on height values
     pcl::PassThrough<pcl::PointXYZ> pass;
     pass.setInputCloud(cloud);
     pass.setFilterFieldName("y");
 
-    RCLCPP_INFO(this->get_logger(), "start classification");
-    if (box_filtered->size() > box_filter_threshold_) 
+    double box_filter_height = interpolate(box_filter_min_, box_filter_max_, dist);
+    pass.setFilterLimits(box_filter_height, box_filter_height + 0.01);
+    pass.filter(*box_filtered);
+
+    // RCLCPP_INFO(this->get_logger(), "start classification");
+    if (box_filtered->size() > 0) 
     {
         classification = "Box";
     }
     else 
     {
         double animal_filter_height = interpolate(animal_filter_min_, animal_filter_max_, dist);
-        pass.setFilterLimits(animal_filter_height, animal_filter_height + 0.003);
+        pass.setFilterLimits(animal_filter_height, animal_filter_height + 0.005);
         pass.filter(*animal_filtered);
         
         if(animal_filtered->size()>0)
@@ -121,7 +118,7 @@ bool Classifier::perform_classification()
         else
         {               
             double sphere_filter_height = interpolate(sphere_filter_min_, sphere_filter_max_, dist);
-            pass.setFilterLimits(sphere_filter_height, sphere_filter_height + 0.003);
+            pass.setFilterLimits(sphere_filter_height, sphere_filter_height + 0.005);
             pass.filter(*sphere_filtered);
 
             if(sphere_filtered->size()>0)
