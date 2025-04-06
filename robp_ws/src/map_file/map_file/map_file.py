@@ -63,8 +63,7 @@ class Map_file(Node):
         self.result_pub.publish(result_msg)
 
     def map_callback(self, msg: String):
-        self.data = msg.data   
-
+        self.data.append(msg.data)   
 
     def perform_map_file_update(self):
         updated = False  # Flag to check if any map is updated
@@ -137,7 +136,7 @@ class Map_file(Node):
 
     def broadcast_transforms(self):
         """Broadcasts transforms for each object in the map."""
-        for idx, (label, x, y, a, _) in enumerate(self.map):
+        for idx, (label, x, y, a, _,_) in enumerate(self.map):
             
             transform = TransformStamped()
             transform.header.stamp = self.get_clock().now().to_msg()
