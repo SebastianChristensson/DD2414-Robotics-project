@@ -113,7 +113,7 @@ class CollectionBT(Node):
             children = [self.place,planA], # self.repeat_picklift
             memory = False)
 
-        self.root.add_children([self.next_object_bhv, self.path_plan,self.pick_or_place, self.lift, self.arm_task_succeeded]) # self.navigate_to_goal, 
+        self.root.add_children([self.next_object_bhv, self.path_plan, self.navigate_to_goal, self.pick_or_place, self.lift, self.arm_task_succeeded])
         self.tree = py_trees_ros.trees.BehaviourTree(root=self.root, unicode_tree_debug=False) 
 
         return 
