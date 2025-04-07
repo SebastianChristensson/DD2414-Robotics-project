@@ -63,8 +63,8 @@ class OccupancyGridNode(Node):
         
         # Camera paramters
         self.camera_FOV = 90 # np.pi/2 # Mapping should run all the time but how?
-        self.camera_min_range = 0.3 # True value: 0.2
-        self.camera_max_range = 1.12 # True value: 3.0
+        self.camera_min_range = 0.2 # True value: 0.2
+        self.camera_max_range = 1.05 # True value: 3.0
 
         self.angular_vel = 0.0
 
@@ -332,69 +332,6 @@ class OccupancyGridNode(Node):
                     else:
                         break
             
-
-    #TODO: Might want to remove old detections first
-    def obj_callback(self, msg:MarkerArray):
-        for marker in msg.markers:
-            i_x, i_y = self.world_to_grid(marker.pose.position.x*0.01, marker.pose.position.y*0.01)
-
-            # Ensure x, y are within the grid bounds
-            if 0 <= i_x < self.width and 0 <= i_y < self.height:
-                # Mark the main cell as an object
-                self.grid[i_y][i_x] = 100
-
-                # Check if msg.frame_id is 'B' before marking adjacent cells
-                if marker.header.frame_id == 'B':
-                    inflation_radius = 3  # For a 5x5 block (2 cells in all directions)
-
-                    for dy in range(-inflation_radius, inflation_radius + 1):
-                        for dx in range(-inflation_radius, inflation_radius + 1):
-                            adj_y = i_y + dy
-                            adj_x = i_x + dx
-
-                            # Ensure we don't go out of bounds
-                            if 0 <= adj_y < self.height and 0 <= adj_x < self.width:
-                                self.grid[adj_y][adj_x] = 100  # Mark as occupied
-                  
-        self.inflate_map()
-
-
-    #TODO: Might want to remove old detections first
-    def obj_callback(self, msg:MarkerArray):
-        for marker in msg.markers:
-            i_x, i_y = self.world_to_grid(marker.pose.position.x*0.01, marker.pose.position.y*0.01)
-
-            # Ensure x, y are within the grid bounds
-            if 0 <= i_x < self.width and 0 <= i_y < self.height:
-                # Mark the main cell as an object
-                self.grid[i_y][i_x] = 100
-
-                # Check if msg.frame_id is 'B' before marking adjacent cells
-                if marker.header.frame_id == 'B':
-                    # Define four possible directions: (dy, dx)
-                    directions = [(-1, 0), (1, 0), (0, -1), (0, 1)]  # Up, Down, Left, Right
-
-                    for dy, dx in directions:
-                        for step in range(1, 3):  # Expand 1 step and 2 steps
-                            adj_y, adj_x = i_y + step * dy, i_x + step * dx
-
-                            # Ensure we don't go out of bounds
-                            if 0 <= adj_y < self.height and 0 <= adj_x < self.width:
-                                self.grid[adj_y][adj_x] = 100  # Mark adjacent cell as an object
-                  
-        self.inflate_map()
-
-    def rm_loners(self):
-        """Removes lidar occupied cells (0<=(cell value)<=99) without any neighbors"""
-        mask = (self.grid > 0) & (self.grid < 100)
-        kernel = np.array([[0, 1, 0],
-                           [1, 0, 1],
-                           [0, 1, 0]])
-        nr_neighbors = convolve(mask, kernel)
-        new_grid = self.grid.copy()
-        new_grid[mask & (nr_neighbors == 0)] = -1
-        self.grid = new_grid
-
 
     #TODO: Might want to remove old detections first
     def obj_callback(self, msg:MarkerArray):
