@@ -54,13 +54,16 @@ class MotionNode(Node):
         self.is_goal = False
         self.do_yaw = True
 
+        self.do_adjust_yaw = False
+
         self.prev_time = self.get_clock().now().nanoseconds / 1e9
         self.prev_angle_diff = 0.0
 
 
         # Setup publishers and subscribers
-        # self.create_subscription(Pose2D, '/odom_pose', self.odometry_callback, 10)
-        self.create_subscription(PoseStamped, '/motion/goal', self.goal_callback, 10)
+        # self.create_subscription(Pose2D, '/odom_pose', self.odometry_callback, 10) # for DEBUG only
+        self.create_subscription(PoseStamped, '/motion/goal', self.goal_callback, 
+                                 rclpy.qos.QoSProfile(history=HistoryPolicy.KEEP_LAST, depth=1, reliability=ReliabilityPolicy.RELIABLE))
         self.create_subscription(Path, '/motion/path', self.path_callback, 10)
         self.goal_reached_publisher = self.create_publisher(Bool, '/motion/goal_reached', 10)
         self.goal_publisher = self.create_publisher(PoseStamped, '/motion/goal', 10)
@@ -74,8 +77,8 @@ class MotionNode(Node):
         self.linear_velocity = 0.1
         self.angular_velocity = 0.4
         self.linear_velocity_fine = 0.1 # TODO untested, adjust this value
-        self.angular_velocity_fine = 0.2 # TODO untested, adjust this value
-        self.goal_threshold = 0.05
+        self.angular_velocity_fine = 0.4 # TODO untested, adjust this value
+        self.goal_threshold = 0.05  
         self.kp = 1.5
         self.ki = 0.015
         self.kd = 0.5
@@ -196,20 +199,20 @@ class MotionNode(Node):
                 self.vel_cmd.angular.z = 0.0
                 self.vel_cmd.linear.x = 0.0
                 self.cmd_vel_publisher.publish(self.vel_cmd)
-                if do_yaw: adjust_yaw = True
+                if do_yaw: self.do_adjust_yaw = True
 
             else:
                 self.vel_cmd.angular.z = 0.0
                 self.vel_cmd.linear.x = 0.0
                 self.cmd_vel_publisher.publish(self.vel_cmd)
-                if do_yaw: adjust_yaw = True
+                if do_yaw: self.do_adjust_yaw = True
 
         # save state for next iteration
         self.prev_angle_diff = angle_diff
         self.prev_time = self.get_clock().now().nanoseconds / 1e9
 
         # handle yaw adjustment
-        if adjust_yaw:
+        if self.do_adjust_yaw:
             if self.adjust_yaw(self.angle_goal):
                 self.vel_cmd.angular.z = 0.0
                 self.vel_cmd.linear.x = 0.0
@@ -218,9 +221,11 @@ class MotionNode(Node):
                 if self.is_path:
                     self.path_reached_publisher.publish(Bool(data=True))
                     self.path_reached = True
+                    self.do_adjust_yaw = False
                 elif self.is_goal:
                     self.goal_reached_publisher.publish(Bool(data=True))
                     self.goal_reached_flag = True
+                    self.do_adjust_yaw = False
         
         return True
     
@@ -232,9 +237,10 @@ class MotionNode(Node):
         theta = self.theta_map
 
         angle_diff = angle - theta
-        if abs(angle_diff) < 0.05: #TODO: change threshold
+        if abs(angle_diff) < 0.1: #TODO: change threshold
             self.vel_cmd.angular.z = 0.0
             self.cmd_vel_publisher.publish(self.vel_cmd)
+            # self.get_logger().info(f"REACHED Angle difference = {angle_diff}")
             return True
         
         if angle_diff > 0:
@@ -243,7 +249,8 @@ class MotionNode(Node):
             self.vel_cmd.angular.z = -self.angular_velocity_fine
         self.vel_cmd.linear.x = 0.0
         self.cmd_vel_publisher.publish(self.vel_cmd)
-        self.get_logger().info(f"Angle difference = {angle_diff}")
+        # self.get_logger().info(f"Angle difference = {angle_diff}")
+        return False
 
     """
     Reverse the robot for a given distance.
