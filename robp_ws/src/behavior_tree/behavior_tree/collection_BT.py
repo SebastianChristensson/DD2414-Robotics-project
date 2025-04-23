@@ -27,7 +27,7 @@ from obstacle_on_path.obstacle_on_path_bhv import ObstacleOnPath
 
 class CollectionBT():
     def __init__(self) -> None:
-        relative_path_to_file = os.path.join("/home/robot/robp_group3/robp_ws/src/behavior_tree", "map_1.tsv")
+        relative_path_to_file = os.path.join("/home/group3-robot/robp_group3/robp_ws/src/behavior_tree", "map_1.tsv")
         self.filename = os.path.realpath(relative_path_to_file) #introduce name of the text file
         self.objs_list, self.box_list = self.create_lists()
 
