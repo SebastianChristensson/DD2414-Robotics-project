@@ -6,11 +6,10 @@ from geometry_msgs.msg import Pose2D, PointStamped
 import math
 from rclpy.qos import QoSProfile, ReliabilityPolicy, HistoryPolicy
 
-class ClusterBT(py_trees.behaviour.Behaviour, Node):
-    def __init__(self, new_request: Bool, name="clustering_bt"):
-        self.name = name + "_new" if new_request else name
-        py_trees.behaviour.Behaviour.__init__(self, self.name)
-        Node.__init__(self, self.name)
+class ClusterBT(py_trees.behaviour.Behaviour):
+    def __init__(self, shared_node:Node, new_request: Bool, name="clustering_bt"):
+        super().__init__(name)
+        self.node = shared_node
         self.new_req = new_request
         self.new_goal = True
         self.cluster_found = None
@@ -21,8 +20,6 @@ class ClusterBT(py_trees.behaviour.Behaviour, Node):
 
     def setup(self, **kwargs):
         """ Initialize ROS publishers and subscribers. """
-        self.node = kwargs['node']
-
         # Subscribe to clustering result
         self.node.create_subscription(
             Bool, "/detection/result", self.result_callback, 
@@ -50,6 +47,9 @@ class ClusterBT(py_trees.behaviour.Behaviour, Node):
         # Publish to request clustering
         self.request_pub = self.node.create_publisher(Bool, "/detection/request", 
                                                       rclpy.qos.QoSProfile(history=HistoryPolicy.KEEP_LAST, depth=1, reliability=ReliabilityPolicy.RELIABLE))
+        self.fine_vel_pub = self.node.create_publisher(Bool, "/motion/fine", 
+                                                      rclpy.qos.QoSProfile(history=HistoryPolicy.KEEP_LAST, depth=1, reliability=ReliabilityPolicy.RELIABLE))
+
 
     def initialise(self):
         """ Reset cluster_found before triggering clustering. """
@@ -62,11 +62,12 @@ class ClusterBT(py_trees.behaviour.Behaviour, Node):
 
         distance_to_goal = math.dist([self.robot_x, self.robot_y], [self.goal_x, self.goal_y])
         if distance_to_goal < 1.5:
-            # self.get_logger().info("Distance to goal < 1.5")
+            # self.node.get_logger().info("Distance to goal < 1.5")
             msg = Bool()
             msg.data = self.new_req
             self.request_pub.publish(msg)
-            self.get_logger().info(f"Send detection request with bool {self.new_req}")
+            self.node.get_logger().info(f"Send detection request with bool {self.new_req}")
+            self.fine_vel_pub.publish(Bool(True))
         
 
     def update(self):

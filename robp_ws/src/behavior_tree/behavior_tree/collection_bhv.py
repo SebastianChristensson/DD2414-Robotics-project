@@ -17,10 +17,10 @@ from rclpy.qos import QoSProfile, ReliabilityPolicy, HistoryPolicy
 
 
 
-class UpdateObjectList(py_trees.behaviour.Behaviour, Node):
-    def __init__(self, obj_list, box_list ,name ='UpdateObjectList'):
-        py_trees.behaviour.Behaviour.__init__(self, name=name)
-        Node.__init__(self, name)  # Explicitly initialize ROS2 Node
+class UpdateObjectList(py_trees.behaviour.Behaviour):
+    def __init__(self, shared_node:Node, obj_list, box_list, name ='UpdateObjectList'):
+        super().__init__(name=name)
+        self.node = shared_node
         self.obj_list = obj_list
         self.box_list = box_list
         self.robot_pos = np.array([0,0])
@@ -29,9 +29,8 @@ class UpdateObjectList(py_trees.behaviour.Behaviour, Node):
     def setup(self, **kwargs):
         """ Setup fcn to Hardware or driver initialisation, Middleware initialisation (e.g. ROS pubs/subs/services) or
            a parallel checking for a valid policy configuration after children have been added or removed"""
-        self.node = kwargs["node"]
         self.tf_buffer = Buffer()
-        self.tf_listener = TransformListener(self.tf_buffer, self)
+        self.tf_listener = TransformListener(self.tf_buffer, self.node)
         self.to_frame_rel = 'map'
         self.from_frame_rel = 'odom'
 
@@ -122,7 +121,7 @@ class UpdateObjectList(py_trees.behaviour.Behaviour, Node):
         """ If pick/place task was succeeded, this callback will be called we should switch tasks. """
         if msg.data: # we only switch tasks if they succeeded
             self.next_goal_type = 'Box' if self.next_goal_type == 'Object' else 'Object'
-        self.get_logger().info(f'Task succeded: {msg.data}. Next goal = {self.next_goal_type} ')
+        self.node.get_logger().info(f'Task succeded: {msg.data}. Next goal = {self.next_goal_type} ')
         self.next_goal_type_pub.publish(String(data = self.next_goal_type))
 
 
@@ -213,10 +212,10 @@ class ArmTaskSucceeded(py_trees.behaviour.Behaviour, Node):
         #self.get_logger().info(f"Next stuff is {self.next_goal_msg.data} and task = {self.arm_task}")
         return
     
-class Adjust(py_trees.behaviour.Behaviour, Node):
-    def __init__(self, name = 'Adjust'):
-        py_trees.behaviour.Behaviour.__init__(self, name=name)
-        Node.__init__(self, name)  # Explicitly initialize ROS2 Node
+class Adjust(py_trees.behaviour.Behaviour):
+    def __init__(self, shared_node:Node,name = 'Adjust'):
+        super().__init__(name=name)
+        self.node=shared_node
         self.X_arm_cam, self.Y_arm_cam = [],  []
         self.X_obj, self.Y_obj = None, None
         self.min = None
@@ -244,10 +243,9 @@ class Adjust(py_trees.behaviour.Behaviour, Node):
         #---------------------------------------------------
 
     def setup(self, **kwargs):
-        self.node = kwargs["node"]
         self.node.create_subscription(PoseArray, '/arm_camera/points',  self.get_next_goal_arm_cam_callback, 
                                       rclpy.qos.QoSProfile(history=HistoryPolicy.KEEP_LAST, depth=1, reliability=ReliabilityPolicy.RELIABLE)) 
-        self.cmd_vel_publisher = self.create_publisher(Twist, '/cmd_vel', 10)
+        self.cmd_vel_publisher = self.node.create_publisher(Twist, '/cmd_vel', 10)
             
     def initialise(self):
         self.distance_adjusted, self.yaw_adjusted, self.position_checked, self.yaw_msg_sent, self.distance_msg_sent = False, False, False, False, False
@@ -256,7 +254,7 @@ class Adjust(py_trees.behaviour.Behaviour, Node):
     def update(self):
         # Note: hope the behavior tick is slower than the subscriber callback, might need changes
         if self.X_obj is None or  self.Y_obj is None:
-            self.get_logger().info(f"Position of the object wasn't received, couldn't adjust")
+            self.node.get_logger().info(f"Position of the object wasn't received, couldn't adjust")
             return py_trees.common.Status.FAILURE
         if not self.position_checked:
             self.vel_sign = (-self.Y_obj - self.lower_x_threshold) /abs((-self.Y_obj - self.lower_x_threshold))
@@ -264,9 +262,9 @@ class Adjust(py_trees.behaviour.Behaviour, Node):
             self.distance_delta_t =  max(self.distance/self.linear_velocity - self.time_compensation,0)
             self.yaw = atan2(-self.X_obj , -self.Y_obj + self.transformation_x)
             self.yaw_delta_t = max(self.yaw_time_scale *abs(self.yaw)/self.angular_velocity - self.time_compensation, 0)
-            self.get_logger().info(f"Distance time = {round(self.distance_delta_t, 3)} [s] and Yaw time = {round(self.yaw_delta_t, 3)} [s]")
-            self.get_logger().info(f"Longitudinal distance = {int(self.vel_sign)} * {round(100*(self.distance), 3)} [cm] and Yaw = {round(180*self.yaw/pi, 3)} [deg]")
-            self.get_logger().info(f"Longitudinal position = {round(100*(-self.Y_obj +self.transformation_x), 2)} [cm]")
+            self.node.get_logger().info(f"Distance time = {round(self.distance_delta_t, 3)} [s] and Yaw time = {round(self.yaw_delta_t, 3)} [s]")
+            self.node.get_logger().info(f"Longitudinal distance = {int(self.vel_sign)} * {round(100*(self.distance), 3)} [cm] and Yaw = {round(180*self.yaw/pi, 3)} [deg]")
+            self.node.get_logger().info(f"Longitudinal position = {round(100*(-self.Y_obj +self.transformation_x), 2)} [cm]")
             self.position_checked = True
         
         if -self.Y_obj < self.lower_x_threshold and self.distance_delta_t > 0: #we are too close in the longitudinal direction
@@ -297,7 +295,7 @@ class Adjust(py_trees.behaviour.Behaviour, Node):
                 return py_trees.common.Status.FAILURE #return failure to repeat tuck, detect and IK
 
         else:  # sweet spot
-            self.get_logger().info(f"Object is in good enough position to grasp, doing IK")
+            self.node.get_logger().info(f"Object is in good enough position to grasp, doing IK")
             self.X_arm_cam, self.Y_arm_cam = [],  []
             self.X_obj, self.Y_obj = None, None
             return py_trees.common.Status.SUCCESS

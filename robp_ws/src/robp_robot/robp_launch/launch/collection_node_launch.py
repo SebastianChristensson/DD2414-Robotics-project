@@ -52,9 +52,9 @@ def generate_launch_description():
             executable='twist2duty'
         ),
 
-        Node(
-            package='behavior_tree',
-            executable='collection_BT' 
-        ),
+        # Node(
+        #     package='behavior_tree',
+        #     executable='collection_BT' 
+        # ),
 
     ])

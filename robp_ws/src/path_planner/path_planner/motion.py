@@ -20,8 +20,8 @@ You may also publish a Path message to the topic '/motion/path' to set a path of
 """
 
 class MotionNode(Node):
-    def __init__(self, node_name):
-        super().__init__(node_name)
+    def __init__(self):
+        super().__init__('Motion_Node')
 
         # Initialize TF2 Buffer and Listener
         self.tf_buffer = tf2_ros.Buffer()
@@ -77,8 +77,8 @@ class MotionNode(Node):
         # ==================
         self.linear_velocity = 0.1
         self.angular_velocity = 0.35
-        self.linear_velocity_fine = 0.1 # TODO untested, adjust this value
-        self.angular_velocity_fine = 0.35 # TODO untested, adjust this value
+        self.linear_velocity_fine = 0.075 # TODO untested, adjust this value
+        self.angular_velocity_fine = 0.3 # TODO untested, adjust this value
         self.goal_threshold = 0.1
         self.kp = 1.5
         # self.kp = 1.0 # battery test
@@ -141,7 +141,7 @@ class MotionNode(Node):
             return False
         return True
 
-    def navigate_to_goal(self, do_yaw = False, fine=False):
+    def navigate_to_goal(self, fine=False):
         """ Control the robot to navigate to the goal position. """
         self.get_robot_position()
         x = self.x_map

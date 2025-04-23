@@ -3,16 +3,14 @@ import rclpy
 from rclpy.node import Node
 from std_msgs.msg import Bool
 
-class BoxSegmentationBT(py_trees.behaviour.Behaviour, Node):
-    def __init__(self, name="box_segmentation_bt"):
+class BoxSegmentationBT(py_trees.behaviour.Behaviour):
+    def __init__(self, shared_node:Node, name="box_segmentation_bt"):
         py_trees.behaviour.Behaviour.__init__(self, name)
-        Node.__init__(self, name)
+        self.node = shared_node
         self.box_found = None
 
     def setup(self, **kwargs):
         """ Initialize ROS publishers and subscribers. """
-        self.node = kwargs['node']
-
         # Subscribe to clustering result
         self.result_sub = self.node.create_subscription(
             Bool, "/arm_camera/box_result", self.result_callback, 10)

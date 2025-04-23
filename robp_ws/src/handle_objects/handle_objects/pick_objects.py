@@ -20,19 +20,17 @@ import numpy as np
 
 
 # ----------------------------------- BEHAVIOUR 1 ---------------------------------------------------------------
-class SetArm(py_trees.behaviour.Behaviour, Node): # this class is a py_tree node and a ros node
-    def __init__(self, name, angles, threshold):
-        #super().__init__(self, name = name)
-        py_trees.behaviour.Behaviour.__init__(self, name=name)
-        Node.__init__(self, name)  # Explicitly initialize ROS2 Node
+class SetArm(py_trees.behaviour.Behaviour): # this class is a py_tree node and a ros node
+    def __init__(self, shared_node: Node, name, angles, threshold):
+        super().__init__(name=name)
+        self.node = shared_node
         self.angles = angles
         self.angle_threshold = threshold #150
     
     def setup(self, **kwargs):
             """ Setup fcn to Hardware or driver initialisation, Middleware initialisation (e.g. ROS pubs/subs/services) or
            a parallel checking for a valid policy configuration after children have been added or removed"""
-            print("Setting up ObjTuckArm node.")
-            self.node = kwargs['node']
+            
             self.arm_started = False
             self.arm_moving = False
             self.arm_tucked = False
@@ -112,7 +110,7 @@ class SetArm(py_trees.behaviour.Behaviour, Node): # this class is a py_tree node
         self.arm_tucked_timer_counts = 0
         self.done = False
         self.timer = self.node.create_timer(3, self.timer_callback)
-        self.get_logger().info("Tuck arm behavior was initialized")
+        self.node.get_logger().info("Tuck arm behavior was initialized")
         return py_trees.common.Status.RUNNING
         
     def timer_callback(self):
@@ -171,40 +169,12 @@ class SetArm(py_trees.behaviour.Behaviour, Node): # this class is a py_tree node
             self.arm_tucked == True # not really necessary
             #print(f"New status is {new_status}")
 
-# ----------------------------------- BEHAVIOUR 3 ---------------------------------------------------------------
-class SearchObjectArm(py_trees.behaviour.Behaviour, Node): # this class is a py_tree node and a ros node
-    def __init__(self, name="Detect Object"):
-        py_trees.behaviour.Behaviour.__init__(self, name=name)
-        Node.__init__(self, name)  # Explicitly initialize ROS2 Node
-
-
-
-    def setup(self, **kwargs):
-        """ Setup fcn to Hardware or driver initialisation, Middleware initialisation (e.g. ROS pubs/subs/services) or
-           a parallel checking for a valid policy configuration after children have been added or removed"""
-        self.node = kwargs['node']
-        
-        
-    def initialise(self):
-        """ When is this called? The first time your behaviour is ticked and anytime the
-          status is not RUNNING thereafter."""    
-
-    def update(self):
-            """ Behavior Tree execution step. Called whenever the node is ticked """
-
-    def terminate(self, new_status: py_trees.common.Status):
-        """
-        Minimal termination implementation.
-        When is this called? Whenever your behaviour switches to a non-running state.
-            - SUCCESS || FAILURE : your behaviour's work cycle has finished
-            - INVALID : a higher priority branch has interrupted, or shutting down
-        """
 
 # ----------------------------------- BEHAVIOUR 4---------------------------------------------------------------
-class ArmIK(py_trees.behaviour.Behaviour, Node): # this class is a py_tree node and a ros node
-    def __init__(self, name="InverseKin"):
-        py_trees.behaviour.Behaviour.__init__(self, name=name)
-        Node.__init__(self, name)  # Explicitly initialize ROS2 Node
+class ArmIK(py_trees.behaviour.Behaviour): # this class is a py_tree node and a ros node
+    def __init__(self, shared_node: Node, name="InverseKin"):
+        super().__init__(name=name)
+        self.node = shared_node
 
         self.ik_solver = IKNode()
         self.to_frame_rel = 'arm_base_link'
@@ -272,7 +242,6 @@ class ArmIK(py_trees.behaviour.Behaviour, Node): # this class is a py_tree node 
     def setup(self, **kwargs):
         """ Setup fcn to Hardware or driver initialisation, Middleware initialisation (e.g. ROS pubs/subs/services) or
            a parallel checking for a valid policy configuration after children have been added or removed"""
-        self.node = kwargs['node']
         self.dopmc_available = False # dopac = detected object position in the arm camera (frame)
         self.ready2move= False
         self.arm_moving = False
@@ -422,7 +391,7 @@ class ArmIK(py_trees.behaviour.Behaviour, Node): # this class is a py_tree node 
         wrist_angle = self.wrist_angle[0] * 180/pi
         if self.object_type == "3":
             wrist_angle += 45
-        self.get_logger().info(f"Wrist angle is {round(self.wrist_angle[0], 2)} and object type is {self.object_type}")
+        self.node.get_logger().info(f"Wrist angle is {round(self.wrist_angle[0], 2)} and object type is {self.object_type}")
         wrist_angle = ((wrist_angle + 90) % 180) - 90 #map to [-90, 90]
         wrist_angle = int(100*wrist_angle + 12000)
 
@@ -465,7 +434,7 @@ class ArmIK(py_trees.behaviour.Behaviour, Node): # this class is a py_tree node 
                     break
 
     def pick_planB(self, x, y, z):  
-        self.get_logger().info(f" For IK solver, object is in {round(x*100, 2), round(y*100, 2), round(z*100, 2)} in arm_base link")
+        self.node.get_logger().info(f" For IK solver, object is in {round(x*100, 2), round(y*100, 2), round(z*100, 2)} in arm_base link")
         # we will iterate with different orientations for the 1st link. 
         count = 0
         for i in range(self.joint_5_start_angle, self.joint_5_end_angle, self.joint_5_step): #decidegrees. Before, was range(900,0,-20)
@@ -566,18 +535,15 @@ class ArmIK(py_trees.behaviour.Behaviour, Node): # this class is a py_tree node 
         # self.Y_planB = self.Y_test
 
 class Place(py_trees.behaviour.Behaviour, Node): # this class is a py_tree node and a ros node
-    def __init__(self, name="Place"):
-        py_trees.behaviour.Behaviour.__init__(self, name=name)
-        Node.__init__(self, name)  # Explicitly initialize ROS2 Node
-        #self.logger.debug("ObjTuckArm was called.")
-        #self.cached_context = None
+    def __init__(self, shared_node:Node,name="Place"):
+        super().__init__(name=name)
+        self.node = shared_node
         self.next_goal = 'Object'
     
     def setup(self, **kwargs):
             """ Setup fcn to Hardware or driver initialisation, Middleware initialisation (e.g. ROS pubs/subs/services) or
            a parallel checking for a valid policy configuration after children have been added or removed"""
             print("Setting up ObjTuckArm node.")
-            self.node = kwargs['node']
             self.arm_started = False
             self.gripper_opened = False
             self.gripper_is_opening = False
@@ -595,9 +561,9 @@ class Place(py_trees.behaviour.Behaviour, Node): # this class is a py_tree node 
             self.need_next_object_sub = self.node.create_subscription(
                 String, '/goal_type', 
                 self.need_next_object_callback, 10)
-            self._pose_pub = self.create_subscription(
+            self._pose_pub = self.node.create_subscription(
                 Pose2D, '/odom_pose', self.odometry_yaw_callback, 10)
-            self.create_subscription(
+            self.node.create_subscription(
                 PoseStamped, '/motion/goal', self.goal_callback, 10)
             
             self.ota_publisher_ = self.node.create_publisher(
@@ -623,7 +589,7 @@ class Place(py_trees.behaviour.Behaviour, Node): # this class is a py_tree node 
             self.box_map = PointStamped()
             self.box_map.header.frame_id = 'map'
             self.tf_buffer = Buffer()
-            self.tf_listener = TransformListener(self.tf_buffer, self)
+            self.tf_listener = TransformListener(self.tf_buffer, self.node)
             self.box_x, self.box_y = None, None
 
 
@@ -638,10 +604,10 @@ class Place(py_trees.behaviour.Behaviour, Node): # this class is a py_tree node 
         """ Behavior Tree execution step. Called whenever the node is ticked 
             If the next goal is to place an object, the arm will be tucked. Otherwise, we want to tick the picking behavior"""
         if self.next_goal == 'Object':
-            #self.get_logger().info(f"Not the time for placing")
+            #self.node.get_logger().info(f"Not the time for placing")
             return py_trees.common.Status.FAILURE
         else:
-            #self.get_logger().info(f"Placing: started = {self.arm_started}, moving = {self.arm_moving}, tucked = {self.arm_tucked}")
+            #self.node.get_logger().info(f"Placing: started = {self.arm_started}, moving = {self.arm_moving}, tucked = {self.arm_tucked}")
             if not self.arm_started and not self.arm_tucked and not self.arm_moving: #initial condition, before the delay
                 return py_trees.common.Status.RUNNING
             
@@ -651,19 +617,19 @@ class Place(py_trees.behaviour.Behaviour, Node): # this class is a py_tree node 
                 error = 180*(desired_yaw )/pi #TODO: wrap angles, check limits and uncomment below
                 normalized_error = max(-120, min(120, ((error + 180) % 360) - 180))
                 self.desired_servo_angles[5] += int(normalized_error*100)
-                self.get_logger().info(f'Arm base should rotate {normalized_error} degrees')
+                self.node.get_logger().info(f'Arm base should rotate {normalized_error} degrees')
                 self.arm_moving = True
                 self.publish_msg()
                 return py_trees.common.Status.RUNNING  # Keep running while the arm moves
             
             elif self.arm_started and self.arm_moving and not self.arm_tucked:
                 #self.publish_msg()
-                #self.get_logger().info("Arm moving.")
+                #self.node.get_logger().info("Arm moving.")
                 return py_trees.common.Status.RUNNING # Keep running while the arm moves
             
             elif self.arm_tucked:
                 if not self.gripper_is_opening and not self.gripper_opened:
-                    #self.get_logger().info("Arm is in a good position")
+                    #self.node.get_logger().info("Arm is in a good position")
                     self.desired_servo_angles[0] = 2600
                     self.publish_msg()
                     self.open_gripper_timer = self.node.create_timer(4.0, self.open_gripper_callback)
@@ -730,7 +696,7 @@ class Place(py_trees.behaviour.Behaviour, Node): # this class is a py_tree node 
          
     def need_next_object_callback(self, msg):
         self.next_goal = msg.data
-        self.get_logger().info(f"Placing node received '{msg.data}' as next goal")
+        self.node.get_logger().info(f"Placing node received '{msg.data}' as next goal")
 
     def publish_msg(self):
         msg = Int16MultiArray()
@@ -746,101 +712,3 @@ class Place(py_trees.behaviour.Behaviour, Node): # this class is a py_tree node 
 
 
  # -----------------------------------------------------------------------------------------------------------------------
-
-
-""""
-IK
-
-                self.object_transform() # tranform object position from map frame to arm base frame
-                # target_pose = kdl.Frame(kdl.Rotation.RPY(0, 0, 0), kdl.Vector(self.x, self.y, self.z))
-                # for j,IG in enumerate(self.initial_guesses):
-                #     for i, thresh in enumerate(self.thresholds):
-                #         result, angles = self.ik_solver.solve_ik(target_pose, IG, thresh, 100000)
-                #         if result >= 0:
-                #             # publish corrected angles in the servo_pos topic. this function already shows message in terminal
-                #             out_limits = self.publish_angles(angles)
-                #             if not out_limits:
-                #                 self.arm_moving = True
-                #                 return py_trees.common.Status.RUNNING
-                #             else:
-                #                 break
-                #         else:
-                #             self.node.get_logger().info(f"IK Solver failed for {thresh}, trying bigger error threshold!")
-                #     self.node.get_logger().info(f"IK Solver failed for all thresholds, trying different initial guess!")
-                self.node.get_logger().warn(f"COULD NOT GET SOLUTION, trying plan B")"""
-
-
-
-        
-    #     # define target with kdl instance
-    #     self.node.get_logger().info(f'Object ({self.X, self.Y}) in map -> ({self.x,self.y,self.z}) in arm_base')
-
-    # def publish_angles(self, ik_angles):
-    #     """ Publish corrected angles to the arm after having computing inverse kinematics"""
-    #     # retrieve current angles (supposedly arm is stretched) and compute corrected angles to publish
-    #     init_angles = np.multiply(0.01,np.array(self.current_angles)) # from servo sensors, pass from cdeg to deg
-    #     desired_angles = self.wrap_angle((180/pi)*np.array(ik_angles[::-1]), "degrees") # convert ik_angles to angles bw -180 and 180        
-    #     res_angles = init_angles + np.multiply(ik_angles[::-1], [1,1,-1,1,-1,1]) # CHECK THIS VECTOR AGAIN
-    #     pub_angles, out_limits = self.check_limits(res_angles, self.lb_angles, self.ub_angles)
-
-    #     self.node.get_logger().info(f"Current angles are {init_angles}") 
-    #     self.node.get_logger().info(f"IK angles after wrapping are {desired_angles}")
-    #     self.node.get_logger().info(f"Resulting angles {res_angles}")
-
-    #     msg = Int16MultiArray()
-    #     msg.layout = MultiArrayLayout(
-    #         dim=[MultiArrayDimension(label="joint_cmds", size=6, stride=1)],
-    #         data_offset=0
-    #     )      
-    #     times = [self.obj_tuck_arm_time] * 6
-    #     self.desired_servo_angles = [int(angle*100) for angle in pub_angles]
-    #     msg.data = self.desired_servo_angles + times
-    #     msg.data[0] = 2600 #keep gripper open
-        
-
-    #     if not out_limits:
-    #         self.node.get_logger().info(f" Angles will be published with ik_solver = {self.desired_servo_angles}")
-    #         self.ota_publisher_.publish(msg)
-    #         #self.move_timer = self.node.create_timer(self.obj_tuck_arm_time/1000 + 3.0, self.wait_for_movement)
-    #     else:
-    #         self.node.get_logger().info(f" Angles out of limits, trying again ")
-            
-    #     return out_limits
-
-    # def wrap_angle(self, angles, units: str):
-    #     if units == "radians":
-    #         return [(angle + pi) % (2 * pi) - pi for angle in angles]
-    #     else:
-    #         return [(angle + 180) % 360 - 180 for angle in angles]
-        
-    # def check_limits(self, angles, lb, ub):
-    #     final_angles = angles
-    #     out_limits = False
-    #     for i,x in enumerate(angles):
-    #         if x<lb[i]:
-    #             final_angles[i] = lb[i]+1
-    #             out_limits = True
-    #         elif x>ub[i]:
-    #             final_angles[i] = ub[i]-1
-    #             out_limits = True
-    #     return final_angles, out_limits
-
-        # adjust the robot position to favor the grasping of the object
-    # def do_adjust_yaw(self, object_x, object_y):
-    #     transform = self.tf_buffer.lookup_transform(
-    #     'map', 'base_link', rclpy.time.Time(), timeout=rclpy.duration.Duration(seconds=1.0)
-    #     )
-    #     current_yaw = 2 * atan2(transform.transform.rotation.z, transform.transform.rotation.w)
-    #     desired_yaw = atan2(object_y, object_x)
-    #     yaw_diff = desired_yaw - current_yaw
-
-    #     pose = PoseStamped()
-    #     pose.header.stamp = self.get_clock().now().to_msg()
-    #     pose.header.frame_id = 'map'
-    #     pose.pose.position.x = transform.transform.translation.x
-    #     pose.pose.position.y = transform.transform.translation.y
-    #     pose.pose.position.z = transform.transform.translation.z
-    #     pose.pose.orientation.z = sin(yaw_diff / 2)
-    #     pose.pose.orientation.w = cos(yaw_diff / 2)
-
-    #     self.motion_goal_publisher_.publish(pose)
