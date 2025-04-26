@@ -652,7 +652,7 @@ class Place(py_trees.behaviour.Behaviour, Node): # this class is a py_tree node 
                 error = 180*(desired_yaw )/pi #TODO: wrap angles, check limits and uncomment below
                 normalized_error = max(-120, min(120, ((error + 180) % 360) - 180))
                 self.desired_servo_angles[5] += int(normalized_error*100)
-                self.get_logger().info(f'Arm base should rotate {normalized_error} degrees')
+                self.get_logger().info(f'Arm base should rotate {error} degrees, will rotate {normalized_error} degrees')
                 self.arm_moving = True
                 self.publish_msg()
                 return py_trees.common.Status.RUNNING  # Keep running while the arm moves
@@ -703,8 +703,12 @@ class Place(py_trees.behaviour.Behaviour, Node): # this class is a py_tree node 
         self.current_yaw = msg.theta
 
     def goal_callback(self, msg):
-        self.box_x = msg.point.x
-        self.box_y = msg.point.y
+        try:
+            self.get_logger().info(f"Place received new goal: x = {round(100*self.box_x,2)} and y = {round(100*self.box_y,2)} [cm]")
+            self.box_x = msg.point.x
+            self.box_y = msg.point.y
+        except:
+            pass
 
     def desired_arm_base_angle(self):
         self.box_map.header.stamp = rclpy.time.Time().to_msg()

@@ -235,13 +235,14 @@ class Adjust(py_trees.behaviour.Behaviour, Node):
 
         #---------------- Adjust Parameters ---------------
         self.transformation_x =  0.135
-        self.lower_x_threshold = 0.19 - self.transformation_x
+        self.lower_x_threshold = 0.185 - self.transformation_x
         self.upper_x_threshold = 0.23 - self.transformation_x
         self.yaw_threshold = 20*pi/180
         self.linear_velocity = 0.08/2
         self.angular_velocity = 0.35/1.5
         self.time_compensation = 0*50*(10**-3) # [s]
-        self.yaw_time_scale = 0.2
+        self.yaw_time_scale = 0.15
+        self.distance_time_scale = 0.8
         #---------------------------------------------------
 
     def setup(self, **kwargs):
@@ -262,7 +263,7 @@ class Adjust(py_trees.behaviour.Behaviour, Node):
         if not self.position_checked:
             self.vel_sign = (-self.Y_obj - self.lower_x_threshold) /abs((-self.Y_obj - self.lower_x_threshold))
             self.distance =  min(abs(-self.Y_obj- self.lower_x_threshold), abs(-self.Y_obj - self.upper_x_threshold) )
-            self.distance_delta_t =  max(self.distance/self.linear_velocity - self.time_compensation,0)
+            self.distance_delta_t =  self.distance_time_scale*max(self.distance/self.linear_velocity - self.time_compensation,0)
             self.yaw = atan2(-self.X_obj , -self.Y_obj + self.transformation_x)
             self.yaw_delta_t = max(self.yaw_time_scale *abs(self.yaw)/self.angular_velocity - self.time_compensation, 0)
             self.get_logger().info(f"Distance time = {round(self.distance_delta_t, 3)} [s] and Yaw time = {round(self.yaw_delta_t, 3)} [s]")

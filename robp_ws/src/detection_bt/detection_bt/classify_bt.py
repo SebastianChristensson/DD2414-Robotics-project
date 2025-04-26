@@ -32,7 +32,7 @@ class ClassifyBT(py_trees.behaviour.Behaviour, Node):
         elif self.class_found:
             return py_trees.common.Status.SUCCESS 
         else:
-            self.node.get_logger().info("No valid cluster found")
+            #self.node.get_logger().info("No valid cluster found")
             return py_trees.common.Status.FAILURE
 
     def terminate(self, new_status: py_trees.common.Status):

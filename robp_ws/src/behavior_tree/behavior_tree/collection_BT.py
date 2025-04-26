@@ -245,7 +245,7 @@ class CollectionBT(Node):
     
     def init_tree_callback(self):
         if self.tick_tock:
-            self.tree.tick_tock(period_ms=200)
+            self.tree.tick_tock(period_ms=50)
         self.tick_tock = False
 
     def create_executor(self, executor, executor_single):

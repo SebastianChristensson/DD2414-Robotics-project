@@ -66,7 +66,7 @@ class ClusterBT(py_trees.behaviour.Behaviour, Node):
             msg = Bool()
             msg.data = self.new_req
             self.request_pub.publish(msg)
-            self.get_logger().info(f"Send detection request with bool {self.new_req}")
+            #self.get_logger().info(f"Send detection request with bool {self.new_req}")
         
 
     def update(self):
