@@ -11,13 +11,21 @@ source install/setup.bash
 
 While being on robp_group3 (not robp_ws), build, source and then launch:
 
-``` fastdds discovery -i 0 -t 192.168.128.107 -q 42100 ```
+``` 
+fastdds discovery -i 0 -t 192.168.128.107 -q 42100 
+```
 
-``` ros2 launch robp_launch arm_servo_launch.py ```
+``` 
+ros2 launch robp_launch arm_servo_launch.py 
+```
 
-``` ros2 launch robp_launch collection_hw_tf_launch.py ```
+``` 
+ros2 launch robp_launch collection_hw_tf_launch.py 
+```
 
-``` ros2 launch robp_launch collection_node_launch.py ```
+``` 
+ros2 launch robp_launch collection_node_launch.py 
+```
 
 
 Debug:

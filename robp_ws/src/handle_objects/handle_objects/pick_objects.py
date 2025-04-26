@@ -287,7 +287,8 @@ class ArmIK(py_trees.behaviour.Behaviour, Node): # this class is a py_tree node 
         self.tf_listener = TransformListener(self.tf_buffer, self.node)
 
         self.servo_angles_subscriber_ = self.node.create_subscription(JointState,'/servo_pos_publisher',self.servo_angles_callback,10)   
-        self.node.create_subscription(PoseStamped, '/motion/goal',  self.get_next_goal_callback,10 )
+        self.node.create_subscription(PointStamped, '/goal_point',  self.get_next_goal_callback,
+                                      rclpy.qos.QoSProfile(history=HistoryPolicy.KEEP_LAST, depth=1, reliability=ReliabilityPolicy.RELIABLE) )
         self.node.create_subscription(PoseArray, '/arm_camera/points',  self.get_next_goal_arm_cam_callback, 
                                       rclpy.qos.QoSProfile(history=HistoryPolicy.KEEP_LAST, depth=1, reliability=ReliabilityPolicy.RELIABLE))
         self.count_grasping_failures_sub = self.node.create_subscription(
@@ -433,9 +434,9 @@ class ArmIK(py_trees.behaviour.Behaviour, Node): # this class is a py_tree node 
         self.object_type = msg.data
 
     def get_next_goal_callback(self, msg):
-        self.node.get_logger().info(f"IK received object in map frame (in case arm camera does not work) -> {msg.pose.position.x, msg.pose.position.y}")
-        self.X = msg.pose.position.x
-        self.Y = msg.pose.position.y
+        #self.node.get_logger().info(f"IK received object in map frame (in case arm camera does not work) -> {msg.pose.position.x, msg.pose.position.y}")
+        self.X = msg.point.x
+        self.Y = msg.point.y
 
     def get_next_goal_arm_cam_callback(self, msg):
         if len(self.X_arm_cam) != 0:
@@ -589,17 +590,14 @@ class Place(py_trees.behaviour.Behaviour, Node): # this class is a py_tree node 
                 )
             
             self.servo_angles_subscriber_ = self.node.create_subscription(
-                JointState,
-                '/servo_pos_publisher',
-                self.servo_angles_callback,
-                10)  
+                JointState, '/servo_pos_publisher', self.servo_angles_callback, 10)  
             self.need_next_object_sub = self.node.create_subscription(
-                String, '/goal_type', 
-                self.need_next_object_callback, 10)
+                String, '/goal_type', self.need_next_object_callback, 10)
             self._pose_pub = self.create_subscription(
                 Pose2D, '/odom_pose', self.odometry_yaw_callback, 10)
             self.create_subscription(
-                PoseStamped, '/motion/goal', self.goal_callback, 10)
+                PointStamped,'/goal_point', self.goal_callback, 
+                rclpy.qos.QoSProfile(history=HistoryPolicy.KEEP_LAST, depth=1, reliability=ReliabilityPolicy.RELIABLE))
             
             self.ota_publisher_ = self.node.create_publisher(
                 msg_type = Int16MultiArray,
@@ -608,15 +606,15 @@ class Place(py_trees.behaviour.Behaviour, Node): # this class is a py_tree node 
             self.picklift_pub = self.node.create_publisher(Bool, '/picklift/succeded', 10)
             self.trigger_mapping = self.node.create_publisher(Bool, '/do_mapping', 10)
             
-
+ 
             self.obj_tuck_arm_time = 2000 # in ms            
              
             # init tuck arm angles
             #self.desired_servo_angles = [45, 230, 80.5232360099144, 201.20685353937313, 68.846193182243155, 139.65382600499612]
             self.desired_servo_angles = [12000]*6
             self.desired_servo_angles[0] = 10000 # gripper is different
-            self.desired_servo_angles[4] = 6500 # 
-            self.desired_servo_angles[3] = 15000 #TODO: change these three values
+            self.desired_servo_angles[4] = 9000 # 
+            self.desired_servo_angles[3] = 18000 #TODO: change these three values
             self.desired_servo_angles[2] = 8000 # 
             self.angle_threshold = 200 #1 degree 
 
@@ -667,8 +665,10 @@ class Place(py_trees.behaviour.Behaviour, Node): # this class is a py_tree node 
             elif self.arm_tucked:
                 if not self.gripper_is_opening and not self.gripper_opened:
                     #self.get_logger().info("Arm is in a good position")
-                    self.desired_servo_angles[0] = 2600
+                    self.desired_servo_angles[0] = 7000
+                    self.obj_tuck_arm_time *= 3
                     self.publish_msg()
+                    self.obj_tuck_arm_time /= 3
                     self.open_gripper_timer = self.node.create_timer(4.0, self.open_gripper_callback)
                     self.gripper_is_opening = True
                     return py_trees.common.Status.RUNNING
@@ -703,8 +703,8 @@ class Place(py_trees.behaviour.Behaviour, Node): # this class is a py_tree node 
         self.current_yaw = msg.theta
 
     def goal_callback(self, msg):
-        self.box_x = msg.pose.position.x
-        self.box_y = msg.pose.position.y
+        self.box_x = msg.point.x
+        self.box_y = msg.point.y
 
     def desired_arm_base_angle(self):
         self.box_map.header.stamp = rclpy.time.Time().to_msg()

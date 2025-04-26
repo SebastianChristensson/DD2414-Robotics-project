@@ -86,7 +86,7 @@ class CollectionBT(Node):
             # Pick and lift operations
         detect_and_adjust = py_trees.composites.Sequence( 
             name = 'Detect_and_Adjust', 
-            children = [py_trees.timers.Timer("Timer", duration=2), self.detect_object, py_trees.timers.Timer("Timer", duration=1), self.adjust], #TODO: if working fine, make this sequence with adjust first
+            children = [py_trees.timers.Timer("Timer", duration=1), self.detect_object, py_trees.timers.Timer("Timer", duration=1), self.adjust], #TODO: if working fine, make this sequence with adjust first
             memory = True)       
         repeat_detect_and_adjust = py_trees.decorators.Retry( # TODO introduce selector between retry and a behavior that return success, if needed
             name = 'Repeat_Detect&Adjust', 
@@ -98,7 +98,7 @@ class CollectionBT(Node):
         )
         planA = py_trees.composites.Sequence( # removed self.first_detect_object, 
             name="PlanA", 
-            children = [self.tuck_arm, py_trees.timers.Timer("Timer", duration=2), fail_is_sucess, self.final_detect_object, py_trees.timers.Timer("Timer", duration=0.5), self.pick_object],
+            children = [self.tuck_arm, py_trees.timers.Timer("Timer", duration=1), fail_is_sucess, self.final_detect_object, py_trees.timers.Timer("Timer", duration=0.5), self.pick_object],
             memory = True)
         
         planA_or_rotate = py_trees.trees.composites.Selector(
@@ -109,7 +109,7 @@ class CollectionBT(Node):
 
         pick_and_lift = py_trees.composites.Sequence(
             name="Pick&Lift", 
-            children = [planA_or_rotate, self.lift, py_trees.timers.Timer("Timer", duration=2)],
+            children = [planA_or_rotate, self.lift, py_trees.timers.Timer("Timer", duration=1)],
             memory = True)
         
         repeat_picklift = py_trees.decorators.Retry(
@@ -137,7 +137,7 @@ class CollectionBT(Node):
         update_goal = py_trees.composites.Sequence(
             name='Update goal pos',
             memory=True,
-            children=[py_trees.timers.Timer(name='Timer Cluster', duration=2), retry_cluster]
+            children=[py_trees.timers.Timer(name='Timer Cluster', duration=1), retry_cluster]
         )
         
         # EternalGuard: Ensures that the decorator only runs if new_object_detected is successful
