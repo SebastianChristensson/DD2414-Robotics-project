@@ -25,7 +25,7 @@ class Revert(py_trees.behaviour.Behaviour, Node): # this class is a py_tree node
 
     def update(self):
         """ Behavior Tree execution step. Called whenever the node is ticked """
-        return py_trees.common.Status.SUCCESS if self.motion_node.reverse(0.3) else py_trees.common.Status.RUNNING
+        return py_trees.common.Status.SUCCESS if self.motion_node.reverse(0.2) else py_trees.common.Status.RUNNING
 
     def terminate(self, new_status: py_trees.common.Status):
         """

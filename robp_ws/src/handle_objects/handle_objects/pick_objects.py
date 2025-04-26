@@ -68,7 +68,7 @@ class SetArm(py_trees.behaviour.Behaviour, Node): # this class is a py_tree node
             self.obj_tuck_arm_time = 2000 # in ms            
 
             self.current_angles = None
-            self.gripper_threshold = 330 # threshold to detect if something was grasped
+            self.gripper_threshold = 370 # threshold to detect if something was grasped
             self.desired_servo_angles = [12000]*6
             self.desired_servo_angles[0] = 10000 # gripper is different
             
@@ -421,6 +421,7 @@ class ArmIK(py_trees.behaviour.Behaviour, Node): # this class is a py_tree node 
     def adjust_wrist(self):
         wrist_angle = self.wrist_angle[0] * 180/pi
         if self.object_type == "3":
+            self.get_logger().info(f"It's a plushy, wrist rotation will be adjusted.")
             wrist_angle += 45
         self.get_logger().info(f"Wrist angle is {round(self.wrist_angle[0], 2)} and object type is {self.object_type}")
         wrist_angle = ((wrist_angle + 90) % 180) - 90 #map to [-90, 90]
@@ -507,7 +508,7 @@ class ArmIK(py_trees.behaviour.Behaviour, Node): # this class is a py_tree node 
                 self.node.get_logger().info(f"Object is reachable: in the regular domain, angles = {q}")                          
                 x_calc = self.l0*cos(angle*pi/180) + self.l1*cos((angle + q[2])*pi/180) + self.l2*cos((angle + q[2] - q[3])*pi/180)
                 z_calc = self.l0*sin(angle*pi/180) + self.l1*sin((angle + q[2])*pi/180) + self.l2*sin((angle + q[2] - q[3])*pi/180) + self.height
-                print(f" Forward dynamics: x = {round(x_calc*100,2)} and z = {round(z_calc*100, 2)}")
+                self.node.get_logger().info(f" Forward dynamics: x = {round(x_calc*100,2)} and z = {round(z_calc*100, 2)}")
 
                 msg = Int16MultiArray()
                 msg.layout = MultiArrayLayout(
@@ -615,6 +616,7 @@ class Place(py_trees.behaviour.Behaviour, Node): # this class is a py_tree node 
             self.desired_servo_angles = [12000]*6
             self.desired_servo_angles[0] = 10000 # gripper is different
             self.desired_servo_angles[4] = 6500 # 
+            self.desired_servo_angles[3] = 15000 #TODO: change these three values
             self.desired_servo_angles[2] = 8000 # 
             self.angle_threshold = 200 #1 degree 
 
@@ -628,6 +630,7 @@ class Place(py_trees.behaviour.Behaviour, Node): # this class is a py_tree node 
 
 
     def initialise(self):
+        self.get_logger().info(f"Place behavior initialized")
         self.arm_moving = False
         self.arm_tucked = False
         self.trigger_mapping.publish(Bool(data = False))

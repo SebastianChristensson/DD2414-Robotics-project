@@ -29,9 +29,9 @@ class Rotate(py_trees.behaviour.Behaviour, Node): # this class is a py_tree node
         """ When is this called? The first time your behaviour is ticked and anytime the
         status is not RUNNING thereafter."""  
         if self.ticks % 2 == 0:
-            self.desired_angle = self.robot_yaw + (self.ticks+1)*math.pi/6 #changed this slightly (francisco)
+            self.desired_angle = self.robot_yaw + (self.ticks+1)*math.pi/12 #changed this slightly (francisco)
         else: 
-            self.desired_angle = self.robot_yaw - self.ticks* 2*math.pi/6 #changed this slightly (francisco)
+            self.desired_angle = self.robot_yaw - self.ticks* 2*math.pi/12 #changed this slightly (francisco)
         self.ticks +=1
         
 

@@ -42,12 +42,14 @@ class NavigateToGoal(py_trees.behaviour.Behaviour, Node): # this class is a py_t
         if self.motion_node.is_path:
             if self.motion_node.path_reached:
                 self.motion_node.is_path = False
+                self.get_logger().info(f"Path reched!")
                 return py_trees.common.Status.SUCCESS
             else:
                 return py_trees.common.Status.RUNNING if self.motion_node.navigate_to_goal(do_yaw=True) else py_trees.common.Status.FAILURE
         elif self.motion_node.is_goal:
             if self.motion_node.goal_reached_flag:
                 #self.motion_node.is_goal = False
+                self.get_logger().info(f"Goal reched!")
                 return py_trees.common.Status.SUCCESS
             else:
                 return py_trees.common.Status.RUNNING if self.motion_node.navigate_to_goal(do_yaw=True) else py_trees.common.Status.FAILURE

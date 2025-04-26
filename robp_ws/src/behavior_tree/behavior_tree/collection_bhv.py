@@ -49,6 +49,7 @@ class UpdateObjectList(py_trees.behaviour.Behaviour, Node):
         self.timer_finished = False
 
     def initialise(self):
+        self.node.get_logger().info(f"Next object bhv initialized: {self.obj_list}")
         self.timer_finished = False
         self.timer_running = False
 
@@ -234,7 +235,7 @@ class Adjust(py_trees.behaviour.Behaviour, Node):
 
         #---------------- Adjust Parameters ---------------
         self.transformation_x =  0.135
-        self.lower_x_threshold = 0.18 - self.transformation_x
+        self.lower_x_threshold = 0.19 - self.transformation_x
         self.upper_x_threshold = 0.23 - self.transformation_x
         self.yaw_threshold = 20*pi/180
         self.linear_velocity = 0.08/2

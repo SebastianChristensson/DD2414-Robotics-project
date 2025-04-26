@@ -117,10 +117,10 @@ class CollectionBT(Node):
             child = pick_and_lift, 
             num_failures = self.pick_and_lift_num_reps)
         
-        return_fail_repeat_picklift = py_trees.decorators.SuccessIsFailure(
-            name = "Success is fail (Repeat_Pick&Lift)",
-            child = repeat_picklift
-        )
+        # return_fail_repeat_picklift = py_trees.decorators.SuccessIsFailure(
+        #     name = "Success is fail (Repeat_Pick&Lift)",
+        #     child = repeat_picklift
+        # )
 
         nav_and_check = py_trees.composites.Parallel(
             name = 'Nav and Check Path',
@@ -173,16 +173,27 @@ class CollectionBT(Node):
 
         pick_or_place = py_trees.composites.Selector(
             name = 'Pick_or_Place', 
-            children = [place_and_revert, return_fail_repeat_picklift], # self.repeat_picklift
-            memory = False)
+            children = [place_and_revert, repeat_picklift], # repeat_picklift or return_fail_repeat_picklift
+            memory = True)
         
         main_sequence = py_trees.composites.Sequence(
             name = 'Collection bhv',
-            children = [self.next_object_bhv, py_trees.timers.Timer(name='place_timer', duration=1), repeat_navigate,  pick_or_place], #NOTE: add/remove repeat_navigate
+            children = [self.next_object_bhv, py_trees.timers.Timer(name='place_timer', duration=1), repeat_navigate,  pick_or_place, py_trees.timers.Timer(name='place_timer', duration=1)],  #NOTE: add/remove repeat_navigate
             memory = True
         )
 
-        self.root.add_children([CustomTimer(name='timer', duration=300.0), main_sequence])
+        return_fail_main = py_trees.decorators.SuccessIsFailure(
+            name = "return_fail_main_seq",
+            child = main_sequence
+        )
+
+        repeat_main_sequence = py_trees.decorators.Retry(
+            name = 'Repeat Main Sequence',
+            child=return_fail_main,
+            num_failures= 30000
+        )
+
+        self.root.add_children([CustomTimer(name='timer', duration=300.0), repeat_main_sequence])
         self.tree = py_trees_ros.trees.BehaviourTree(root=self.root, unicode_tree_debug=False) 
 
         return 
@@ -234,7 +245,7 @@ class CollectionBT(Node):
     
     def init_tree_callback(self):
         if self.tick_tock:
-            self.tree.tick_tock(period_ms=10)
+            self.tree.tick_tock(period_ms=200)
         self.tick_tock = False
 
     def create_executor(self, executor, executor_single):
@@ -290,7 +301,7 @@ class CollectionBT(Node):
 def main(args=None):
     rclpy.init(args=args)
     node = CollectionBT() # behaviors creation
-    executor = MultiThreadedExecutor()
+    executor = SingleThreadedExecutor()
     executor_single = SingleThreadedExecutor()
     node.create_executor(executor=executor, executor_single=executor_single)
     node.create_tree()
